@@ -50,6 +50,17 @@ STALL_MS = 100.0
 DEFAULT_CUTOFFS = "200,500,1000,2000,5000,10000,0"
 
 
+def _flag(v):
+    """불린/빈값 -> CSV 용 1/0/빈칸. parse_pcap.py 의 같은 이름 함수와 동작을 맞춘다.
+
+    None 을 0 으로 뭉개면 안 된다. 길이를 통제하지 않는 arm(free_brief/free_full)은
+    기대 글자수가 없어 complied 가 None(판정 대상 아님)으로 기록되는데, 이를 0 으로
+    쓰면 early_eval.py 의 --clean-only 가 '지시를 어긴 행'으로 보고 전부 버린다
+    (2026-12-01: free arm CSV 4개가 통째로 0행이 되어 평가가 죽었다).
+    """
+    return "" if v is None else (1 if v else 0)
+
+
 def load_entries(log_path: str) -> list[dict]:
     """JSONL 로그에서 쓸 수 있는 요청만 고른다. parse_pcap.py 와 같은 기준."""
     out = []
@@ -177,7 +188,8 @@ def main() -> None:
                 "thoughts_tokens": e.get("thoughts_tokens"),
                 "answer_chars": e.get("answer_chars"),
                 "truncated": 1 if e.get("truncated") else 0,
-                "complied": 1 if e.get("complied") else 0,
+                # None(판정 대상 아닌 arm)과 0(지시 위반)을 구분한다. _flag docstring 참조.
+                "complied": _flag(e.get("complied")),
                 "sig_chars": e.get("sig_chars"),
                 "app_ttft_ms": e.get("app_ttft_ms"),
             })

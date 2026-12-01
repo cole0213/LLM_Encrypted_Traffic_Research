@@ -51,3 +51,6 @@ vendor/
 02_LLM/01_code/L4_reasoning_probe/out/.openai_capture.lock
 # 런처가 단계 실비를 읽으려고 만드는 임시 로그.
 02_LLM/01_code/L4_reasoning_probe/out/.final_s8.log
+
+# CSV 백업본(재파싱으로 복원 가능 — pcap 이 원본이다)
+*.csv.bak_*

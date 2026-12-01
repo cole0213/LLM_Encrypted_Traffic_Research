@@ -267,9 +267,15 @@ def main() -> None:
         rows = [r for r in rows if str(r.get("q_idx", "")).strip() in good]
         print(f"[선별] {a.qfile} -> {len(rows)}/{before}행\n")
     if a.clean_only:
+        # complied 빈칸 = 길이를 통제하지 않는 arm(free_brief/free_full). 기대 글자수가
+        # 없어 애초에 준수 판정 대상이 아니므로 버리지 않는다. 버리는 것은 "0"(지시를
+        # 받고도 어긴 행)뿐이다. 2026-12-01 이전에는 빈칸도 0 이라 free arm CSV 가
+        # 통째로 0행이 되어 평가가 죽었다(early_detect.py 의 _flag docstring 참조).
+        #
+        # answer_chars==1 조건은 뺐다. arm 0 에서는 complied 가 곧 answer_chars==1 이라
+        # 완전히 중복이고(8개 CSV 전수 확인: 차집합 0), free arm 에서는 모든 행을 죽인다.
         rows = [r for r in rows
-                if r.get("complied") == "1" and r.get("truncated") == "0"
-                and num(r.get("answer_chars"), -1) == 1]
+                if r.get("complied") != "0" and r.get("truncated") == "0"]
     keep_lv = [f"think_{x.strip()}" for x in a.levels.split(",") if x.strip()]
     if keep_lv:
         rows = [r for r in rows if r["condition"] in keep_lv]
