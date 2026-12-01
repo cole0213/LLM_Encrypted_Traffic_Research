@@ -106,10 +106,14 @@ def clean(rows):
     거부·잘림·응답 길이 차이가 `down_bytes` 를 수백 바이트씩 흔들어
     R² 를 0.03 까지 떨어뜨렸다(terra250 최소제곱 143.9 대 중앙값 2.0).
     **교정은 교정할 대상과 같은 행에서 재야 한다.**
+
+    2026-12-01 에 early_eval.py 와 함께 고쳤다. complied 는 "0"(지시 위반)만 버리고
+    빈칸(길이를 통제하지 않는 free_brief/free_full arm — 준수 판정 대상이 아니다)은
+    남긴다. answer_chars==1 조건은 arm 0 에서 complied 와 완전 중복이라 뺐다.
+    고치기 전에는 free arm CSV 가 통째로 0행이 되어 "쌍 0개 — 추정 불가" 로 끝났다.
     """
     return [r for r in rows
-            if r.get("complied") == "1" and r.get("truncated") == "0"
-            and num(r.get("answer_chars"), -1) == 1]
+            if r.get("complied") != "0" and r.get("truncated") == "0"]
 
 
 def zero_pairs(rows):
