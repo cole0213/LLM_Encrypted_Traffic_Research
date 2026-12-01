@@ -12,7 +12,7 @@
 //     (5) 2026-11-26 에 끝난 "에코 정확 교정" 판정을 5장에 추가했다.
 //
 // 입력 : assets/ 의 로고 PNG 세 개 (NMLAB 양식에서 추출)
-// 출력 : C:\Users\GyuSang\OneDrive - 고려대학교\02_PPT\심규상_261126_암호화트래픽_연구정리_NMLAB.pptx
+// 출력 : C:\Users\GyuSang\OneDrive - 고려대학교\02_PPT\심규상_261130_암호화트래픽_연구정리_NMLAB.pptx
 //
 // 돌리는 법
 //   NODE_PATH="<pptxgenjs 가 있는 node_modules>" node deck_nmlab.js
@@ -24,7 +24,7 @@
 const B = require('./nmlab_base');
 const { applyTheme } = require('C:/Users/GyuSang/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/2de1d7bf-7449-4dfa-9ffd-00c6248b1a4e/a5d2ee58-683e-43ae-9b35-62f5c3acdc59/skills/pptx/scripts/apply_theme.js');
 
-const OUT = 'C:/Users/GyuSang/OneDrive - 고려대학교/02_PPT/심규상_261126_암호화트래픽_연구정리_NMLAB.pptx';
+const OUT = 'C:/Users/GyuSang/OneDrive - 고려대학교/02_PPT/심규상_261130_암호화트래픽_연구정리_NMLAB.pptx';
 
 const pres = B.makePres();
 

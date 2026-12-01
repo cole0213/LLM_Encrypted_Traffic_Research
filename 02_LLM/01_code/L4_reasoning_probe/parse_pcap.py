@@ -44,12 +44,21 @@ def _token_cols(e):
 
     왜 필요한가 — provider 마다 output_tokens 의 의미가 다르다.
       * Gemini candidates_token_count : 답만 센다. 그대로 쓰면 된다.
+        (capture_run_strict.py 가 service 키를 안 쓰므로 service 가 None 이면 Gemini 다.)
       * Groq  completion_tokens       : **추론 토큰을 포함**한다.
         실측상 completion - reasoning = 10 이 예외 없이 고정(3차 20b 267/270, 120b 270/270.
         어긋난 3건은 전부 토큰한계로 잘린 q4). 즉 이 값을 '길이'라고 부르면
         사실상 정답 라벨을 보는 것이라, length-only 대조가 0.966 까지 올라가
         "길이를 통제했다"는 주장과 정면으로 모순된다.
+      * OpenAI output_tokens / Anthropic output_tokens : Groq 과 같다. 추론을 포함한다.
       → answer_tokens 를 따로 만들어 length-only 대조는 이쪽을 쓴다.
+
+    2026-11-27 수정 — 원래 Groq 에만 빼기를 걸어 둬서 OpenAI·Anthropic 캡처에서는
+    answer_tokens 가 output_tokens 와 글자 하나 다르지 않게 들어갔다(luna250·terra250·
+    sol250·b250_sol·f250_sol·anthropic_haiku250 6,801행 전수 일치). 그 결과 e3_regress
+    의 length-only 대조가 arm 0 에서 순위상관 1.000·MAE 0.9~3.0 을 찍었는데, 이건
+    "답 길이로 추론량을 맞혔다"가 아니라 라벨을 그대로 본 것이다. 빼기를 추론 포함
+    provider 전체로 넓힌다. hf 는 TGI 토큰 회계를 확인 못 해서 건드리지 않았다.
 
     tok_digits 는 응답 JSON 안 usage 숫자들의 자릿수 합(근사).
     답을 한 글자로 고정해도 이 자릿수가 늘면 암호문 바이트가 그만큼 늘어나,
@@ -58,9 +67,12 @@ def _token_cols(e):
     """
     ot = e.get("output_tokens")
     th = e.get("thoughts_tokens")
-    # service 키가 없는 옛 Gemini 로그는 기본값으로 처리된다.
-    is_groq = e.get("service") == "groq"
-    ans_tok = (ot - (th or 0)) if (is_groq and ot is not None) else ot
+    # service 키가 없는 Gemini 로그는 기본값(= 빼지 않음)으로 처리된다.
+    reasoning_in_output = e.get("service") in ("groq", "openai", "anthropic")
+    if reasoning_in_output and ot is not None:
+        ans_tok = max(0, ot - (th or 0))
+    else:
+        ans_tok = ot
     digits = sum(len(str(v)) for v in (ot, th) if v is not None)
     return {"answer_tokens": ans_tok, "tok_digits": digits or None}
 
