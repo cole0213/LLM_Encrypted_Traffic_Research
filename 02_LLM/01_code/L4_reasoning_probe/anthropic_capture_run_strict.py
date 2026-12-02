@@ -71,6 +71,55 @@ DEFAULT_EFFORTS = "low,medium,high,xhigh,max"
 # 추론 토큰이 max_tokens 를 같이 먹는다. Gemini(8192)·OpenAI(8192)와 맞춘다.
 MAX_TOKENS = 8192
 
+# 단일 문자 반복(AAAA...)은 토크나이저가 뭉쳐 토큰 수가 비선형이 되므로 10자 블록을 쓴다.
+# 다른 러너와 **같은 문자열**이어야 한다. 하나라도 다르면 provider 비교가 깨진다.
+FILLER_BLOCK = "ABCDEFGHIJ"
+
+# 자유 응답 arm. capture_run_strict.py(Gemini) 와 글자 그대로 같아야 한다.
+#   고정 arm  = arm 안에서 길이가 상수 → low vs high 비교에서 길이 교란이 없다(인과 분리).
+#   자유 arm  = 길이를 통제하지 않음  → 실제 배포 조건의 관측 성능. 단 추론과 길이가 섞인다.
+#   둘을 섞어 한 덩어리로 평가하면 안 되고, 보고할 때도 성격을 구분해 적어야 한다.
+FREE_ARMS = {
+    "free_brief": "\n\n정답을 고르고, 이유를 두세 문장으로 간단히 설명하라.",
+    "free_full":  "\n\n정답을 고르고, 풀이 과정을 단계별로 자세히 설명하라.",
+}
+
+
+def build_arm(arm):
+    """arm → (지시문, 기대 답변 글자수 또는 None, max_tokens).
+
+    arm 은 정수(덧붙일 글자 수) 또는 FREE_ARMS 의 키.
+      0            = 기존 1글자 프로토콜(이전 캡처와 비교 가능한 기준선)
+      양의 정수     = 답 뒤에 고정 문자열을 붙여 길이를 정확히 고정
+      free_*       = 길이 통제 없음. 기대 글자수는 None(**준수 판정 대상이 아니다**)
+
+    기대 글자수가 None 이면 complied 도 None 이어야 한다. 0 으로 쓰면 안 된다 —
+    '판정 대상 아님'과 '지시를 어김'이 구분되지 않아 early_eval.py 의 --clean-only 가
+    그 행을 전부 버린다(2026-12-01 에 free arm CSV 4개가 통째로 죽은 원인).
+    """
+    if isinstance(arm, str) and arm in FREE_ARMS:
+        return FREE_ARMS[arm], None, MAX_TOKENS + 1024
+    n_chars = int(arm)
+    if n_chars <= 0:
+        return INSTR, 1, MAX_TOKENS
+    k = n_chars // len(FILLER_BLOCK)
+    instr = ("\n\n먼저 정답 한 글자(A, B, C, D 중 하나)를 출력하고, 이어서 "
+             f"'{FILLER_BLOCK}' 를 정확히 {k}번 반복해 출력하라. "
+             "줄바꿈·공백·설명·다른 말 금지.")
+    return instr, 1 + k * len(FILLER_BLOCK), MAX_TOKENS + n_chars // 2
+
+
+def parse_arms(spec):
+    """--arms 문자열 → arm 목록. 정수와 free_* 키를 섞어 쓸 수 있다."""
+    out = []
+    for a in spec.split(","):
+        a = a.strip()
+        if not a:
+            continue
+        out.append(a if a in FREE_ARMS else int(a))
+    return out
+
+
 
 def build_conditions(spec):
     """'low,medium,high' → [(조건명, effort, 패딩공백수), ...]
@@ -139,12 +188,14 @@ def _reasoning_tokens(usage):
     return None
 
 
-def run_one(client, model, question, effort, pad, max_tok=MAX_TOKENS):
+def run_one(client, model, question, effort, pad, max_tok=MAX_TOKENS, instr=None):
     """스트리밍 요청 1회. 벽시계 t_start/t_first_answer/t_end(pcap 정렬용)와 토큰수를 돌려준다.
 
     반환 필드 이름은 다른 러너와 **같아야 한다** — parse_pcap.py 가 그 이름으로 읽는다.
     """
-    prompt = question + INSTR + (" " * pad)
+    # instr 는 arm 이 정하는 지시문이다. 안 주면 기존 1글자 프로토콜(INSTR)을 쓴다 —
+    # arm 을 안 쓰는 옛 호출부(--probe 등)가 그대로 돌아야 하기 때문이다.
+    prompt = question + (INSTR if instr is None else instr) + (" " * pad)
     t0 = time.time()
     t_first = None
     answer_chars = 0      # 눈에 보이는 답 길이. 조건 무관 1이어야 길이 통제가 성립한다.
@@ -257,6 +308,10 @@ def main():
     ap.add_argument("--repeats", type=int, default=1)
     ap.add_argument("--sleep", type=float, default=3.0)
     ap.add_argument("--max-tok", type=int, default=MAX_TOKENS)
+    ap.add_argument("--arms", default="0",
+                    help="응답 길이 arm. 정수=답 뒤에 덧붙일 글자 수(길이 고정), "
+                         "free_brief/free_full=길이 통제 없는 자유 응답. "
+                         "예) --arms 0,400,1600,free_brief,free_full")
     ap.add_argument("--seed", type=int, default=20261117)
     ap.add_argument("--no-shuffle", action="store_true",
                     help="섞지 않는다. 기본은 섞는다 — 조건 순서가 고정이면 망 상태 변화가 "
@@ -315,10 +370,12 @@ def main():
         print("청크        :", m["chunk_count"], " 종료:", m["finish_reason"])
         return
 
-    trials = [(qi, cond, effort, pad, rep)
+    arms = parse_arms(args.arms)
+    trials = [(qi, cond, effort, pad, rep, arm)
               for qi, _ in enumerate(qs)
               for cond, effort, pad in conds
-              for rep in range(args.repeats)]
+              for rep in range(args.repeats)
+              for arm in arms]
     if args.no_shuffle:
         pass
     elif args.block_shuffle:
@@ -354,13 +411,13 @@ def main():
         print("\n[dry-run] 콜을 보내지 않는다. 계획만 출력한다.")
         print(f"모델 {args.model} / 로그 {args.log}")
         print("앞 12콜 순서 (q번호 / 조건):")
-        for i, (qi, cond, _e, _p, rep) in enumerate(trials[:12], 1):
-            print(f"  [{i}] q{keep[qi]:<5d} {cond}")
+        for i, (qi, cond, _e, _p, rep, arm) in enumerate(trials[:12], 1):
+            print(f"  [{i}] q{keep[qi]:<5d} {cond:14s} arm={arm}")
         blk = {}
         for qi, *_ in trials:
             blk.setdefault(qi, 0)
             blk[qi] += 1
-        print(f"문항당 콜 수: {sorted(set(blk.values()))} (전부 {len(conds) * args.repeats} 여야 정상)")
+        print(f"문항당 콜 수: {sorted(set(blk.values()))} (전부 {len(conds) * args.repeats * len(arms)} 여야 정상)")
         if show_cost:
             # 추론 토큰량은 문항·단계마다 수십 배로 튀므로 이건 '최악치 상한'일 뿐이다.
             # 실제 비용은 거의 항상 이보다 훨씬 작다. 상한조차 예산을 넘으면 문항을 줄여라.
@@ -376,9 +433,14 @@ def main():
     # tcpdump 워밍업이 끝난 뒤 첫 콜이 나가도록 한 박자 쉰다.
     time.sleep(1.0)
     with open(logp, "w", encoding="utf-8") as f:
-        for i, (qi, cond, effort, pad, rep) in enumerate(trials, 1):
+        for i, (qi, cond, effort, pad, rep, arm) in enumerate(trials, 1):
+            instr, expect, arm_max_tok = build_arm(arm)
+            # --max-tok 을 명시적으로 준 경우에는 그쪽을 존중한다. 안 줬으면 arm 이
+            # 계산한 값을 쓴다 — free arm 은 답이 길어 기본 8192 로는 잘린다.
+            max_tok = args.max_tok if args.max_tok != MAX_TOKENS else arm_max_tok
             try:
-                m = run_one(client, args.model, qs[qi], effort, pad, max_tok=args.max_tok)
+                m = run_one(client, args.model, qs[qi], effort, pad,
+                            max_tok=max_tok, instr=instr)
                 m["error"] = None
             except Exception as e:
                 # 실패를 조용히 넘기면 '쓸모없는 칸'과 '못 잰 칸'이 구분되지 않는다.
@@ -388,9 +450,11 @@ def main():
                 # 원본 리스트에서의 위치. 잘라낸 위치를 쓰면 문항을 되짚을 때 통째로 어긋난다.
                 "q_idx": keep[qi],
                 "family": fams[qi], "qset": args.qset,
-                "condition": cond, "effort": effort, "rep": rep, "arm": 0,
-                "expect_chars": 1,
-                "complied": m.get("answer_chars") == 1,
+                "condition": cond, "effort": effort, "rep": rep, "arm": arm,
+                "expect_chars": expect,
+                # expect 가 None(free arm)이면 complied 도 None 이다. 0 이 아니다 —
+                # build_arm docstring 과 early_detect.py 의 _flag() 참조.
+                "complied": None if expect is None else m.get("answer_chars") == expect,
                 "service": "anthropic", "model": args.model,
                 "shuffled": not args.no_shuffle,
             })
@@ -403,11 +467,11 @@ def main():
             tag = m.get("error") or (
                 f"ttft={m.get('app_ttft_ms')}ms out={m.get('output_tokens')} "
                 f"think={m.get('thoughts_tokens')} sig={m.get('sig_chars')} "
-                f"chars={m.get('answer_chars')}/1"
-                + ("" if m.get("complied") else " [불일치]")
+                f"chars={m.get('answer_chars')}/{expect if expect is not None else '-'}"
+                + ("" if m.get("complied") is not False else " [불일치]")
                 + (" [잘림]" if m.get("truncated") else ""))
             cost_tag = f" ${cost:.2f}" if cost is not None else ""
-            print(f"[{i}/{total}] q{keep[qi]} {cond:14s} {tag}{cost_tag}")
+            print(f"[{i}/{total}] q{keep[qi]} {cond:14s} arm={str(arm):<10s} {tag}{cost_tag}")
             if args.max_spend is not None and cost is not None and cost > args.max_spend:
                 print(f"\n[중단] 누적 ${cost:.3f} > 상한 ${args.max_spend:.2f}. "
                       f"{i}/{total} 콜에서 멈춘다. 여기까지의 로그는 그대로 쓸 수 있다.")
