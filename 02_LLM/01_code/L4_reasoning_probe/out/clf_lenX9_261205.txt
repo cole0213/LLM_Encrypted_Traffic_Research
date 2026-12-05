@@ -1,0 +1,551 @@
+### lenX 9개 분류기 통제 (72문항 독립 세트, 2026-12-05) ###
+===== len0_sol =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 360  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    360    33.9%     1.69x      33.9%     33.2%    100.0%    100.0%
+              gnb    360    26.4%     1.32x      26.4%     24.3%    100.0%    100.0%
+              lda    360    31.1%     1.56x      31.1%     30.1%    100.0%    100.0%
+              qda    360    30.3%     1.51x      30.3%     29.3%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      25      16      17       6       8
+  medium      21      19      16       8       8
+    high      11      15      19      12      15
+   xhigh       8      11      16      17      20
+     max       5       4       4      17      42
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      33      22       1       1      15
+  medium      33      23       3       1      12
+    high      28      20       6       8      10
+   xhigh      23      20       7       8      14
+     max      16      21       4       6      25
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      28      23       3       8      10
+  medium      24      29       5       7       7
+    high      17      22       9      14      10
+   xhigh      12      18      11      16      15
+     max       9      17       7       9      30
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      28      23       6       7       8
+  medium      26      33       6       3       4
+    high      18      25      13       9       7
+   xhigh      22      20       8      10      12
+     max      16      20       5       6      25
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  down_bytes           0.139
+  pkt_gap_ms           0.095
+  down_iat_p90_ms      0.095
+  stall_total_ms       0.088
+  down_iat_mean_ms     0.087
+  down_iat_max_ms      0.085
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== lenbrief_sol =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 360  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    360    36.1%     1.81x      36.1%     35.6%    100.0%    100.0%
+              gnb    360    30.3%     1.51x      30.3%     29.2%    100.0%    100.0%
+              lda    360    36.7%     1.83x      36.7%     36.5%    100.0%    100.0%
+              qda    360    37.2%     1.86x      37.2%     37.3%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      27      32       8       2       3
+  medium      30      24       8       8       2
+    high       8      11      16      24      13
+   xhigh       2       4      20      20      26
+     max       1       1       6      21      43
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      39      18       4      11       0
+  medium      37      17       5      10       3
+    high      21      20       7      13      11
+   xhigh       9      14      17      15      17
+     max       2       7      16      16      31
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      36      27       5       3       1
+  medium      35      22       8       4       3
+    high      11      16      19      15      11
+   xhigh       4       8      22      22      16
+     max       1       4      10      24      33
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      32      29       3       7       1
+  medium      25      30      16       1       0
+    high      14      15      20      17       6
+   xhigh       3      10      23      17      19
+     max       1       3      11      22      35
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  down_iat_max_ms      0.114
+  stall_total_ms       0.094
+  down_iat_p90_ms      0.093
+  down_pkt_max         0.088
+  down_iat_p99_ms      0.081
+  down_bytes           0.077
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== lenfull_sol =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 357  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.2%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    357    47.1%     2.35x      47.2%     45.8%    100.0%    100.0%
+              gnb    357    34.2%     1.71x      34.2%     33.8%    100.0%    100.0%
+              lda    357    42.3%     2.11x      42.4%     41.7%    100.0%    100.0%
+              qda    357    43.1%     2.16x      43.2%     43.0%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      46      17       6       2       1
+  medium      31      24      13       3       1
+    high      10      17      20      15      10
+   xhigh       2       6      14      25      24
+     max       0       1       3      13      53
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      21      41       6       3       1
+  medium      15      41       9       7       0
+    high      10      27      14      16       5
+   xhigh       2      18      14      21      16
+     max       0       7      12      26      25
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      45      20       6       0       1
+  medium      37      14      17       4       0
+    high       8      19      25      17       3
+   xhigh       2       6      21      23      19
+     max       0       0       5      21      44
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      28      33       7       3       1
+  medium      20      35       9       7       1
+    high       3      25      23      14       7
+   xhigh       1       8      17      23      22
+     max       0       1       6      18      45
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  down_iat_max_ms      0.126
+  down_iat_mean_ms     0.108
+  stall_total_ms       0.102
+  down_iat_p99_ms      0.094
+  down_pkt_max         0.072
+  down_iat_p90_ms      0.070
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== len0_terra =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 355  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.3%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    355    27.9%     1.39x      27.9%     27.5%    100.0%    100.0%
+              gnb    355    23.1%     1.15x      23.1%     21.5%    100.0%    100.0%
+              lda    355    29.6%     1.48x      29.6%     28.6%    100.0%    100.0%
+              qda    355    22.0%     1.10x      21.9%     20.4%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      29      16      11       8       7
+  medium      15      19      15      16       7
+    high      13      18      12      13      15
+   xhigh       8      11      16      11      25
+     max       6      11      11      14      28
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      33      18       8      10       2
+  medium      31      21       9       5       6
+    high      33      16       7       9       6
+   xhigh      28      17       9       6      11
+     max      20      16       6      13      15
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      28       9      17      10       7
+  medium      15      10      27      10      10
+    high      13       6      31       6      15
+   xhigh      13      11      22      13      12
+     max       7       8      19      13      23
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      21      32       6       7       5
+  medium      26      29       7       4       6
+    high      18      32       5       8       8
+   xhigh      15      33       8       6       9
+     max      18      27       7       1      17
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  down_bytes           0.111
+  pkt_gap_ms           0.101
+  down_iat_mean_ms     0.089
+  down_iat_p90_ms      0.087
+  stall_total_ms       0.086
+  down_iat_p99_ms      0.080
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== lenbrief_terra =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 358  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.1%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    358    33.2%     1.66x      33.3%     33.1%    100.0%    100.0%
+              gnb    358    33.8%     1.69x      33.8%     31.4%    100.0%    100.0%
+              lda    358    36.3%     1.82x      36.4%     35.1%    100.0%    100.0%
+              qda    358    32.7%     1.63x      32.7%     31.6%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      34      20      13       2       3
+  medium      28      15      14       9       6
+    high      12      16      19      17       8
+   xhigh       3      11      22      17      19
+     max       1       6       9      20      34
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      55      11       6       0       0
+  medium      42      11       9       7       3
+    high      27      10      20      12       3
+   xhigh      27       7      12      14      12
+     max       9       9      18      13      21
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      50      11       9       2       0
+  medium      35      12      16       7       2
+    high      17      10      22      15       8
+   xhigh       6      11      26      15      14
+     max       2       7      14      16      31
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      47      15       8       2       0
+  medium      35      16      10       5       6
+    high      23      15      17      12       5
+   xhigh       8      18      18      15      13
+     max       3      13      13      19      22
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  down_iat_max_ms      0.099
+  stall_total_ms       0.099
+  down_pkt_max         0.087
+  down_iat_p99_ms      0.086
+  down_bytes           0.083
+  down_iat_p90_ms      0.081
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== lenfull_terra =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 349  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.6%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    349    38.4%     1.92x      39.0%     37.7%    100.0%    100.0%
+              gnb    349    29.5%     1.48x      29.3%     26.9%    100.0%    100.0%
+              lda    349    37.0%     1.85x      37.4%     36.2%    100.0%    100.0%
+              qda    349    37.5%     1.88x      37.7%     36.8%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      44      17       9       1       1
+  medium      24      19      14      13       2
+    high      15      15      19      14       9
+   xhigh       5      18      12      14      22
+     max       1       3       6      14      38
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      50      16       4       2       0
+  medium      35      16       6      14       1
+    high      29      17       5      15       6
+   xhigh      18      14      12      18       9
+     max       7       8      12      21      14
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      50      11      10       1       0
+  medium      27      14      23       7       1
+    high      20      20      10      17       5
+   xhigh      12       7      17      21      14
+     max       3       2       5      18      34
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      54      13       5       0       0
+  medium      29      16      15      11       1
+    high      25      15      11      16       5
+   xhigh      13      10      21      23       4
+     max       1       4      11      19      27
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  stall_total_ms       0.110
+  down_iat_mean_ms     0.104
+  down_iat_max_ms      0.100
+  down_iat_p90_ms      0.091
+  down_pkt_max         0.079
+  pkt_gap_ms           0.076
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== len0_luna =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 356  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.2%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    356    21.9%     1.10x      21.9%     21.9%    100.0%    100.0%
+              gnb    356    22.8%     1.14x      22.8%     16.5%    100.0%    100.0%
+              lda    356    20.8%     1.04x      20.8%     20.4%    100.0%    100.0%
+              qda    356    21.1%     1.05x      21.0%     16.7%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      16       8      19      15      13
+  medium      16      15      13      12      16
+    high      14      17      15      18       8
+   xhigh      20       8      19      19       5
+     max      14      12      17      14      13
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      58       1       4       0       8
+  medium      52       2       7       2       9
+    high      54       3       7       2       6
+   xhigh      52       2       3       6       8
+     max      47       6       6       3       8
+  ⚠ 예측이 low 하나에 74% 몰렸다 (쓴 조건 5/5). 약한 신호가 아니라 쏠림이다 — macroF1 을 같이 읽어라.
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      21      15      17       4      14
+  medium      25       9      18      13       7
+    high      25      13      21       8       5
+   xhigh      26      11      13      12       9
+     max      20      13      16      10      11
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      45       5       9       5       7
+  medium      40       9      13       6       4
+    high      38      10      15       6       3
+   xhigh      39      10      15       4       3
+     max      38      11      10       9       2
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  pkt_gap_ms           0.114
+  down_iat_p90_ms      0.100
+  down_iat_mean_ms     0.090
+  down_bytes           0.083
+  stall_total_ms       0.080
+  down_pkt_max         0.079
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== lenbrief_luna =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 353  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.4%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    353    23.8%     1.19x      23.8%     23.6%    100.0%    100.0%
+              gnb    353    22.9%     1.15x      22.7%     18.1%    100.0%    100.0%
+              lda    353    24.4%     1.22x      24.3%     23.5%    100.0%    100.0%
+              qda    353    25.8%     1.29x      25.7%     24.6%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      19      16      17      13       7
+  medium      20      14      17       8      12
+    high      14      13      19       7      17
+   xhigh      14      12      15      11      18
+     max      13      10      13      13      21
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      44      14       4       3       7
+  medium      40      13       4       4      10
+    high      39      13       3       2      13
+   xhigh      35      18       5       0      12
+     max      30      11       8       0      21
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      25      18      15       9       5
+  medium      23      19      12      10       7
+    high      22      17       8       8      15
+   xhigh      19      18       7       9      17
+     max      16      11       8      10      25
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      34      16       8       6       8
+  medium      31      19       6       7       8
+    high      31      12       9      10       8
+   xhigh      30      15       5       9      11
+     max      32       7       2       9      20
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  pkt_gap_ms           0.100
+  down_iat_p90_ms      0.087
+  down_iat_max_ms      0.086
+  down_iat_p99_ms      0.085
+  down_iat_mean_ms     0.084
+  stall_total_ms       0.080
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
+===== lenfull_luna =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 345  조건 5종 low,medium,high,xhigh,max  우연 20.0%  다수계급 20.9%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest (정본) · GaussianNB — 대각 공분산 · 선형판별 — 공통 공분산 · 이차판별 — 조건별 공분산
+
+  cutoff      분류기      n      정확도      우연대비      균형정확도   macroF1     응답시작%     이미완료%
+------------------------------------------------------------------------------------
+      전체       rf    345    27.2%     1.36x      27.1%     27.0%    100.0%    100.0%
+              gnb    345    27.5%     1.38x      27.2%     24.1%    100.0%    100.0%
+              lda    345    28.4%     1.42x      28.3%     27.8%    100.0%    100.0%
+              qda    345    27.5%     1.38x      27.0%     25.5%    100.0%    100.0%
+
+=== 전체 창 혼동행렬 [rf] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      29      13      18       9       3
+  medium      20      20      11      15       6
+    high      23      10      14      16       7
+   xhigh      15      15      12      16      12
+     max       6      12      10      18      15
+
+=== 전체 창 혼동행렬 [gnb] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      49      10       3       4       6
+  medium      38      15       2       5      12
+    high      40      11       4       7       8
+   xhigh      34      12       3      14       7
+     max      26      13       3       6      13
+
+=== 전체 창 혼동행렬 [lda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      33      15      14       7       3
+  medium      23      20       8      11      10
+    high      19      14      10      20       7
+   xhigh      11      11      16      18      14
+     max      10      11       5      18      17
+
+=== 전체 창 혼동행렬 [qda] (행=실제, 열=예측) ===
+             low  medium    high   xhigh     max
+     low      42      13      11       5       1
+  medium      22      19      12      14       5
+    high      25      12      14      15       4
+   xhigh      20      11      18      12       9
+     max      12       9      13      19       8
+
+=== 피처 중요도 상위 6 (RF 전체 적합, 참고치) ===
+  down_iat_max_ms      0.102
+  pkt_gap_ms           0.094
+  down_iat_p99_ms      0.088
+  down_iat_p90_ms      0.083
+  stall_total_ms       0.081
+  down_iat_mean_ms     0.078
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+→ macroF1 이 균형정확도보다 크게 낮으면 한 조건을 난사한 것이다. 정확도가 20.0% 를 조금 넘는 것은 신호가 아닐 수 있다.
+→ gnb << lda 면 범인은 가우시안이 아니라 조건부 독립 가정이다.
+→ gnb ≈ lda << rf 면 범인은 선형/가우시안 경계 자체다.
+→ rf ≈ lda 면 신호가 거의 선형이라는 뜻이고, RF 를 쓸 근거가 약해진다.
