@@ -1,0 +1,718 @@
+필터: tcp port 443 and ( host 160.79.104.10)
+pcap: out/anthropic_strict_f140_haiku_20261205_131622.pcap  log: out/anthropic_strict_f140_haiku_log.jsonl
+tcpdump PID=926428, 2초 워밍업...
+선별 적용: out/qfile_full3way_140.json -> 140문항
+문항 140개 / 템플릿 123개 (신뢰구간의 독립 표본 수는 문항이 아니라 템플릿 쪽이다)
+문항 140개 / 템플릿 123개
+조건: think_low, think_medium, think_high, think_xhigh, think_max  패딩(공백수): {'think_low': 3, 'think_medium': 0, 'think_high': 2, 'think_xhigh': 1, 'think_max': 3}
+총 700콜
+[1/700] q35 think_low      arm=free_full  ttft=9018.6ms out=3114 think=2173 sig=5780 chars=1042/- $0.00
+[2/700] q35 think_medium   arm=free_full  ttft=10023.8ms out=3556 think=2534 sig=6940 chars=1130/- $0.00
+[3/700] q35 think_high     arm=free_full  ttft=14282.4ms out=4811 think=3755 sig=9252 chars=1184/- $0.01
+[4/700] q35 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=22788 chars=0/- [잘림] $0.01
+[5/700] q35 think_xhigh    arm=free_full  ttft=25270.2ms out=7754 think=6302 sig=15972 chars=1575/- $0.01
+[6/700] q666 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33316 chars=0/- [잘림] $0.02
+[7/700] q666 think_high     arm=free_full  ttft=5277.8ms out=1976 think=839 sig=3896 chars=1134/- $0.02
+[8/700] q666 think_xhigh    arm=free_full  ttft=14952.5ms out=4012 think=2766 sig=9704 chars=1236/- $0.02
+[9/700] q666 think_medium   arm=free_full  ttft=2418.0ms out=1507 think=371 sig=2228 chars=1113/- $0.02
+[10/700] q666 think_low      arm=free_full  ttft=1432.5ms out=1172 think=162 sig=1440 chars=1001/- $0.02
+[11/700] q589 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32760 chars=0/- [잘림] $0.03
+[12/700] q589 think_high     arm=free_full  ttft=12286.2ms out=4329 think=2066 sig=7656 chars=2358/- $0.03
+[13/700] q589 think_xhigh    arm=free_full  ttft=25404.1ms out=7041 think=4664 sig=16100 chars=2492/- $0.03
+[14/700] q589 think_low      arm=free_full  ttft=4978.7ms out=2695 think=682 sig=3132 chars=2094/- $0.03
+[15/700] q589 think_medium   arm=free_full  ttft=5685.4ms out=2147 think=917 sig=3916 chars=1272/- $0.04
+[16/700] q396 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28980 chars=0/- [잘림] $0.04
+[17/700] q396 think_high     arm=free_full  ttft=5622.4ms out=1924 think=1052 sig=3944 chars=918/- $0.04
+[18/700] q396 think_xhigh    arm=free_full  ttft=8541.7ms out=2510 think=1699 sig=5912 chars=857/- $0.04
+[19/700] q396 think_medium   arm=free_full  ttft=4187.3ms out=1580 think=759 sig=3232 chars=857/- $0.04
+[20/700] q396 think_low      arm=free_full  ttft=5020.8ms out=1756 think=911 sig=3472 chars=876/- $0.04
+[21/700] q397 think_xhigh    arm=free_full  ttft=25756.5ms out=5855 think=4737 sig=15964 chars=1150/- $0.05
+[22/700] q397 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=31112 chars=0/- [잘림] $0.05
+[23/700] q397 think_medium   arm=free_full  ttft=2997.9ms out=1605 think=499 sig=2480 chars=1183/- $0.05
+[24/700] q397 think_low      arm=free_full  ttft=4241.1ms out=1822 think=652 sig=2960 chars=1253/- $0.05
+[25/700] q397 think_high     arm=free_full  ttft=4458.8ms out=1767 think=744 sig=3320 chars=1073/- $0.05
+[26/700] q373 think_low      arm=free_full  ttft=1565.6ms out=1175 think=255 sig=1612 chars=986/- $0.06
+[27/700] q373 think_high     arm=free_full  ttft=4598.2ms out=1935 think=818 sig=3220 chars=1223/- $0.06
+[28/700] q373 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=28620 chars=0/- [잘림] $0.06
+[29/700] q373 think_xhigh    arm=free_full  ttft=12014.7ms out=3598 think=2292 sig=7820 chars=1404/- $0.06
+[30/700] q373 think_medium   arm=free_full  ttft=2092.5ms out=1241 think=314 sig=1704 chars=970/- $0.06
+[31/700] q361 think_high     arm=free_full  ttft=4518.7ms out=1658 think=750 sig=3144 chars=972/- $0.06
+[32/700] q361 think_low      arm=free_full  ttft=2501.8ms out=1280 think=390 sig=2096 chars=945/- $0.06
+[33/700] q361 think_medium   arm=free_full  ttft=3676.4ms out=1490 think=591 sig=2504 chars=977/- $0.07
+[34/700] q361 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=30640 chars=0/- [잘림] $0.07
+[35/700] q361 think_xhigh    arm=free_full  ttft=9137.6ms out=2665 think=1686 sig=6188 chars=1032/- $0.07
+[36/700] q34 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27012 chars=0/- [잘림] $0.08
+[37/700] q34 think_high     arm=free_full  ttft=6615.6ms out=2208 think=1352 sig=4156 chars=958/- $0.08
+[38/700] q34 think_xhigh    arm=free_full  ttft=9490.6ms out=2599 think=1901 sig=5832 chars=785/- $0.08
+[39/700] q34 think_low      arm=free_full  ttft=5902.6ms out=1850 think=1123 sig=3500 chars=801/- $0.08
+[40/700] q34 think_medium   arm=free_full  ttft=3646.0ms out=1492 think=682 sig=2684 chars=936/- $0.08
+[41/700] q60 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29720 chars=0/- [잘림] $0.08
+[42/700] q60 think_low      arm=free_full  ttft=44835.1ms out=9216 think=8856 sig=25140 chars=387/- [잘림] $0.09
+[43/700] q60 think_xhigh    arm=free_full  ttft=Nonems out=9216 think=9216 sig=27140 chars=0/- [잘림] $0.09
+[44/700] q60 think_medium   arm=free_full  ttft=30062.1ms out=7859 think=6248 sig=18120 chars=1604/- $0.10
+[45/700] q60 think_high     arm=free_full  ttft=Nonems out=9216 think=9216 sig=27188 chars=0/- [잘림] $0.10
+[46/700] q375 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29348 chars=0/- [잘림] $0.11
+[47/700] q375 think_low      arm=free_full  ttft=6448.4ms out=2078 think=982 sig=3576 chars=1171/- $0.11
+[48/700] q375 think_xhigh    arm=free_full  ttft=33853.1ms out=8289 think=6883 sig=20408 chars=1439/- $0.11
+[49/700] q375 think_medium   arm=free_full  ttft=6192.9ms out=2317 think=1131 sig=4264 chars=1230/- $0.11
+[50/700] q375 think_high     arm=free_full  ttft=11239.2ms out=3249 think=2117 sig=7360 chars=1182/- $0.12
+[51/700] q234 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28844 chars=0/- [잘림] $0.12
+[52/700] q234 think_medium   arm=free_full  ttft=7642.5ms out=2613 think=1518 sig=5340 chars=1133/- $0.12
+[53/700] q234 think_xhigh    arm=free_full  ttft=13934.6ms out=4352 think=3127 sig=9504 chars=1313/- $0.12
+[54/700] q234 think_high     arm=free_full  ttft=8213.2ms out=2780 think=1648 sig=5580 chars=1123/- $0.12
+[55/700] q234 think_low      arm=free_full  ttft=6298.8ms out=2288 think=1385 sig=4188 chars=933/- $0.13
+[56/700] q464 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29508 chars=0/- [잘림] $0.13
+[57/700] q464 think_medium   arm=free_full  ttft=5373.5ms out=1747 think=933 sig=3664 chars=861/- $0.13
+[58/700] q464 think_high     arm=free_full  ttft=5640.0ms out=1921 think=982 sig=3676 chars=1026/- $0.13
+[59/700] q464 think_low      arm=free_full  ttft=3426.4ms out=1237 think=571 sig=2544 chars=713/- $0.13
+[60/700] q464 think_xhigh    arm=free_full  ttft=8281.7ms out=2258 think=1479 sig=5340 chars=842/- $0.13
+[61/700] q618 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=31032 chars=0/- [잘림] $0.14
+[62/700] q618 think_high     arm=free_full  ttft=11005.6ms out=3877 think=1844 sig=6976 chars=2123/- $0.14
+[63/700] q618 think_xhigh    arm=free_full  ttft=22653.7ms out=6205 think=4197 sig=14204 chars=2104/- $0.14
+[64/700] q618 think_medium   arm=free_full  ttft=6313.1ms out=2769 think=1005 sig=4224 chars=1864/- $0.15
+[65/700] q618 think_low      arm=free_full  ttft=5653.7ms out=1917 think=881 sig=3916 chars=1071/- $0.15
+[66/700] q414 think_high     arm=free_full  ttft=11778.9ms out=3411 think=2158 sig=7592 chars=1329/- $0.15
+[67/700] q414 think_xhigh    arm=free_full  ttft=29106.0ms out=6778 think=5781 sig=18684 chars=1015/- $0.15
+[68/700] q414 think_low      arm=free_full  ttft=7507.1ms out=2766 think=1360 sig=5032 chars=1443/- $0.15
+[69/700] q414 think_medium   arm=free_full  ttft=8992.7ms out=2880 think=1685 sig=6228 chars=1248/- $0.15
+[70/700] q414 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31008 chars=0/- [잘림] $0.16
+[71/700] q203 think_xhigh    arm=free_full  ttft=3007.0ms out=1395 think=580 sig=2220 chars=901/- $0.16
+[72/700] q203 think_medium   arm=free_full  ttft=3280.4ms out=1663 think=698 sig=2556 chars=1119/- $0.16
+[73/700] q203 think_max      arm=free_full  ttft=24183.5ms out=6670 think=5746 sig=15272 chars=1012/- $0.16
+[74/700] q203 think_low      arm=free_full  ttft=2899.2ms out=1448 think=560 sig=2232 chars=975/- $0.16
+[75/700] q203 think_high     arm=free_full  ttft=2530.8ms out=1288 think=461 sig=1944 chars=927/- $0.17
+[76/700] q587 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32392 chars=0/- [잘림] $0.17
+[77/700] q587 think_high     arm=free_full  ttft=9517.6ms out=3005 think=1585 sig=6104 chars=1473/- $0.17
+[78/700] q587 think_xhigh    arm=free_full  ttft=22548.4ms out=5500 think=4213 sig=14468 chars=1331/- $0.17
+[79/700] q587 think_medium   arm=free_full  ttft=6376.7ms out=2214 think=958 sig=4200 chars=1284/- $0.18
+[80/700] q587 think_low      arm=free_full  ttft=6355.9ms out=1905 think=853 sig=3664 chars=1080/- $0.18
+[81/700] q428 think_medium   arm=free_full  ttft=7742.8ms out=2567 think=1328 sig=4868 chars=1390/- $0.18
+[82/700] q428 think_xhigh    arm=free_full  ttft=38608.6ms out=9200 think=7768 sig=23916 chars=1556/- $0.18
+[83/700] q428 think_low      arm=free_full  ttft=8205.5ms out=2697 think=1461 sig=5288 chars=1312/- $0.18
+[84/700] q428 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28340 chars=0/- [잘림] $0.19
+[85/700] q428 think_high     arm=free_full  ttft=9301.1ms out=2926 think=1747 sig=5812 chars=1294/- $0.19
+[86/700] q385 think_xhigh    arm=free_full  ttft=6603.4ms out=2001 think=1167 sig=4196 chars=857/- $0.19
+[87/700] q385 think_medium   arm=free_full  ttft=2846.4ms out=1292 think=450 sig=2232 chars=918/- $0.19
+[88/700] q385 think_high     arm=free_full  ttft=5109.0ms out=1738 think=917 sig=3588 chars=872/- $0.19
+[89/700] q385 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27024 chars=0/- [잘림] $0.20
+[90/700] q385 think_low      arm=free_full  ttft=2539.2ms out=1223 think=419 sig=2168 chars=869/- $0.20
+[91/700] q398 think_medium   arm=free_full  ttft=3734.9ms out=1595 think=619 sig=2744 chars=998/- $0.20
+[92/700] q398 think_high     arm=free_full  ttft=5478.3ms out=1762 think=870 sig=3588 chars=919/- $0.20
+[93/700] q398 think_xhigh    arm=free_full  ttft=19608.7ms out=5029 think=3797 sig=12696 chars=1334/- $0.20
+[94/700] q398 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29916 chars=0/- [잘림] $0.21
+[95/700] q398 think_low      arm=free_full  ttft=2663.8ms out=1236 think=391 sig=2080 chars=883/- $0.21
+[96/700] q108 think_high     arm=free_full  ttft=15329.5ms out=3938 think=3167 sig=10012 chars=808/- $0.21
+[97/700] q108 think_low      arm=free_full  ttft=12585.1ms out=2962 think=2343 sig=7220 chars=660/- $0.21
+[98/700] q108 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28956 chars=0/- [잘림] $0.21
+[99/700] q108 think_medium   arm=free_full  ttft=12913.5ms out=3323 think=2608 sig=8216 chars=743/- $0.22
+[100/700] q108 think_xhigh    arm=free_full  ttft=Nonems out=9216 think=9216 sig=27708 chars=0/- [잘림] $0.22
+[101/700] q413 think_low      arm=free_full  ttft=2727.0ms out=1222 think=445 sig=2228 chars=871/- $0.22
+[102/700] q413 think_high     arm=free_full  ttft=6182.7ms out=2399 think=1125 sig=4060 chars=1517/- $0.22
+[103/700] q413 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27684 chars=0/- [잘림] $0.23
+[104/700] q413 think_xhigh    arm=free_full  ttft=8124.0ms out=2752 think=1535 sig=5128 chars=1278/- $0.23
+[105/700] q413 think_medium   arm=free_full  ttft=3510.7ms out=1512 think=548 sig=2364 chars=1015/- $0.23
+[106/700] q621 think_low      arm=free_full  ttft=4004.6ms out=2192 think=653 sig=3144 chars=1595/- $0.23
+[107/700] q621 think_xhigh    arm=free_full  ttft=18367.5ms out=6410 think=3268 sig=11220 chars=3268/- $0.23
+[108/700] q621 think_medium   arm=free_full  ttft=4499.6ms out=2781 think=791 sig=3604 chars=2126/- $0.24
+[109/700] q621 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31844 chars=0/- [잘림] $0.24
+[110/700] q621 think_high     arm=free_full  ttft=7805.3ms out=3644 think=1285 sig=5444 chars=2498/- $0.24
+[111/700] q672 think_low      arm=free_full  ttft=1760.8ms out=1158 think=386 sig=1952 chars=807/- $0.24
+[112/700] q672 think_medium   arm=free_full  ttft=1800.0ms out=1107 think=380 sig=1756 chars=780/- $0.24
+[113/700] q672 think_xhigh    arm=free_full  ttft=2930.2ms out=1272 think=625 sig=2692 chars=694/- $0.24
+[114/700] q672 think_max      arm=free_full  ttft=23235.6ms out=7029 think=5723 sig=17804 chars=1386/- $0.25
+[115/700] q672 think_high     arm=free_full  ttft=1906.5ms out=1154 think=378 sig=1844 chars=818/- $0.25
+[116/700] q376 think_low      arm=free_full  ttft=3298.1ms out=1574 think=569 sig=2364 chars=1047/- $0.25
+[117/700] q376 think_high     arm=free_full  ttft=5293.4ms out=1757 think=906 sig=3256 chars=883/- $0.25
+[118/700] q376 think_medium   arm=free_full  ttft=4191.6ms out=1516 think=715 sig=2768 chars=810/- $0.25
+[119/700] q376 think_xhigh    arm=free_full  ttft=9805.7ms out=2742 think=1700 sig=5480 chars=1080/- $0.25
+[120/700] q376 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27096 chars=0/- [잘림] $0.26
+[121/700] q508 think_low      arm=free_full  ttft=3462.8ms out=2277 think=486 sig=2552 chars=1844/- $0.26
+[122/700] q508 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=37208 chars=0/- [잘림] $0.26
+[123/700] q508 think_xhigh    arm=free_full  ttft=19488.9ms out=7120 think=3075 sig=11124 chars=4183/- $0.27
+[124/700] q508 think_medium   arm=free_full  ttft=3396.4ms out=2874 think=528 sig=3032 chars=2427/- $0.27
+[125/700] q508 think_high     arm=free_full  ttft=8691.6ms out=4614 think=1381 sig=6240 chars=3358/- $0.27
+[126/700] q83 think_low      arm=free_full  ttft=3250.1ms out=1535 think=851 sig=2312 chars=773/- $0.27
+[127/700] q83 think_medium   arm=free_full  ttft=3061.2ms out=1750 think=749 sig=2204 chars=1121/- $0.27
+[128/700] q83 think_xhigh    arm=free_full  ttft=7194.3ms out=3276 think=2018 sig=4596 chars=1462/- $0.27
+[129/700] q83 think_max      arm=free_full  ttft=22699.1ms out=7619 think=6310 sig=14480 chars=1457/- $0.28
+[130/700] q83 think_high     arm=free_full  ttft=5337.0ms out=2717 think=1390 sig=3552 chars=1533/- $0.28
+[131/700] q804 think_xhigh    arm=free_full  ttft=2647.4ms out=1325 think=542 sig=2136 chars=758/- $0.28
+[132/700] q804 think_max      arm=free_full  ttft=26408.7ms out=7229 think=6194 sig=18076 chars=1071/- $0.28
+[133/700] q804 think_medium   arm=free_full  ttft=2225.8ms out=1116 think=422 sig=1736 chars=696/- $0.28
+[134/700] q804 think_low      arm=free_full  ttft=2072.5ms out=1125 think=356 sig=1596 chars=743/- $0.28
+[135/700] q804 think_high     arm=free_full  ttft=2474.6ms out=1426 think=542 sig=2024 chars=842/- $0.28
+[136/700] q10 think_medium   arm=free_full  ttft=4065.4ms out=1572 think=722 sig=2536 chars=914/- $0.28
+[137/700] q10 think_xhigh    arm=free_full  ttft=5798.9ms out=1794 think=1043 sig=3716 chars=777/- $0.29
+[138/700] q10 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=26616 chars=0/- [잘림] $0.29
+[139/700] q10 think_low      arm=free_full  ttft=3406.9ms out=1417 think=531 sig=2088 chars=921/- $0.29
+[140/700] q10 think_high     arm=free_full  ttft=3874.8ms out=1508 think=648 sig=2476 chars=895/- $0.29
+[141/700] q371 think_low      arm=free_full  ttft=3592.8ms out=1531 think=623 sig=2552 chars=991/- $0.29
+[142/700] q371 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=28636 chars=0/- [잘림] $0.30
+[143/700] q371 think_xhigh    arm=free_full  ttft=11220.0ms out=3058 think=2246 sig=7072 chars=900/- $0.30
+[144/700] q371 think_high     arm=free_full  ttft=6554.5ms out=2067 think=1131 sig=4072 chars=1037/- $0.30
+[145/700] q371 think_medium   arm=free_full  ttft=7122.1ms out=2091 think=1303 sig=4576 chars=843/- $0.30
+[146/700] q729 think_high     arm=free_full  ttft=2248.8ms out=1375 think=411 sig=2180 chars=1010/- $0.30
+[147/700] q729 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=30376 chars=0/- [잘림] $0.31
+[148/700] q729 think_medium   arm=free_full  ttft=2346.6ms out=1287 think=402 sig=2112 chars=917/- $0.31
+[149/700] q729 think_xhigh    arm=free_full  ttft=3394.3ms out=1389 think=652 sig=3160 chars=770/- $0.31
+[150/700] q729 think_low      arm=free_full  ttft=1889.6ms out=1336 think=313 sig=1908 chars=1062/- $0.31
+[151/700] q416 think_high     arm=free_full  ttft=6580.1ms out=2114 think=1051 sig=3928 chars=1096/- $0.31
+[152/700] q416 think_medium   arm=free_full  ttft=6189.3ms out=2002 think=945 sig=3516 chars=1115/- $0.31
+[153/700] q416 think_xhigh    arm=free_full  ttft=6172.8ms out=1791 think=1130 sig=4308 chars=697/- $0.31
+[154/700] q416 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28876 chars=0/- [잘림] $0.32
+[155/700] q416 think_low      arm=free_full  ttft=4820.3ms out=1835 think=746 sig=3024 chars=1134/- $0.32
+[156/700] q582 think_medium   arm=free_full  ttft=7458.9ms out=2661 think=1211 sig=4644 chars=1475/- $0.32
+[157/700] q582 think_high     arm=free_full  ttft=10212.7ms out=3569 think=1706 sig=6172 chars=1894/- $0.32
+[158/700] q582 think_low      arm=free_full  ttft=4840.4ms out=2118 think=700 sig=3252 chars=1450/- $0.32
+[159/700] q582 think_xhigh    arm=free_full  ttft=24326.1ms out=6485 think=4497 sig=15244 chars=2027/- $0.32
+[160/700] q582 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31724 chars=0/- [잘림] $0.33
+[161/700] q36 think_high     arm=free_full  ttft=13345.9ms out=4238 think=3117 sig=7984 chars=1235/- $0.33
+[162/700] q36 think_medium   arm=free_full  ttft=7120.0ms out=2631 think=1723 sig=5068 chars=1036/- $0.33
+[163/700] q36 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=22944 chars=0/- [잘림] $0.34
+[164/700] q36 think_xhigh    arm=free_full  ttft=20078.0ms out=6083 think=4989 sig=13456 chars=1211/- $0.34
+[165/700] q36 think_low      arm=free_full  ttft=8207.0ms out=2548 think=1579 sig=4644 chars=1022/- $0.34
+[166/700] q584 think_low      arm=free_full  ttft=2257.3ms out=2306 think=319 sig=2032 chars=2026/- $0.34
+[167/700] q584 think_medium   arm=free_full  ttft=3774.1ms out=2599 think=571 sig=2896 chars=2061/- $0.34
+[168/700] q584 think_xhigh    arm=free_full  ttft=17928.4ms out=5667 think=3046 sig=10572 chars=2764/- $0.35
+[169/700] q584 think_high     arm=free_full  ttft=6233.1ms out=3999 think=977 sig=4204 chars=3005/- $0.35
+[170/700] q584 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34608 chars=0/- [잘림] $0.35
+[171/700] q435 think_medium   arm=free_full  ttft=10662.9ms out=2934 think=1954 sig=6892 chars=1043/- $0.35
+[172/700] q435 think_low      arm=free_full  ttft=6932.1ms out=2154 think=1160 sig=4360 chars=1155/- $0.36
+[173/700] q435 think_high     arm=free_full  ttft=11864.6ms out=3288 think=2180 sig=7432 chars=1184/- $0.36
+[174/700] q435 think_xhigh    arm=free_full  ttft=39960.1ms out=8938 think=7775 sig=24028 chars=1203/- $0.36
+[175/700] q435 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29496 chars=0/- [잘림] $0.37
+[176/700] q390 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=25860 chars=0/- [잘림] $0.37
+[177/700] q390 think_medium   arm=free_full  ttft=3522.3ms out=1618 think=656 sig=2376 chars=1033/- $0.37
+[178/700] q390 think_xhigh    arm=free_full  ttft=6185.9ms out=2284 think=1287 sig=3952 chars=1051/- $0.37
+[179/700] q390 think_low      arm=free_full  ttft=2104.3ms out=1143 think=315 sig=1528 chars=863/- $0.37
+[180/700] q390 think_high     arm=free_full  ttft=4719.7ms out=1831 think=897 sig=3020 chars=965/- $0.37
+[181/700] q384 think_medium   arm=free_full  ttft=2418.1ms out=1256 think=375 sig=2016 chars=919/- $0.38
+[182/700] q384 think_xhigh    arm=free_full  ttft=7940.9ms out=2545 think=1561 sig=5688 chars=1028/- $0.38
+[183/700] q384 think_low      arm=free_full  ttft=3122.5ms out=1304 think=499 sig=2388 chars=833/- $0.38
+[184/700] q384 think_high     arm=free_full  ttft=4688.9ms out=1857 think=800 sig=3172 chars=1109/- $0.38
+[185/700] q384 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29044 chars=0/- [잘림] $0.38
+[186/700] q59 think_high     arm=free_full  ttft=30156.3ms out=7930 think=6468 sig=17884 chars=1530/- $0.39
+[187/700] q59 think_xhigh    arm=free_full  ttft=Nonems out=9216 think=9216 sig=24360 chars=0/- [잘림] $0.39
+[188/700] q59 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=30988 chars=0/- [잘림] $0.40
+[189/700] q59 think_low      arm=free_full  ttft=13925.1ms out=3477 think=2588 sig=8916 chars=923/- $0.40
+[190/700] q59 think_medium   arm=free_full  ttft=11875.7ms out=4012 think=2543 sig=7888 chars=1489/- $0.40
+[191/700] q579 think_high     arm=free_full  ttft=6202.8ms out=4125 think=1091 sig=5088 chars=3110/- $0.40
+[192/700] q579 think_xhigh    arm=free_full  ttft=15696.9ms out=4894 think=2732 sig=10180 chars=2213/- $0.40
+[193/700] q579 think_low      arm=free_full  ttft=4458.8ms out=2902 think=676 sig=3336 chars=2289/- $0.41
+[194/700] q579 think_medium   arm=free_full  ttft=6049.2ms out=3287 think=909 sig=4188 chars=2526/- $0.41
+[195/700] q579 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=36248 chars=0/- [잘림] $0.41
+[196/700] q469 think_low      arm=free_full  ttft=2651.9ms out=1292 think=374 sig=1984 chars=958/- $0.41
+[197/700] q469 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27688 chars=0/- [잘림] $0.42
+[198/700] q469 think_xhigh    arm=free_full  ttft=8000.2ms out=2510 think=1486 sig=5128 chars=1077/- $0.42
+[199/700] q469 think_high     arm=free_full  ttft=4661.7ms out=1719 think=844 sig=3452 chars=912/- $0.42
+[200/700] q469 think_medium   arm=free_full  ttft=3392.9ms out=1266 think=575 sig=2568 chars=731/- $0.42
+[201/700] q457 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=28596 chars=0/- [잘림] $0.42
+[202/700] q457 think_high     arm=free_full  ttft=5961.6ms out=2072 think=1068 sig=3888 chars=1066/- $0.43
+[203/700] q457 think_medium   arm=free_full  ttft=4415.9ms out=2024 think=794 sig=3012 chars=1271/- $0.43
+[204/700] q457 think_low      arm=free_full  ttft=2828.4ms out=1408 think=504 sig=2340 chars=939/- $0.43
+[205/700] q457 think_xhigh    arm=free_full  ttft=12836.1ms out=3496 think=2502 sig=7960 chars=1035/- $0.43
+[206/700] q782 think_max      arm=free_full  ttft=11657.0ms out=3632 think=2875 sig=8880 chars=876/- $0.43
+[207/700] q782 think_xhigh    arm=free_full  ttft=1043.1ms out=668 think=138 sig=1132 chars=594/- $0.43
+[208/700] q782 think_low      arm=free_full  ttft=884.2ms out=660 think=121 sig=1060 chars=654/- $0.43
+[209/700] q782 think_high     arm=free_full  ttft=929.6ms out=693 think=137 sig=1132 chars=636/- $0.43
+[210/700] q782 think_medium   arm=free_full  ttft=1091.6ms out=708 think=146 sig=1144 chars=645/- $0.43
+[211/700] q565 think_high     arm=free_full  ttft=12426.7ms out=3923 think=2110 sig=7852 chars=1861/- $0.43
+[212/700] q565 think_medium   arm=free_full  ttft=7614.0ms out=2757 think=1247 sig=5028 chars=1556/- $0.44
+[213/700] q565 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34796 chars=0/- [잘림] $0.44
+[214/700] q565 think_low      arm=free_full  ttft=4946.5ms out=2157 think=690 sig=3408 chars=1547/- $0.44
+[215/700] q565 think_xhigh    arm=free_full  ttft=23911.6ms out=7047 think=4461 sig=15732 chars=2694/- $0.45
+[216/700] q580 think_xhigh    arm=free_full  ttft=22311.2ms out=6942 think=4255 sig=14488 chars=2800/- $0.45
+[217/700] q580 think_low      arm=free_full  ttft=5837.5ms out=2223 think=899 sig=4048 chars=1334/- $0.45
+[218/700] q580 think_medium   arm=free_full  ttft=8800.7ms out=3197 think=1391 sig=5564 chars=1903/- $0.45
+[219/700] q580 think_high     arm=free_full  ttft=8341.0ms out=3176 think=1481 sig=5920 chars=1764/- $0.45
+[220/700] q580 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31604 chars=0/- [잘림] $0.46
+[221/700] q447 think_low      arm=free_full  ttft=4026.9ms out=1826 think=757 sig=2804 chars=1087/- $0.46
+[222/700] q447 think_xhigh    arm=free_full  ttft=7372.8ms out=2791 think=1535 sig=4984 chars=1433/- $0.46
+[223/700] q447 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=26852 chars=0/- [잘림] $0.46
+[224/700] q447 think_high     arm=free_full  ttft=5465.7ms out=2073 think=1029 sig=3672 chars=1109/- $0.47
+[225/700] q447 think_medium   arm=free_full  ttft=2860.7ms out=1514 think=518 sig=2108 chars=1216/- $0.47
+[226/700] q590 think_high     arm=free_full  ttft=9235.0ms out=3767 think=1493 sig=5688 chars=2395/- $0.47
+[227/700] q590 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31648 chars=0/- [잘림] $0.47
+[228/700] q590 think_xhigh    arm=free_full  ttft=17283.7ms out=5984 think=3110 sig=10876 chars=2984/- $0.48
+[229/700] q590 think_medium   arm=free_full  ttft=5268.3ms out=2957 think=818 sig=3628 chars=2233/- $0.48
+[230/700] q590 think_low      arm=free_full  ttft=1681.5ms out=1801 think=208 sig=1608 chars=1655/- $0.48
+[231/700] q418 think_xhigh    arm=free_full  ttft=6693.5ms out=2111 think=1307 sig=4796 chars=858/- $0.48
+[232/700] q418 think_low      arm=free_full  ttft=2761.4ms out=1197 think=439 sig=2208 chars=782/- $0.48
+[233/700] q418 think_high     arm=free_full  ttft=6902.0ms out=2187 think=1280 sig=4648 chars=944/- $0.48
+[234/700] q418 think_medium   arm=free_full  ttft=2896.4ms out=1142 think=461 sig=2220 chars=703/- $0.48
+[235/700] q418 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28440 chars=0/- [잘림] $0.49
+[236/700] q369 think_high     arm=free_full  ttft=3666.6ms out=1609 think=611 sig=2508 chars=1088/- $0.49
+[237/700] q369 think_low      arm=free_full  ttft=1054.4ms out=894 think=138 sig=1164 chars=819/- $0.49
+[238/700] q369 think_medium   arm=free_full  ttft=3538.4ms out=1506 think=602 sig=2480 chars=950/- $0.49
+[239/700] q369 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27604 chars=0/- [잘림] $0.49
+[240/700] q369 think_xhigh    arm=free_full  ttft=5278.7ms out=1863 think=893 sig=3056 chars=1039/- $0.49
+[241/700] q627 think_medium   arm=free_full  ttft=2541.0ms out=1576 think=398 sig=2324 chars=1197/- $0.49
+[242/700] q627 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32712 chars=0/- [잘림] $0.50
+[243/700] q627 think_xhigh    arm=free_full  ttft=7003.6ms out=2499 think=1229 sig=5232 chars=1276/- $0.50
+[244/700] q627 think_high     arm=free_full  ttft=5210.0ms out=2379 think=820 sig=3760 chars=1602/- $0.50
+[245/700] q627 think_low      arm=free_full  ttft=1950.4ms out=1360 think=293 sig=1964 chars=1069/- $0.50
+[246/700] q436 think_high     arm=free_full  ttft=3604.1ms out=1518 think=640 sig=2960 chars=904/- $0.50
+[247/700] q436 think_low      arm=free_full  ttft=2435.7ms out=1985 think=372 sig=1948 chars=1740/- $0.50
+[248/700] q436 think_medium   arm=free_full  ttft=6075.0ms out=2397 think=970 sig=3640 chars=1507/- $0.51
+[249/700] q436 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29528 chars=0/- [잘림] $0.51
+[250/700] q436 think_xhigh    arm=free_full  ttft=12089.2ms out=3399 think=2214 sig=7464 chars=1243/- $0.51
+[251/700] q463 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27668 chars=0/- [잘림] $0.52
+[252/700] q463 think_high     arm=free_full  ttft=3894.1ms out=1475 think=624 sig=2628 chars=935/- $0.52
+[253/700] q463 think_xhigh    arm=free_full  ttft=10136.4ms out=2926 think=1864 sig=5852 chars=1135/- $0.52
+[254/700] q463 think_medium   arm=free_full  ttft=3094.4ms out=1398 think=503 sig=2244 chars=952/- $0.52
+[255/700] q463 think_low      arm=free_full  ttft=2465.5ms out=1278 think=414 sig=2056 chars=924/- $0.52
+[256/700] q754 think_medium   arm=free_full  ttft=1620.4ms out=856 think=285 sig=1552 chars=573/- $0.52
+[257/700] q754 think_low      arm=free_full  ttft=1245.8ms out=850 think=211 sig=1324 chars=630/- $0.52
+[258/700] q754 think_high     arm=free_full  ttft=1566.2ms out=1004 think=249 sig=1460 chars=752/- $0.52
+[259/700] q754 think_max      arm=free_full  ttft=8226.4ms out=2633 think=1874 sig=5976 chars=760/- $0.52
+[260/700] q754 think_xhigh    arm=free_full  ttft=1965.3ms out=1077 think=377 sig=1848 chars=699/- $0.52
+[261/700] q368 think_high     arm=free_full  ttft=4850.4ms out=1610 think=820 sig=3312 chars=857/- $0.52
+[262/700] q368 think_medium   arm=free_full  ttft=3528.1ms out=1449 think=583 sig=2452 chars=944/- $0.52
+[263/700] q368 think_low      arm=free_full  ttft=2649.6ms out=1239 think=414 sig=1980 chars=986/- $0.53
+[264/700] q368 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27656 chars=0/- [잘림] $0.53
+[265/700] q368 think_xhigh    arm=free_full  ttft=8081.5ms out=2658 think=1486 sig=4952 chars=1288/- $0.53
+[266/700] q404 think_high     arm=free_full  ttft=4894.7ms out=1815 think=896 sig=3452 chars=1065/- $0.53
+[267/700] q404 think_medium   arm=free_full  ttft=5763.2ms out=2070 think=1138 sig=4040 chars=1076/- $0.53
+[268/700] q404 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29384 chars=0/- [잘림] $0.54
+[269/700] q404 think_low      arm=free_full  ttft=6124.2ms out=1988 think=1051 sig=3772 chars=1018/- $0.54
+[270/700] q404 think_xhigh    arm=free_full  ttft=13275.1ms out=3594 think=2589 sig=8420 chars=1157/- $0.54
+[271/700] q574 think_low      arm=free_full  ttft=4694.3ms out=2482 think=692 sig=3072 chars=1829/- $0.54
+[272/700] q574 think_medium   arm=free_full  ttft=6574.5ms out=2789 think=996 sig=4120 chars=1834/- $0.54
+[273/700] q574 think_high     arm=free_full  ttft=8249.7ms out=3027 think=1320 sig=5584 chars=1748/- $0.54
+[274/700] q574 think_xhigh    arm=free_full  ttft=25011.5ms out=6795 think=4343 sig=14624 chars=2550/- $0.55
+[275/700] q574 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=30940 chars=0/- [잘림] $0.55
+[276/700] q353 think_medium   arm=free_full  ttft=2863.3ms out=1457 think=484 sig=2152 chars=1009/- $0.55
+[277/700] q353 think_high     arm=free_full  ttft=6362.4ms out=2290 think=1251 sig=4108 chars=1073/- $0.55
+[278/700] q353 think_low      arm=free_full  ttft=2199.0ms out=1306 think=336 sig=1716 chars=989/- $0.56
+[279/700] q353 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27216 chars=0/- [잘림] $0.56
+[280/700] q353 think_xhigh    arm=free_full  ttft=10353.6ms out=3306 think=2121 sig=6728 chars=1250/- $0.56
+[281/700] q577 think_high     arm=free_full  ttft=6514.9ms out=3078 think=969 sig=4316 chars=2241/- $0.56
+[282/700] q577 think_medium   arm=free_full  ttft=4810.1ms out=2914 think=637 sig=2904 chars=2442/- $0.56
+[283/700] q577 think_xhigh    arm=free_full  ttft=12797.7ms out=4703 think=2122 sig=7936 chars=2743/- $0.57
+[284/700] q577 think_low      arm=free_full  ttft=1732.9ms out=2168 think=200 sig=1660 chars=2046/- $0.57
+[285/700] q577 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33124 chars=0/- [잘림] $0.57
+[286/700] q411 think_high     arm=free_full  ttft=4625.2ms out=1847 think=789 sig=3188 chars=1119/- $0.57
+[287/700] q411 think_low      arm=free_full  ttft=2878.1ms out=1273 think=441 sig=2276 chars=902/- $0.57
+[288/700] q411 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=28536 chars=0/- [잘림] $0.58
+[289/700] q411 think_xhigh    arm=free_full  ttft=9864.4ms out=3082 think=1828 sig=6184 chars=1353/- $0.58
+[290/700] q411 think_medium   arm=free_full  ttft=3254.7ms out=1268 think=429 sig=2220 chars=915/- $0.58
+[291/700] q9 think_xhigh    arm=free_full  ttft=5885.5ms out=2005 think=1186 sig=3580 chars=849/- $0.58
+[292/700] q9 think_low      arm=free_full  ttft=6095.9ms out=2154 think=1146 sig=3364 chars=1056/- $0.58
+[293/700] q9 think_medium   arm=free_full  ttft=5332.4ms out=1972 think=1033 sig=3248 chars=981/- $0.58
+[294/700] q9 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=25856 chars=0/- [잘림] $0.59
+[295/700] q9 think_high     arm=free_full  ttft=7117.9ms out=2382 think=1474 sig=4240 chars=960/- $0.59
+[296/700] q662 think_xhigh    arm=free_full  ttft=12416.6ms out=3758 think=2136 sig=8368 chars=1699/- $0.59
+[297/700] q662 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32624 chars=0/- [잘림] $0.60
+[298/700] q662 think_high     arm=free_full  ttft=6857.3ms out=2504 think=1033 sig=4228 chars=1501/- $0.60
+[299/700] q662 think_medium   arm=free_full  ttft=5852.4ms out=2283 think=901 sig=4432 chars=1389/- $0.60
+[300/700] q662 think_low      arm=free_full  ttft=3097.3ms out=1774 think=469 sig=2776 chars=1313/- $0.60
+[301/700] q377 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=26736 chars=0/- [잘림] $0.60
+[302/700] q377 think_high     arm=free_full  ttft=4468.3ms out=1400 think=789 sig=2948 chars=678/- $0.61
+[303/700] q377 think_low      arm=free_full  ttft=1774.9ms out=1014 think=280 sig=1576 chars=791/- $0.61
+[304/700] q377 think_medium   arm=free_full  ttft=2466.3ms out=1149 think=388 sig=1968 chars=829/- $0.61
+[305/700] q377 think_xhigh    arm=free_full  ttft=6838.7ms out=2017 think=1310 sig=4484 chars=806/- $0.61
+[306/700] q417 think_low      arm=free_full  ttft=4918.4ms out=2021 think=993 sig=3200 chars=1111/- $0.61
+[307/700] q417 think_high     arm=free_full  ttft=6553.7ms out=2541 think=1310 sig=4200 chars=1466/- $0.61
+[308/700] q417 think_xhigh    arm=free_full  ttft=8759.8ms out=3044 think=1766 sig=5376 chars=1542/- $0.61
+[309/700] q417 think_medium   arm=free_full  ttft=3884.3ms out=1708 think=741 sig=2724 chars=1044/- $0.61
+[310/700] q417 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27940 chars=0/- [잘림] $0.62
+[311/700] q575 think_xhigh    arm=free_full  ttft=31511.1ms out=9216 think=5650 sig=18956 chars=3705/- [잘림] $0.62
+[312/700] q575 think_high     arm=free_full  ttft=5725.2ms out=3999 think=955 sig=4260 chars=3199/- $0.62
+[313/700] q575 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=36860 chars=0/- [잘림] $0.63
+[314/700] q575 think_low      arm=free_full  ttft=3236.3ms out=1994 think=464 sig=2792 chars=1648/- $0.63
+[315/700] q575 think_medium   arm=free_full  ttft=3741.1ms out=2580 think=597 sig=3224 chars=2094/- $0.63
+[316/700] q365 think_medium   arm=free_full  ttft=7691.3ms out=2336 think=1359 sig=4580 chars=1039/- $0.63
+[317/700] q365 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28284 chars=0/- [잘림] $0.64
+[318/700] q365 think_xhigh    arm=free_full  ttft=11997.6ms out=3001 think=2128 sig=7064 chars=899/- $0.64
+[319/700] q365 think_low      arm=free_full  ttft=3783.6ms out=1382 think=639 sig=2680 chars=763/- $0.64
+[320/700] q365 think_high     arm=free_full  ttft=6197.3ms out=1955 think=1036 sig=4084 chars=947/- $0.64
+[321/700] q586 think_low      arm=free_full  ttft=4933.5ms out=2459 think=822 sig=3560 chars=1668/- $0.64
+[322/700] q586 think_medium   arm=free_full  ttft=6336.5ms out=2909 think=1058 sig=4596 chars=1859/- $0.64
+[323/700] q586 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=30968 chars=0/- [잘림] $0.65
+[324/700] q586 think_high     arm=free_full  ttft=7857.5ms out=3609 think=1392 sig=5728 chars=2234/- $0.65
+[325/700] q586 think_xhigh    arm=free_full  ttft=23645.2ms out=6840 think=4286 sig=14092 chars=2588/- $0.65
+[326/700] q383 think_medium   arm=free_full  ttft=4735.2ms out=1803 think=788 sig=3136 chars=1101/- $0.65
+[327/700] q383 think_high     arm=free_full  ttft=6222.4ms out=2365 think=1020 sig=4148 chars=1482/- $0.65
+[328/700] q383 think_xhigh    arm=free_full  ttft=22411.9ms out=5537 think=4091 sig=13044 chars=1627/- $0.66
+[329/700] q383 think_low      arm=free_full  ttft=3125.0ms out=1467 think=450 sig=2208 chars=1109/- $0.66
+[330/700] q383 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=30972 chars=0/- [잘림] $0.66
+[331/700] q620 think_xhigh    arm=free_full  ttft=16983.4ms out=5749 think=2833 sig=9876 chars=3046/- $0.67
+[332/700] q620 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=36196 chars=0/- [잘림] $0.67
+[333/700] q620 think_high     arm=free_full  ttft=9523.8ms out=3827 think=1459 sig=5564 chars=2374/- $0.67
+[334/700] q620 think_low      arm=free_full  ttft=2975.7ms out=2737 think=386 sig=2280 chars=2418/- $0.67
+[335/700] q620 think_medium   arm=free_full  ttft=6600.3ms out=3185 think=1077 sig=4376 chars=2202/- $0.67
+[336/700] q407 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29152 chars=0/- [잘림] $0.68
+[337/700] q407 think_xhigh    arm=free_full  ttft=22285.6ms out=5420 think=4034 sig=12680 chars=1545/- $0.68
+[338/700] q407 think_high     arm=free_full  ttft=7233.3ms out=2519 think=1313 sig=4616 chars=1327/- $0.68
+[339/700] q407 think_medium   arm=free_full  ttft=6093.9ms out=2106 think=1049 sig=3948 chars=1202/- $0.68
+[340/700] q407 think_low      arm=free_full  ttft=2874.6ms out=1485 think=449 sig=2076 chars=1141/- $0.68
+[341/700] q752 think_medium   arm=free_full  ttft=1189.4ms out=751 think=170 sig=1252 chars=585/- $0.69
+[342/700] q752 think_max      arm=free_full  ttft=10652.6ms out=3060 think=2385 sig=7612 chars=724/- $0.69
+[343/700] q752 think_low      arm=free_full  ttft=1061.4ms out=659 think=128 sig=1144 chars=570/- $0.69
+[344/700] q752 think_high     arm=free_full  ttft=1346.3ms out=756 think=176 sig=1244 chars=590/- $0.69
+[345/700] q752 think_xhigh    arm=free_full  ttft=1594.8ms out=904 think=245 sig=1480 chars=685/- $0.69
+[346/700] q134 think_high     arm=free_full  ttft=4302.5ms out=2416 think=978 sig=3172 chars=1397/- $0.69
+[347/700] q134 think_medium   arm=free_full  ttft=3841.7ms out=2340 think=860 sig=3204 chars=1394/- $0.69
+[348/700] q134 think_xhigh    arm=free_full  ttft=4303.1ms out=2755 think=1021 sig=3352 chars=1834/- $0.69
+[349/700] q134 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=25668 chars=0/- [잘림] $0.70
+[350/700] q134 think_low      arm=free_full  ttft=3574.5ms out=2089 think=808 sig=2788 chars=1224/- $0.70
+[351/700] q406 think_medium   arm=free_full  ttft=2954.9ms out=1392 think=500 sig=2488 chars=949/- $0.70
+[352/700] q406 think_low      arm=free_full  ttft=3075.1ms out=1275 think=517 sig=2524 chars=805/- $0.70
+[353/700] q406 think_xhigh    arm=free_full  ttft=13217.0ms out=4068 think=2715 sig=8460 chars=1435/- $0.70
+[354/700] q406 think_high     arm=free_full  ttft=4544.7ms out=1670 think=732 sig=3272 chars=1009/- $0.70
+[355/700] q406 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29380 chars=0/- [잘림] $0.71
+[356/700] q427 think_medium   arm=free_full  ttft=4235.9ms out=1648 think=755 sig=3140 chars=946/- $0.71
+[357/700] q427 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29164 chars=0/- [잘림] $0.71
+[358/700] q427 think_xhigh    arm=free_full  ttft=13991.3ms out=3986 think=2830 sig=9052 chars=1243/- $0.71
+[359/700] q427 think_high     arm=free_full  ttft=5730.5ms out=2057 think=1020 sig=4076 chars=1092/- $0.72
+[360/700] q427 think_low      arm=free_full  ttft=4191.6ms out=1636 think=718 sig=3060 chars=958/- $0.72
+[361/700] q374 think_high     arm=free_full  ttft=7282.3ms out=2182 think=1239 sig=4636 chars=977/- $0.72
+[362/700] q374 think_medium   arm=free_full  ttft=6628.3ms out=1840 think=1135 sig=4148 chars=750/- $0.72
+[363/700] q374 think_low      arm=free_full  ttft=4318.7ms out=1414 think=681 sig=2736 chars=793/- $0.72
+[364/700] q374 think_xhigh    arm=free_full  ttft=15866.0ms out=3821 think=3172 sig=9916 chars=704/- $0.72
+[365/700] q374 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28536 chars=0/- [잘림] $0.73
+[366/700] q185 think_xhigh    arm=free_full  ttft=Nonems out=9216 think=9216 sig=22456 chars=0/- [잘림] $0.73
+[367/700] q185 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=23484 chars=0/- [잘림] $0.73
+[368/700] q185 think_low      arm=free_full  ttft=13579.6ms out=4333 think=2959 sig=8528 chars=1380/- $0.74
+[369/700] q185 think_high     arm=free_full  ttft=14131.9ms out=4401 think=3127 sig=9220 chars=1378/- $0.74
+[370/700] q185 think_medium   arm=free_full  ttft=14529.3ms out=4420 think=3100 sig=9148 chars=1416/- $0.74
+[371/700] q453 think_medium   arm=free_full  ttft=5812.4ms out=1899 think=1023 sig=3804 chars=921/- $0.74
+[372/700] q453 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27072 chars=0/- [잘림] $0.75
+[373/700] q453 think_low      arm=free_full  ttft=3763.7ms out=1397 think=656 sig=2672 chars=767/- $0.75
+[374/700] q453 think_high     arm=free_full  ttft=5926.8ms out=1881 think=1080 sig=3872 chars=847/- $0.75
+[375/700] q453 think_xhigh    arm=free_full  ttft=9725.1ms out=2872 think=1792 sig=6220 chars=1123/- $0.75
+[376/700] q394 think_medium   arm=free_full  ttft=3478.9ms out=1862 think=604 sig=2352 chars=1303/- $0.75
+[377/700] q394 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=25288 chars=0/- [잘림] $0.76
+[378/700] q394 think_low      arm=free_full  ttft=2920.6ms out=1571 think=516 sig=2008 chars=1105/- $0.76
+[379/700] q394 think_high     arm=free_full  ttft=7003.9ms out=2398 think=1384 sig=4392 chars=1081/- $0.76
+[380/700] q394 think_xhigh    arm=free_full  ttft=34091.9ms out=8350 think=7243 sig=19856 chars=1179/- $0.76
+[381/700] q466 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27704 chars=0/- [잘림] $0.77
+[382/700] q466 think_medium   arm=free_full  ttft=2068.3ms out=1237 think=232 sig=1568 chars=1082/- $0.77
+[383/700] q466 think_high     arm=free_full  ttft=4674.0ms out=1674 think=853 sig=3352 chars=875/- $0.77
+[384/700] q466 think_low      arm=free_full  ttft=1388.4ms out=784 think=161 sig=1336 chars=689/- $0.77
+[385/700] q466 think_xhigh    arm=free_full  ttft=6752.7ms out=2102 think=1278 sig=4460 chars=884/- $0.77
+[386/700] q594 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31596 chars=0/- [잘림] $0.77
+[387/700] q594 think_high     arm=free_full  ttft=5040.4ms out=3034 think=782 sig=3532 chars=2393/- $0.78
+[388/700] q594 think_medium   arm=free_full  ttft=5994.1ms out=2973 think=864 sig=3828 chars=2192/- $0.78
+[389/700] q594 think_low      arm=free_full  ttft=5500.3ms out=3144 think=797 sig=3552 chars=2439/- $0.78
+[390/700] q594 think_xhigh    arm=free_full  ttft=13998.9ms out=4715 think=2411 sig=8152 chars=2342/- $0.78
+[391/700] q583 think_high     arm=free_full  ttft=6472.5ms out=3342 think=1073 sig=4500 chars=2346/- $0.78
+[392/700] q583 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31148 chars=0/- [잘림] $0.79
+[393/700] q583 think_xhigh    arm=free_full  ttft=27863.7ms out=7688 think=5127 sig=17532 chars=2705/- $0.79
+[394/700] q583 think_medium   arm=free_full  ttft=4815.4ms out=2508 think=709 sig=3512 chars=1896/- $0.79
+[395/700] q583 think_low      arm=free_full  ttft=4938.9ms out=2688 think=763 sig=3448 chars=2032/- $0.79
+[396/700] q566 think_medium   arm=free_full  ttft=3286.3ms out=2746 think=530 sig=2888 chars=2244/- $0.79
+[397/700] q566 think_high     arm=free_full  ttft=4089.8ms out=2988 think=692 sig=3624 chars=2394/- $0.80
+[398/700] q566 think_low      arm=free_full  ttft=2794.2ms out=2091 think=424 sig=2480 chars=1708/- $0.80
+[399/700] q566 think_xhigh    arm=free_full  ttft=12039.9ms out=4941 think=2103 sig=8520 chars=2970/- $0.80
+[400/700] q566 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34592 chars=0/- [잘림] $0.80
+[401/700] q386 think_low      arm=free_full  ttft=3452.6ms out=1389 think=557 sig=2528 chars=869/- $0.81
+[402/700] q386 think_xhigh    arm=free_full  ttft=8522.8ms out=2294 think=1500 sig=5472 chars=835/- $0.81
+[403/700] q386 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29828 chars=0/- [잘림] $0.81
+[404/700] q386 think_high     arm=free_full  ttft=4142.6ms out=1620 think=671 sig=3028 chars=977/- $0.81
+[405/700] q386 think_medium   arm=free_full  ttft=2354.0ms out=1185 think=348 sig=1920 chars=880/- $0.81
+[406/700] q605 think_low      arm=free_full  ttft=4313.3ms out=2799 think=728 sig=3716 chars=2134/- $0.81
+[407/700] q605 think_medium   arm=free_full  ttft=6195.9ms out=3394 think=991 sig=4536 chars=2546/- $0.82
+[408/700] q605 think_high     arm=free_full  ttft=11375.4ms out=3950 think=1947 sig=7540 chars=2079/- $0.82
+[409/700] q605 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=35724 chars=0/- [잘림] $0.82
+[410/700] q605 think_xhigh    arm=free_full  ttft=15335.0ms out=4831 think=2744 sig=10492 chars=2189/- $0.82
+[411/700] q585 think_low      arm=free_full  ttft=3761.5ms out=2866 think=541 sig=2776 chars=2422/- $0.83
+[412/700] q585 think_xhigh    arm=free_full  ttft=33691.4ms out=9027 think=5873 sig=19576 chars=3312/- $0.83
+[413/700] q585 think_medium   arm=free_full  ttft=4142.7ms out=2573 think=580 sig=2944 chars=2058/- $0.83
+[414/700] q585 think_high     arm=free_full  ttft=9330.8ms out=3865 think=1541 sig=5960 chars=2426/- $0.83
+[415/700] q585 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34756 chars=0/- [잘림] $0.84
+[416/700] q441 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31560 chars=0/- [잘림] $0.84
+[417/700] q441 think_low      arm=free_full  ttft=3577.4ms out=1330 think=547 sig=2692 chars=809/- $0.84
+[418/700] q441 think_xhigh    arm=free_full  ttft=14909.4ms out=4114 think=2850 sig=9404 chars=1353/- $0.85
+[419/700] q441 think_high     arm=free_full  ttft=6633.6ms out=2243 think=1200 sig=4720 chars=1068/- $0.85
+[420/700] q441 think_medium   arm=free_full  ttft=3306.8ms out=1495 think=534 sig=2612 chars=1012/- $0.85
+[421/700] q663 think_low      arm=free_full  ttft=1750.8ms out=1099 think=219 sig=1684 chars=893/- $0.85
+[422/700] q663 think_medium   arm=free_full  ttft=3342.3ms out=1460 think=454 sig=2380 chars=1046/- $0.85
+[423/700] q663 think_xhigh    arm=free_full  ttft=14107.4ms out=4125 think=2451 sig=9472 chars=1737/- $0.85
+[424/700] q663 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33008 chars=0/- [잘림] $0.86
+[425/700] q663 think_high     arm=free_full  ttft=4038.8ms out=1557 think=610 sig=2988 chars=994/- $0.86
+[426/700] q446 think_high     arm=free_full  ttft=2813.3ms out=1495 think=492 sig=2092 chars=1129/- $0.86
+[427/700] q446 think_medium   arm=free_full  ttft=1940.0ms out=1290 think=319 sig=1668 chars=1049/- $0.86
+[428/700] q446 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=26464 chars=0/- [잘림] $0.86
+[429/700] q446 think_xhigh    arm=free_full  ttft=8933.1ms out=3049 think=1693 sig=5148 chars=1572/- $0.86
+[430/700] q446 think_low      arm=free_full  ttft=2133.5ms out=1196 think=324 sig=1752 chars=923/- $0.86
+[431/700] q624 think_low      arm=free_full  ttft=3659.3ms out=2036 think=522 sig=2932 chars=1527/- $0.87
+[432/700] q624 think_xhigh    arm=free_full  ttft=21671.9ms out=6065 think=3669 sig=12808 chars=2445/- $0.87
+[433/700] q624 think_medium   arm=free_full  ttft=4893.9ms out=2535 think=750 sig=3800 chars=1836/- $0.87
+[434/700] q624 think_high     arm=free_full  ttft=7057.5ms out=3349 think=1084 sig=4724 chars=2299/- $0.87
+[435/700] q624 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33720 chars=0/- [잘림] $0.88
+[436/700] q609 think_high     arm=free_full  ttft=4929.2ms out=3260 think=828 sig=3616 chars=2533/- $0.88
+[437/700] q609 think_xhigh    arm=free_full  ttft=14817.9ms out=4848 think=2564 sig=9088 chars=2421/- $0.88
+[438/700] q609 think_low      arm=free_full  ttft=4947.7ms out=3109 think=754 sig=3204 chars=2460/- $0.88
+[439/700] q609 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34772 chars=0/- [잘림] $0.89
+[440/700] q609 think_medium   arm=free_full  ttft=5873.3ms out=3378 think=899 sig=3960 chars=2581/- $0.89
+[441/700] q431 think_xhigh    arm=free_full  ttft=8741.0ms out=2670 think=1625 sig=5444 chars=1106/- $0.89
+[442/700] q431 think_high     arm=free_full  ttft=4834.2ms out=1580 think=739 sig=3000 chars=898/- $0.89
+[443/700] q431 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28024 chars=0/- [잘림] $0.89
+[444/700] q431 think_medium   arm=free_full  ttft=4772.0ms out=1818 think=747 sig=2952 chars=1106/- $0.90
+[445/700] q431 think_low      arm=free_full  ttft=3826.4ms out=1581 think=628 sig=2564 chars=1021/- $0.90
+[446/700] q573 think_xhigh    arm=free_full  ttft=22479.7ms out=6200 think=3946 sig=14420 chars=2272/- $0.90
+[447/700] q573 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33116 chars=0/- [잘림] $0.90
+[448/700] q573 think_high     arm=free_full  ttft=6176.6ms out=3449 think=957 sig=4308 chars=2639/- $0.91
+[449/700] q573 think_medium   arm=free_full  ttft=4906.8ms out=2460 think=722 sig=3524 chars=1805/- $0.91
+[450/700] q573 think_low      arm=free_full  ttft=4476.2ms out=2912 think=722 sig=3628 chars=2262/- $0.91
+[451/700] q623 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32824 chars=0/- [잘림] $0.91
+[452/700] q623 think_xhigh    arm=free_full  ttft=18171.9ms out=4938 think=3028 sig=11516 chars=2021/- $0.92
+[453/700] q623 think_medium   arm=free_full  ttft=5934.3ms out=2452 think=949 sig=4136 chars=1539/- $0.92
+[454/700] q623 think_high     arm=free_full  ttft=8238.1ms out=3583 think=1417 sig=5792 chars=2238/- $0.92
+[455/700] q623 think_low      arm=free_full  ttft=3565.0ms out=2078 think=532 sig=2788 chars=1579/- $0.92
+[456/700] q106 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=20712 chars=0/- [잘림] $0.92
+[457/700] q106 think_medium   arm=free_full  ttft=6315.9ms out=2208 think=1253 sig=3924 chars=990/- $0.93
+[458/700] q106 think_high     arm=free_full  ttft=6687.4ms out=2619 think=1361 sig=4192 chars=1320/- $0.93
+[459/700] q106 think_xhigh    arm=free_full  ttft=15408.4ms out=3911 think=3124 sig=8972 chars=811/- $0.93
+[460/700] q106 think_low      arm=free_full  ttft=1850.2ms out=956 think=281 sig=1532 chars=689/- $0.93
+[461/700] q572 think_low      arm=free_full  ttft=6170.1ms out=2713 think=909 sig=3912 chars=1917/- $0.93
+[462/700] q572 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33468 chars=0/- [잘림] $0.94
+[463/700] q572 think_medium   arm=free_full  ttft=5883.9ms out=3540 think=919 sig=3988 chars=2774/- $0.94
+[464/700] q572 think_xhigh    arm=free_full  ttft=40472.4ms out=9216 think=7440 sig=24332 chars=1843/- [잘림] $0.94
+[465/700] q572 think_high     arm=free_full  ttft=14203.1ms out=5638 think=2404 sig=8244 chars=3456/- $0.94
+[466/700] q588 think_medium   arm=free_full  ttft=6964.6ms out=2630 think=1102 sig=4472 chars=1600/- $0.95
+[467/700] q588 think_low      arm=free_full  ttft=6491.9ms out=2326 think=1013 sig=4212 chars=1376/- $0.95
+[468/700] q588 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31356 chars=0/- [잘림] $0.95
+[469/700] q588 think_high     arm=free_full  ttft=7623.1ms out=2404 think=1294 sig=5184 chars=1140/- $0.95
+[470/700] q588 think_xhigh    arm=free_full  ttft=19325.2ms out=4868 think=3471 sig=11980 chars=1436/- $0.96
+[471/700] q79 think_max      arm=free_full  ttft=23970.6ms out=7162 think=5994 sig=15872 chars=1244/- $0.96
+[472/700] q79 think_xhigh    arm=free_full  ttft=2351.0ms out=979 think=449 sig=2044 chars=594/- $0.96
+[473/700] q79 think_high     arm=free_full  ttft=1724.9ms out=967 think=306 sig=1576 chars=711/- $0.96
+[474/700] q79 think_medium   arm=free_full  ttft=2447.5ms out=979 think=442 sig=2072 chars=598/- $0.96
+[475/700] q79 think_low      arm=free_full  ttft=1495.2ms out=914 think=255 sig=1440 chars=715/- $0.96
+[476/700] q608 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33352 chars=0/- [잘림] $0.97
+[477/700] q608 think_low      arm=free_full  ttft=3960.3ms out=1713 think=571 sig=2832 chars=1137/- $0.97
+[478/700] q608 think_xhigh    arm=free_full  ttft=13555.3ms out=3692 think=2380 sig=9332 chars=1334/- $0.97
+[479/700] q608 think_high     arm=free_full  ttft=6113.2ms out=2078 think=999 sig=4360 chars=1091/- $0.97
+[480/700] q608 think_medium   arm=free_full  ttft=4739.5ms out=2056 think=755 sig=3480 chars=1302/- $0.97
+[481/700] q107 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27616 chars=0/- [잘림] $0.97
+[482/700] q107 think_high     arm=free_full  ttft=6500.8ms out=2512 think=1164 sig=4456 chars=1442/- $0.98
+[483/700] q107 think_medium   arm=free_full  ttft=3394.1ms out=1419 think=534 sig=2528 chars=923/- $0.98
+[484/700] q107 think_xhigh    arm=free_full  ttft=15641.0ms out=4355 think=3187 sig=10124 chars=1191/- $0.98
+[485/700] q107 think_low      arm=free_full  ttft=1863.2ms out=1330 think=251 sig=1616 chars=1136/- $0.98
+[486/700] q593 think_high     arm=free_full  ttft=7848.8ms out=3981 think=1235 sig=5088 chars=2888/- $0.98
+[487/700] q593 think_xhigh    arm=free_full  ttft=32297.4ms out=9049 think=6352 sig=18768 chars=2981/- $0.99
+[488/700] q593 think_low      arm=free_full  ttft=1744.0ms out=2332 think=229 sig=1824 chars=2206/- $0.99
+[489/700] q593 think_medium   arm=free_full  ttft=4832.0ms out=3654 think=725 sig=3368 chars=3058/- $0.99
+[490/700] q593 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31712 chars=0/- [잘림] $0.99
+[491/700] q355 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29160 chars=0/- [잘림] $1.00
+[492/700] q355 think_xhigh    arm=free_full  ttft=10971.3ms out=2863 think=1945 sig=6352 chars=975/- $1.00
+[493/700] q355 think_high     arm=free_full  ttft=5334.0ms out=1853 think=1015 sig=4228 chars=918/- $1.00
+[494/700] q355 think_medium   arm=free_full  ttft=3499.6ms out=1567 think=597 sig=2712 chars=1014/- $1.00
+[495/700] q355 think_low      arm=free_full  ttft=4872.7ms out=1920 think=875 sig=3620 chars=1161/- $1.00
+[496/700] q604 think_medium   arm=free_full  ttft=6117.6ms out=3058 think=1007 sig=4260 chars=2187/- $1.00
+[497/700] q604 think_low      arm=free_full  ttft=4331.0ms out=2797 think=739 sig=3248 chars=2155/- $1.01
+[498/700] q604 think_xhigh    arm=free_full  ttft=29040.7ms out=7635 think=5269 sig=17168 chars=2498/- $1.01
+[499/700] q604 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=30844 chars=0/- [잘림] $1.01
+[500/700] q604 think_high     arm=free_full  ttft=9441.6ms out=4067 think=1635 sig=5976 chars=2512/- $1.02
+[501/700] q558 think_medium   arm=free_full  ttft=3269.4ms out=2996 think=492 sig=2732 chars=2591/- $1.02
+[502/700] q558 think_low      arm=free_full  ttft=2728.6ms out=2564 think=414 sig=2376 chars=2258/- $1.02
+[503/700] q558 think_high     arm=free_full  ttft=6322.0ms out=3030 think=933 sig=3876 chars=2121/- $1.02
+[504/700] q558 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32216 chars=0/- [잘림] $1.03
+[505/700] q558 think_xhigh    arm=free_full  ttft=13539.8ms out=5037 think=2319 sig=8164 chars=2835/- $1.03
+[506/700] q723 think_xhigh    arm=free_full  ttft=2709.4ms out=1432 think=553 sig=2684 chars=908/- $1.03
+[507/700] q723 think_max      arm=free_full  ttft=24224.3ms out=6954 think=5945 sig=19316 chars=1000/- $1.03
+[508/700] q723 think_high     arm=free_full  ttft=2221.1ms out=1444 think=392 sig=2000 chars=1096/- $1.03
+[509/700] q723 think_low      arm=free_full  ttft=2470.9ms out=1321 think=406 sig=2132 chars=947/- $1.03
+[510/700] q723 think_medium   arm=free_full  ttft=3226.2ms out=1484 think=626 sig=2784 chars=891/- $1.03
+[511/700] q461 think_high     arm=free_full  ttft=7081.6ms out=2147 think=1292 sig=4732 chars=935/- $1.04
+[512/700] q461 think_medium   arm=free_full  ttft=4971.5ms out=1802 think=814 sig=3324 chars=1066/- $1.04
+[513/700] q461 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29396 chars=0/- [잘림] $1.04
+[514/700] q461 think_xhigh    arm=free_full  ttft=15416.6ms out=3756 think=2855 sig=9156 chars=973/- $1.04
+[515/700] q461 think_low      arm=free_full  ttft=4458.4ms out=1622 think=724 sig=3068 chars=915/- $1.04
+[516/700] q592 think_xhigh    arm=free_full  ttft=14321.5ms out=4450 think=2378 sig=8736 chars=2176/- $1.05
+[517/700] q592 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34152 chars=0/- [잘림] $1.05
+[518/700] q592 think_high     arm=free_full  ttft=8500.6ms out=3425 think=1438 sig=5648 chars=2039/- $1.05
+[519/700] q592 think_medium   arm=free_full  ttft=4437.8ms out=2783 think=650 sig=3276 chars=2216/- $1.05
+[520/700] q592 think_low      arm=free_full  ttft=4797.5ms out=2424 think=785 sig=3700 chars=1710/- $1.05
+[521/700] q235 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27356 chars=0/- [잘림] $1.06
+[522/700] q235 think_medium   arm=free_full  ttft=5104.4ms out=2235 think=1064 sig=3572 chars=1191/- $1.06
+[523/700] q235 think_xhigh    arm=free_full  ttft=15659.1ms out=4669 think=3414 sig=10092 chars=1358/- $1.06
+[524/700] q235 think_low      arm=free_full  ttft=6811.3ms out=2169 think=1296 sig=4460 chars=924/- $1.06
+[525/700] q235 think_high     arm=free_full  ttft=8023.9ms out=2600 think=1556 sig=5424 chars=1126/- $1.07
+[526/700] q445 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=25612 chars=0/- [잘림] $1.07
+[527/700] q445 think_high     arm=free_full  ttft=6206.3ms out=2317 think=1274 sig=4024 chars=1102/- $1.07
+[528/700] q445 think_xhigh    arm=free_full  ttft=15482.7ms out=4685 think=3503 sig=9696 chars=1238/- $1.07
+[529/700] q445 think_medium   arm=free_full  ttft=6214.0ms out=2332 think=1290 sig=4124 chars=1097/- $1.07
+[530/700] q445 think_low      arm=free_full  ttft=4930.7ms out=2087 think=1049 sig=3268 chars=1072/- $1.08
+[531/700] q372 think_xhigh    arm=free_full  ttft=8215.9ms out=2725 think=1738 sig=5356 chars=1199/- $1.08
+[532/700] q372 think_medium   arm=free_full  ttft=3143.4ms out=1901 think=615 sig=2484 chars=1499/- $1.08
+[533/700] q372 think_high     arm=free_full  ttft=6480.5ms out=2185 think=1412 sig=4444 chars=782/- $1.08
+[534/700] q372 think_low      arm=free_full  ttft=3071.4ms out=1410 think=590 sig=2412 chars=978/- $1.08
+[535/700] q372 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27016 chars=0/- [잘림] $1.08
+[536/700] q459 think_low      arm=free_full  ttft=5340.8ms out=1723 think=894 sig=3060 chars=904/- $1.09
+[537/700] q459 think_high     arm=free_full  ttft=6631.6ms out=2358 think=1226 sig=4156 chars=1275/- $1.09
+[538/700] q459 think_xhigh    arm=free_full  ttft=19059.3ms out=5057 think=3773 sig=10788 chars=1424/- $1.09
+[539/700] q459 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=25932 chars=0/- [잘림] $1.09
+[540/700] q459 think_medium   arm=free_full  ttft=4013.1ms out=1703 think=773 sig=2808 chars=1013/- $1.09
+[541/700] q184 think_medium   arm=free_full  ttft=7795.4ms out=2788 think=1773 sig=5124 chars=1025/- $1.10
+[542/700] q184 think_low      arm=free_full  ttft=7732.6ms out=2643 think=1745 sig=5040 chars=938/- $1.10
+[543/700] q184 think_high     arm=free_full  ttft=7407.2ms out=2870 think=1777 sig=5120 chars=1146/- $1.10
+[544/700] q184 think_xhigh    arm=free_full  ttft=Nonems out=9216 think=9216 sig=24412 chars=0/- [잘림] $1.10
+[545/700] q184 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=24464 chars=0/- [잘림] $1.11
+[546/700] q440 think_low      arm=free_full  ttft=3927.5ms out=1740 think=730 sig=2932 chars=1118/- $1.11
+[547/700] q440 think_xhigh    arm=free_full  ttft=19672.3ms out=5315 think=4138 sig=13088 chars=1248/- $1.11
+[548/700] q440 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=29872 chars=0/- [잘림] $1.12
+[549/700] q440 think_medium   arm=free_full  ttft=7305.3ms out=2345 think=1449 sig=5252 chars=985/- $1.12
+[550/700] q440 think_high     arm=free_full  ttft=12625.2ms out=3551 think=2515 sig=8216 chars=1086/- $1.12
+[551/700] q448 think_xhigh    arm=free_full  ttft=13014.3ms out=3526 think=2413 sig=8280 chars=1204/- $1.12
+[552/700] q448 think_medium   arm=free_full  ttft=3709.2ms out=1524 think=591 sig=2768 chars=979/- $1.12
+[553/700] q448 think_high     arm=free_full  ttft=5640.2ms out=2084 think=929 sig=3812 chars=1210/- $1.12
+[554/700] q448 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29728 chars=0/- [잘림] $1.13
+[555/700] q448 think_low      arm=free_full  ttft=2328.7ms out=1298 think=326 sig=1880 chars=1031/- $1.13
+[556/700] q438 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=24716 chars=0/- [잘림] $1.13
+[557/700] q438 think_xhigh    arm=free_full  ttft=7060.5ms out=2456 think=1450 sig=4392 chars=1055/- $1.13
+[558/700] q438 think_medium   arm=free_full  ttft=4620.6ms out=1779 think=781 sig=2752 chars=1074/- $1.13
+[559/700] q438 think_low      arm=free_full  ttft=2872.0ms out=1308 think=453 sig=1984 chars=924/- $1.14
+[560/700] q438 think_high     arm=free_full  ttft=2685.7ms out=1258 think=466 sig=2012 chars=830/- $1.14
+[561/700] q498 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=35104 chars=0/- [잘림] $1.14
+[562/700] q498 think_xhigh    arm=free_full  ttft=19446.9ms out=5861 think=3402 sig=12016 chars=2538/- $1.14
+[563/700] q498 think_low      arm=free_full  ttft=6595.3ms out=2918 think=978 sig=4032 chars=1995/- $1.14
+[564/700] q498 think_high     arm=free_full  ttft=12996.8ms out=4094 think=2179 sig=7708 chars=1984/- $1.15
+[565/700] q498 think_medium   arm=free_full  ttft=6509.5ms out=2846 think=942 sig=4112 chars=1939/- $1.15
+[566/700] q490 think_xhigh    arm=free_full  ttft=14065.0ms out=3910 think=2474 sig=9536 chars=1480/- $1.15
+[567/700] q490 think_medium   arm=free_full  ttft=4306.2ms out=1914 think=714 sig=3576 chars=1211/- $1.15
+[568/700] q490 think_high     arm=free_full  ttft=5149.5ms out=2196 think=874 sig=4096 chars=1362/- $1.15
+[569/700] q490 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=37000 chars=0/- [잘림] $1.16
+[570/700] q490 think_low      arm=free_full  ttft=4452.4ms out=1766 think=693 sig=3520 chars=1097/- $1.16
+[571/700] q380 think_xhigh    arm=free_full  ttft=16665.8ms out=4778 think=3231 sig=9772 chars=1622/- $1.16
+[572/700] q380 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=27412 chars=0/- [잘림] $1.16
+[573/700] q380 think_medium   arm=free_full  ttft=3794.2ms out=1967 think=676 sig=2796 chars=1407/- $1.17
+[574/700] q380 think_low      arm=free_full  ttft=3867.4ms out=1649 think=708 sig=2700 chars=1051/- $1.17
+[575/700] q380 think_high     arm=free_full  ttft=6780.2ms out=2584 think=1264 sig=4508 chars=1464/- $1.17
+[576/700] q159 think_medium   arm=free_full  ttft=1723.5ms out=895 think=287 sig=1556 chars=608/- $1.17
+[577/700] q159 think_xhigh    arm=free_full  ttft=3666.8ms out=1523 think=753 sig=3036 chars=774/- $1.17
+[578/700] q159 think_high     arm=free_full  ttft=2608.7ms out=1117 think=498 sig=2192 chars=630/- $1.17
+[579/700] q159 think_max      arm=free_full  ttft=35176.1ms out=9216 think=8287 sig=26172 chars=954/- [잘림] $1.17
+[580/700] q159 think_low      arm=free_full  ttft=2249.2ms out=1005 think=421 sig=2100 chars=575/- $1.18
+[581/700] q308 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27228 chars=0/- [잘림] $1.18
+[582/700] q308 think_medium   arm=free_full  ttft=7164.1ms out=2091 think=1279 sig=4252 chars=842/- $1.18
+[583/700] q308 think_high     arm=free_full  ttft=6668.6ms out=2224 think=1329 sig=4248 chars=920/- $1.18
+[584/700] q308 think_low      arm=free_full  ttft=4573.9ms out=1678 think=839 sig=3032 chars=944/- $1.18
+[585/700] q308 think_xhigh    arm=free_full  ttft=12295.2ms out=3240 think=2406 sig=7080 chars=965/- $1.18
+[586/700] q424 think_xhigh    arm=free_full  ttft=17382.4ms out=4324 think=3311 sig=12256 chars=1053/- $1.19
+[587/700] q424 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=32504 chars=0/- [잘림] $1.19
+[588/700] q424 think_low      arm=free_full  ttft=3909.6ms out=2128 think=647 sig=3084 chars=1533/- $1.19
+[589/700] q424 think_medium   arm=free_full  ttft=4525.6ms out=1843 think=721 sig=3404 chars=1166/- $1.19
+[590/700] q424 think_high     arm=free_full  ttft=5876.7ms out=2225 think=988 sig=4292 chars=1323/- $1.19
+[591/700] q780 think_max      arm=free_full  ttft=17052.1ms out=5150 think=4128 sig=11624 chars=1190/- $1.20
+[592/700] q780 think_xhigh    arm=free_full  ttft=2245.8ms out=1013 think=382 sig=1812 chars=702/- $1.20
+[593/700] q780 think_high     arm=free_full  ttft=1819.6ms out=913 think=314 sig=1632 chars=706/- $1.20
+[594/700] q780 think_medium   arm=free_full  ttft=1806.8ms out=933 think=297 sig=1580 chars=735/- $1.20
+[595/700] q780 think_low      arm=free_full  ttft=2028.9ms out=854 think=302 sig=1648 chars=633/- $1.20
+[596/700] q567 think_xhigh    arm=free_full  ttft=26318.2ms out=7621 think=4555 sig=14884 chars=3207/- $1.20
+[597/700] q567 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=31760 chars=0/- [잘림] $1.21
+[598/700] q567 think_medium   arm=free_full  ttft=5851.4ms out=3125 think=899 sig=3836 chars=2240/- $1.21
+[599/700] q567 think_low      arm=free_full  ttft=4405.8ms out=3115 think=670 sig=3020 chars=2483/- $1.21
+[600/700] q567 think_high     arm=free_full  ttft=13681.1ms out=4214 think=2126 sig=7780 chars=2098/- $1.21
+[601/700] q434 think_medium   arm=free_full  ttft=5571.4ms out=2365 think=962 sig=3944 chars=1612/- $1.21
+[602/700] q434 think_low      arm=free_full  ttft=6153.1ms out=2128 think=1128 sig=4256 chars=1093/- $1.21
+[603/700] q434 think_high     arm=free_full  ttft=7555.4ms out=2856 think=1389 sig=5252 chars=1597/- $1.22
+[604/700] q434 think_xhigh    arm=free_full  ttft=21239.8ms out=5401 think=4198 sig=13116 chars=1354/- $1.22
+[605/700] q434 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29144 chars=0/- [잘림] $1.22
+[606/700] q614 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32100 chars=0/- [잘림] $1.23
+[607/700] q614 think_medium   arm=free_full  ttft=6666.5ms out=3401 think=1057 sig=4160 chars=2432/- $1.23
+[608/700] q614 think_low      arm=free_full  ttft=5085.1ms out=2574 think=778 sig=3460 chars=1883/- $1.23
+[609/700] q614 think_high     arm=free_full  ttft=6670.5ms out=3095 think=1038 sig=4180 chars=2148/- $1.23
+[610/700] q614 think_xhigh    arm=free_full  ttft=15782.5ms out=4989 think=2639 sig=9264 chars=2463/- $1.24
+[611/700] q668 think_xhigh    arm=free_full  ttft=22127.0ms out=6578 think=4293 sig=14392 chars=2384/- $1.24
+[612/700] q668 think_low      arm=free_full  ttft=2525.8ms out=1982 think=397 sig=2292 chars=1605/- $1.24
+[613/700] q668 think_high     arm=free_full  ttft=4689.2ms out=2328 think=826 sig=3856 chars=1499/- $1.24
+[614/700] q668 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=32072 chars=0/- [잘림] $1.25
+[615/700] q668 think_medium   arm=free_full  ttft=2420.0ms out=1908 think=379 sig=2336 chars=1555/- $1.25
+[616/700] q664 think_high     arm=free_full  ttft=6027.9ms out=2755 think=880 sig=3996 chars=1934/- $1.25
+[617/700] q664 think_low      arm=free_full  ttft=4859.3ms out=2002 think=767 sig=3544 chars=1249/- $1.25
+[618/700] q664 think_medium   arm=free_full  ttft=3137.9ms out=2336 think=479 sig=2776 chars=1926/- $1.25
+[619/700] q664 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34248 chars=0/- [잘림] $1.25
+[620/700] q664 think_xhigh    arm=free_full  ttft=15264.3ms out=4587 think=2633 sig=9568 chars=2038/- $1.26
+[621/700] q425 think_low      arm=free_full  ttft=3144.0ms out=1714 think=518 sig=2540 chars=1245/- $1.26
+[622/700] q425 think_xhigh    arm=free_full  ttft=9349.9ms out=2802 think=1629 sig=5712 chars=1255/- $1.26
+[623/700] q425 think_medium   arm=free_full  ttft=4451.4ms out=1944 think=732 sig=3100 chars=1309/- $1.26
+[624/700] q425 think_high     arm=free_full  ttft=7191.7ms out=2201 think=1245 sig=4508 chars=1017/- $1.26
+[625/700] q425 think_max      arm=free_full  ttft=Nonems out=9216 think=9215 sig=29288 chars=0/- [잘림] $1.27
+[626/700] q378 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28128 chars=0/- [잘림] $1.27
+[627/700] q378 think_high     arm=free_full  ttft=6206.2ms out=2052 think=1070 sig=3884 chars=1042/- $1.27
+[628/700] q378 think_medium   arm=free_full  ttft=3826.9ms out=1490 think=627 sig=2576 chars=888/- $1.27
+[629/700] q378 think_low      arm=free_full  ttft=1235.2ms out=955 think=139 sig=1232 chars=862/- $1.27
+[630/700] q378 think_xhigh    arm=free_full  ttft=6560.9ms out=2256 think=1203 sig=4352 chars=1101/- $1.27
+[631/700] q806 think_xhigh    arm=free_full  ttft=3311.6ms out=1667 think=764 sig=2628 chars=884/- $1.27
+[632/700] q806 think_max      arm=free_full  ttft=25421.2ms out=7428 think=6328 sig=18080 chars=1120/- $1.28
+[633/700] q806 think_high     arm=free_full  ttft=3050.4ms out=1569 think=634 sig=2324 chars=930/- $1.28
+[634/700] q806 think_low      arm=free_full  ttft=2896.4ms out=1454 think=570 sig=2124 chars=884/- $1.28
+[635/700] q806 think_medium   arm=free_full  ttft=2740.6ms out=1562 think=617 sig=2256 chars=948/- $1.28
+[636/700] q564 think_xhigh    arm=free_full  ttft=24729.0ms out=7309 think=4305 sig=14924 chars=3111/- $1.28
+[637/700] q564 think_low      arm=free_full  ttft=5855.5ms out=3330 think=868 sig=3568 chars=2586/- $1.29
+[638/700] q564 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=34136 chars=0/- [잘림] $1.29
+[639/700] q564 think_medium   arm=free_full  ttft=4929.1ms out=3458 think=765 sig=3820 chars=2754/- $1.29
+[640/700] q564 think_high     arm=free_full  ttft=4572.0ms out=3565 think=717 sig=3608 chars=2988/- $1.29
+[641/700] q11 think_xhigh    arm=free_full  ttft=8314.2ms out=2475 think=1598 sig=4616 chars=921/- $1.30
+[642/700] q11 think_low      arm=free_full  ttft=4502.0ms out=1832 think=840 sig=2828 chars=1024/- $1.30
+[643/700] q11 think_medium   arm=free_full  ttft=4106.6ms out=1656 think=761 sig=2516 chars=950/- $1.30
+[644/700] q11 think_high     arm=free_full  ttft=3325.8ms out=1485 think=604 sig=2244 chars=939/- $1.30
+[645/700] q11 think_max      arm=free_full  ttft=28558.2ms out=7797 think=6729 sig=18004 chars=1142/- $1.30
+[646/700] q158 think_low      arm=free_full  ttft=2239.1ms out=1122 think=401 sig=1836 chars=748/- $1.30
+[647/700] q158 think_high     arm=free_full  ttft=2630.2ms out=1431 think=538 sig=2124 chars=898/- $1.30
+[648/700] q158 think_medium   arm=free_full  ttft=2424.9ms out=1167 think=459 sig=1960 chars=711/- $1.30
+[649/700] q158 think_xhigh    arm=free_full  ttft=2661.2ms out=1285 think=512 sig=2124 chars=782/- $1.30
+[650/700] q158 think_max      arm=free_full  ttft=13618.0ms out=4112 think=3223 sig=9304 chars=918/- $1.31
+[651/700] q619 think_medium   arm=free_full  ttft=4262.9ms out=2277 think=659 sig=3144 chars=1715/- $1.31
+[652/700] q619 think_high     arm=free_full  ttft=4472.6ms out=2893 think=660 sig=3116 chars=2418/- $1.31
+[653/700] q619 think_xhigh    arm=free_full  ttft=10887.3ms out=4304 think=1910 sig=7020 chars=2530/- $1.31
+[654/700] q619 think_low      arm=free_full  ttft=5535.1ms out=2720 think=837 sig=3476 chars=1981/- $1.31
+[655/700] q619 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=30560 chars=0/- [잘림] $1.32
+[656/700] q557 think_low      arm=free_full  ttft=5989.9ms out=3047 think=889 sig=4360 chars=2209/- $1.32
+[657/700] q557 think_xhigh    arm=free_full  ttft=19729.3ms out=6142 think=3303 sig=12020 chars=2977/- $1.32
+[658/700] q557 think_medium   arm=free_full  ttft=7842.3ms out=4058 think=1253 sig=4964 chars=2973/- $1.32
+[659/700] q557 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33444 chars=0/- [잘림] $1.33
+[660/700] q557 think_high     arm=free_full  ttft=10100.4ms out=4137 think=1615 sig=6356 chars=2625/- $1.33
+[661/700] q755 think_medium   arm=free_full  ttft=2138.5ms out=1019 think=395 sig=2008 chars=633/- $1.33
+[662/700] q755 think_max      arm=free_full  ttft=13694.9ms out=4034 think=3237 sig=10348 chars=793/- $1.33
+[663/700] q755 think_low      arm=free_full  ttft=1761.5ms out=893 think=335 sig=1732 chars=560/- $1.33
+[664/700] q755 think_xhigh    arm=free_full  ttft=3406.1ms out=1262 think=679 sig=2764 chars=583/- $1.33
+[665/700] q755 think_high     arm=free_full  ttft=2529.0ms out=1041 think=478 sig=2112 chars=562/- $1.33
+[666/700] q454 think_xhigh    arm=free_full  ttft=6020.1ms out=2035 think=1089 sig=4000 chars=1000/- $1.34
+[667/700] q454 think_low      arm=free_full  ttft=3845.5ms out=1495 think=609 sig=2412 chars=930/- $1.34
+[668/700] q454 think_medium   arm=free_full  ttft=3329.7ms out=1294 think=556 sig=2488 chars=762/- $1.34
+[669/700] q454 think_high     arm=free_full  ttft=4077.6ms out=1767 think=663 sig=2884 chars=1140/- $1.34
+[670/700] q454 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=26984 chars=0/- [잘림] $1.34
+[671/700] q514 think_high     arm=free_full  ttft=5720.2ms out=2363 think=887 sig=3784 chars=1522/- $1.34
+[672/700] q514 think_low      arm=free_full  ttft=2243.1ms out=2084 think=307 sig=2000 chars=1831/- $1.34
+[673/700] q514 think_xhigh    arm=free_full  ttft=8800.8ms out=3316 think=1414 sig=5568 chars=2004/- $1.35
+[674/700] q514 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=33648 chars=0/- [잘림] $1.35
+[675/700] q514 think_medium   arm=free_full  ttft=2847.8ms out=1836 think=423 sig=2356 chars=1467/- $1.35
+[676/700] q415 think_high     arm=free_full  ttft=2465.7ms out=1244 think=445 sig=2216 chars=845/- $1.35
+[677/700] q415 think_xhigh    arm=free_full  ttft=8201.4ms out=2393 think=1484 sig=5052 chars=986/- $1.35
+[678/700] q415 think_medium   arm=free_full  ttft=2731.3ms out=1231 think=465 sig=2280 chars=822/- $1.35
+[679/700] q415 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=27768 chars=0/- [잘림] $1.36
+[680/700] q415 think_low      arm=free_full  ttft=2828.8ms out=1208 think=446 sig=2060 chars=814/- $1.36
+[681/700] q408 think_low      arm=free_full  ttft=4656.3ms out=1702 think=846 sig=3252 chars=965/- $1.36
+[682/700] q408 think_medium   arm=free_full  ttft=2964.4ms out=1513 think=518 sig=2400 chars=1080/- $1.36
+[683/700] q408 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29268 chars=0/- [잘림] $1.37
+[684/700] q408 think_high     arm=free_full  ttft=7889.2ms out=2391 think=1550 sig=5348 chars=965/- $1.37
+[685/700] q408 think_xhigh    arm=free_full  ttft=14950.4ms out=3944 think=2941 sig=9524 chars=1102/- $1.37
+[686/700] q420 think_xhigh    arm=free_full  ttft=4986.4ms out=1795 think=968 sig=3416 chars=857/- $1.37
+[687/700] q420 think_high     arm=free_full  ttft=4524.6ms out=1870 think=968 sig=3188 chars=963/- $1.37
+[688/700] q420 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=24544 chars=0/- [잘림] $1.38
+[689/700] q420 think_medium   arm=free_full  ttft=3579.6ms out=1532 think=682 sig=2456 chars=872/- $1.38
+[690/700] q420 think_low      arm=free_full  ttft=1588.2ms out=937 think=259 sig=1460 chars=775/- $1.38
+[691/700] q58 think_high     arm=free_full  ttft=26830.9ms out=6806 think=5600 sig=15616 chars=1197/- $1.38
+[692/700] q58 think_xhigh    arm=free_full  ttft=21851.9ms out=6159 think=4746 sig=13916 chars=1438/- $1.38
+[693/700] q58 think_medium   arm=free_full  ttft=17140.6ms out=4594 think=3397 sig=10488 chars=1267/- $1.39
+[694/700] q58 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=28668 chars=0/- [잘림] $1.39
+[695/700] q58 think_low      arm=free_full  ttft=16093.8ms out=4184 think=3031 sig=9092 chars=1197/- $1.39
+[696/700] q379 think_medium   arm=free_full  ttft=9328.4ms out=2735 think=1699 sig=5952 chars=1049/- $1.39
+[697/700] q379 think_xhigh    arm=free_full  ttft=24001.2ms out=6140 think=4807 sig=15240 chars=1399/- $1.40
+[698/700] q379 think_high     arm=free_full  ttft=7724.0ms out=2597 think=1526 sig=5596 chars=1089/- $1.40
+[699/700] q379 think_max      arm=free_full  ttft=Nonems out=9216 think=9216 sig=29356 chars=0/- [잘림] $1.40
+[700/700] q379 think_low      arm=free_full  ttft=5264.9ms out=1819 think=935 sig=3684 chars=872/- $1.40
+
+[done] 로그 -> out/anthropic_strict_f140_haiku_log.jsonl
+토큰: 입력 76,390 / 출력 2,792,416
+비용: $1.404
+→ 확인 1: answer_chars 가 조건 무관 1 인지(길이 통제 성공 여부)
+→ 확인 2: truncated=true 건수(추론이 max_tokens 까지 간 콜 — 분석서 제외)
+→ 확인 3: thoughts_tokens 가 None 뿐이면 Task B 라벨이 없다. usage_raw 를 볼 것
+→ 확인 4: 파싱 후 CSV 에서 조건별 up_bytes 중앙값이 같은지(패딩 검증)
+
+완료. 다음:  python3 parse_pcap.py out/anthropic_strict_f140_haiku_20261205_131622.pcap out/anthropic_strict_f140_haiku_log.jsonl --local-ip 163.152.223.17 --out out/anthropic_f140_haiku.csv
