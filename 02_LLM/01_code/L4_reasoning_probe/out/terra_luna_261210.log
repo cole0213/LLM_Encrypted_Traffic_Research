@@ -1,0 +1,7 @@
+[05:03:44] 1/2 terra 시작 (gpt-6.1-terra, price 1/5, 상한 9.0, 700콜)
+[11:44:47] 1/2 terra 종료 (rc=0)
+[11:44:47] 2/2 luna 시작 (gpt-6-luna, price 0.10/0.50, 상한 1.5, 700콜)
+[14:48:47] 2/2 luna 종료 (rc=0)
+[14:48:47]   openai_strict_f140_terra : 700줄
+[14:48:47]   openai_strict_f140_luna : 700줄
+[14:48:47] 전부 끝
