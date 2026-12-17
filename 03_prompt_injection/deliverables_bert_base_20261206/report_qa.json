@@ -1,0 +1,69 @@
+{
+  "docx": "C:\\Users\\GyuSang\\.codex\\visualizations\\2026\\11\\20\\01a1f76d-0c87-74d0-9111-dc4e1f38d3b5\\bert_base_delivery_20261206\\BERT_Base_프롬프트_인젝션_탐지_결과보고서.docx",
+  "sha256": "ad981403ec212a1c6d4b83a8008f30d9ca653d6730e16f632a1b93595dc0880f",
+  "rendered_pdf": "C:\\Users\\GyuSang\\.codex\\visualizations\\2026\\11\\20\\01a1f76d-0c87-74d0-9111-dc4e1f38d3b5\\bert_base_delivery_20261206\\private_docx\\render3\\report.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text_characters": 1074,
+      "images": 0
+    },
+    {
+      "page": 2,
+      "text_characters": 1585,
+      "images": 0
+    },
+    {
+      "page": 3,
+      "text_characters": 1202,
+      "images": 0
+    },
+    {
+      "page": 4,
+      "text_characters": 1447,
+      "images": 0
+    },
+    {
+      "page": 5,
+      "text_characters": 1054,
+      "images": 1
+    },
+    {
+      "page": 6,
+      "text_characters": 1038,
+      "images": 1
+    },
+    {
+      "page": 7,
+      "text_characters": 1049,
+      "images": 1
+    },
+    {
+      "page": 8,
+      "text_characters": 1131,
+      "images": 1
+    },
+    {
+      "page": 9,
+      "text_characters": 1201,
+      "images": 0
+    },
+    {
+      "page": 10,
+      "text_characters": 1472,
+      "images": 0
+    }
+  ],
+  "template_unchanged_sha256": "1c6d6bec68f0a8ae9b4b775c30c50a405c49a945c1975eb34ab699d957974cce",
+  "counts": {
+    "pages": 10,
+    "tables": 9,
+    "figures": 4,
+    "native_footnotes": 4
+  },
+  "table_metric_cells_verified_against_json": 108,
+  "independent_evidence_checks": 817,
+  "identities": "Unfilled editable team placeholders only; author and last_modified_by empty.",
+  "source_scope": "Completed result artifacts only; no model training, inference, or ML package installation.",
+  "visual_review": "All 10 final Word-rendered pages inspected. No clipping, overlapping text, orphaned captions, split metric values, or missing glyphs observed. Final rendering: private_docx/render3."
+}

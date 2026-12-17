@@ -1,0 +1,49 @@
+{
+  "recorded_utc": "2026-12-06 13:31:09 UTC",
+  "baseline": {
+    "repository": "cole0213/boundarylab-prompt-injection",
+    "branch": "experiment/bert-base-comparison",
+    "published_commit": "cd3f9165b07650c9e56b458aa038c7cf167dc2df",
+    "directory": "baselines/bert-base-v1-20261206",
+    "publication": "Original PPT and 12 result files preserved byte-for-byte; public DOCX removes inherited orphan comments/person metadata only."
+  },
+  "improvement": {
+    "training_completed_utc": "2026-12-06T13:20:58.833154+00:00",
+    "training_exit_code": 0,
+    "new_models": 9,
+    "baseline_models": 6,
+    "dataset_evaluations": 30,
+    "remote_audit_passed": 373582,
+    "remote_audit_failures": 0,
+    "code_tests_passed": 104,
+    "analysis_helper_tests_passed": 26,
+    "container": "sgs-bert-improve-20261206",
+    "container_state": "exited",
+    "container_exit_code": 143,
+    "container_exit_note": "Intentional SIGTERM of idle sleep process after successful training and evidence preservation.",
+    "oom_killed": false,
+    "git_publication": "Not published; preserved separately from first baseline.",
+    "decision": "Keep Base v1 as baseline. Context augmentation improves score ranking and FNR, but not original baseline FPR/pair accuracy; do not promote as overall winner. Paired query weight change not adopted."
+  },
+  "archives": {
+    "full": {
+      "server_path": "/root/02_SGS/bert_improvement_20261206/improvement_evidence_v2.tar.gz",
+      "bytes": 4514449,
+      "sha256": "fbe4e15b5e461e12ffe39a0b57dd6849d34290dba6765c0cd8ad756730e8ae2c"
+    },
+    "compact": {
+      "filename": "improvement_evidence_v2_compact.tar.gz",
+      "bytes": 828902,
+      "sha256": "0dcda0b47e147d563ada0fb6040be688668d549f3c6fa7760b52902d8145ea44",
+      "downloaded_members_verified": 123
+    }
+  },
+  "gpu": {
+    "sample_interval_seconds": 10,
+    "samples": 304,
+    "device_global_sampled_peak_vram_mib": 4259,
+    "device_global_sampled_peak_utilization_percent": 49,
+    "after_stop_vram_mib": 28,
+    "after_stop_utilization_percent": 0
+  }
+}

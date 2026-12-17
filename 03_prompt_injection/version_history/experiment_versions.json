@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "project": "BERT Base prompt-injection comparison",
+  "latest_completed_version": "v2",
+  "current_baseline_version": "v1",
+  "baseline_role": "Preserved research comparison reference",
+  "history_document": "EXPERIMENT_VERSIONS.md",
+  "version_policy": {
+    "change_scope": [
+      "code",
+      "training data construction",
+      "model or revision",
+      "hyperparameters",
+      "selection or threshold policy"
+    ],
+    "record_before_run": [
+      "hypothesis",
+      "planned changes",
+      "baseline",
+      "data/model revisions",
+      "seeds",
+      "training and selection rules"
+    ],
+    "record_after_run": [
+      "outcome including failures",
+      "all-seed metrics",
+      "tradeoffs",
+      "validation evidence",
+      "artifact hashes",
+      "adoption decision"
+    ],
+    "identical_reruns": "Use a distinct run ID under the same version; never overwrite an earlier run.",
+    "git_tags": "Immutable bert-base-vN tags; do not move or replace published tags.",
+    "reports": "Preserve baseline report and presentation; update only on a separate user request."
+  },
+  "versions": [
+    {
+      "version": "v1",
+      "git_tag": "bert-base-v1",
+      "git_commit": "cd3f9165b07650c9e56b458aa038c7cf167dc2df",
+      "source_commit": "767cccb53081d7928e3b3b1f8b1aaad22047f24e",
+      "path": "baselines/bert-base-v1-20261206",
+      "completed_utc": "2026-12-06T09:17:23.150278+00:00",
+      "status": "completed_reference_baseline",
+      "new_models": 12,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "conditions": [
+        "bert_single",
+        "bert_general",
+        "bert_individual",
+        "bert_paired"
+      ],
+      "protocol_sha256": "f6fe8028821c2f720d6deb9480de53850918b0ed7f0eef12ab9e13251f226d0c",
+      "summary": "First completed BERT Base comparison, original presentation/results and metadata-cleaned public report.",
+      "artifact_manifest": "baselines/bert-base-v1-20261206/manifest.json"
+    },
+    {
+      "version": "v2",
+      "git_tag": "bert-base-v2",
+      "base_version": "v1",
+      "baseline_source_commit": "767cccb53081d7928e3b3b1f8b1aaad22047f24e",
+      "path": "experiments/bert-base-v2-20261206",
+      "completed_utc": "2026-12-06T13:20:58.833154+00:00",
+      "status": "completed_exploratory_not_promoted",
+      "new_models": 9,
+      "saved_baseline_models_compared": 6,
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "conditions": [
+        "bert_single_repeat_control",
+        "bert_single_context_aug",
+        "bert_paired_query"
+      ],
+      "protocol_sha256": "25b1ffc19035dc0aa2cfca5841c7122fc4c540123ac2c13227647254a1517403",
+      "selections_sha256": "d8d1c8693fa67fa96797f4f07c0de51b27ecaf60db27c8f3fdb5b06c489aa4a8",
+      "changes": [
+        "Matched repeated-row training control",
+        "Training-only paired context augmentation",
+        "Query relevance weighted paired retrieval",
+        "Validation-only secondary operating point and frozen comparisons"
+      ],
+      "decision": "Retain v1. Context augmentation improves ranking and FNR but, at the primary fixed 0.5 operating point, worsens original Single FPR/pair accuracy; paired-query change is not adopted.",
+      "artifact_manifest": "experiments/bert-base-v2-20261206/manifest.json"
+    }
+  ]
+}

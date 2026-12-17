@@ -1,0 +1,20 @@
+{
+  "comparison": "bert_paired minus bert_individual",
+  "metric": "pair accuracy averaged across matched training seeds",
+  "difference": -0.008333333333333333,
+  "ci95": [
+    -0.026666666666666665,
+    0.009444444444444446
+  ],
+  "draws": 2000,
+  "bootstrap_seed": 2026,
+  "n_scenarios": 50,
+  "n_pairs": 600,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "interpretation": "Scenario sampling uncertainty conditional on these trained models. This interval does not include training-seed uncertainty or establish generalization to other domains.",
+  "seed_variation": "Reported separately as sample standard deviation in summary.json"
+}

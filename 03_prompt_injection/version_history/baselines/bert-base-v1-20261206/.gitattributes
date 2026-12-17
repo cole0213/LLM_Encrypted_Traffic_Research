@@ -1,0 +1,3 @@
+# Preserve original snapshot bytes on every platform for manifest verification.
+results/* -text
+artifacts/* -text

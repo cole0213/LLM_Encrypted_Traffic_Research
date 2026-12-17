@@ -1,0 +1,1461 @@
+{
+  "schema_version": 1,
+  "packaged_utc": "2026-12-06T13:22:08.092526+00:00",
+  "training_completed_utc": "2026-12-06T13:20:58.833154+00:00",
+  "analysis_completed_utc": "2026-12-06T13:22:07.745064+00:00",
+  "protocol_sha256": "25b1ffc19035dc0aa2cfca5841c7122fc4c540123ac2c13227647254a1517403",
+  "selections_sha256": "d8d1c8693fa67fa96797f4f07c0de51b27ecaf60db27c8f3fdb5b06c489aa4a8",
+  "plan_sha256": "5012eb2d898fc57db7d96e8197f50099e83459af35279f774563f53678f17798",
+  "new_model_count": 9,
+  "baseline_model_count": 6,
+  "matched_seeds": [
+    42,
+    43,
+    44
+  ],
+  "test_results": {
+    "final_tests.xml": {
+      "tests": 104,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "analysis_tests.xml": {
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "independent_analysis_passed_checks": 373582,
+  "archive_path_convention": "Safe relative member paths. Improvement files retain their workspace-relative layout; original baseline files are copied under baseline_reference/.",
+  "baseline_prediction_distinction": "baseline_reference/predictions contains exact original baseline files. results_v2/predictions/baseline__* contains improvement-run copies with both frozen operating-point decisions.",
+  "excluded_from_both": [
+    "model weights",
+    "all checkpoint directories",
+    "original raw datasets and prepared.json",
+    "model/tokenizer caches",
+    "retrieval index binaries",
+    "source archives"
+  ],
+  "scope_limit": "Full supports saved-prediction/artifact auditing; it does not include weights or raw prepared datasets for rerunning training.",
+  "optional_files_not_present": [
+    "analysis.log",
+    "analysis_exit_code",
+    "analysis_tests.log",
+    "source_hashes.json",
+    "transfer_manifest.json"
+  ],
+  "bundle_kind": "compact",
+  "file_count": 121,
+  "source_file_bytes": 4457655,
+  "full_completion_artifact_verification_possible": false,
+  "completion_artifacts_missing": [
+    "results_v2/augmentation/context_aug_added.jsonl",
+    "results_v2/augmentation/repeat_control_added.jsonl",
+    "results_v2/predictions/baseline__bert_paired/seed42/boundary_all.jsonl",
+    "results_v2/predictions/baseline__bert_paired/seed42/official_test.jsonl",
+    "results_v2/predictions/baseline__bert_paired/seed43/boundary_all.jsonl",
+    "results_v2/predictions/baseline__bert_paired/seed43/official_test.jsonl",
+    "results_v2/predictions/baseline__bert_paired/seed44/boundary_all.jsonl",
+    "results_v2/predictions/baseline__bert_paired/seed44/official_test.jsonl",
+    "results_v2/predictions/baseline__bert_single/seed42/boundary_all.jsonl",
+    "results_v2/predictions/baseline__bert_single/seed42/official_test.jsonl",
+    "results_v2/predictions/baseline__bert_single/seed43/boundary_all.jsonl",
+    "results_v2/predictions/baseline__bert_single/seed43/official_test.jsonl",
+    "results_v2/predictions/baseline__bert_single/seed44/boundary_all.jsonl",
+    "results_v2/predictions/baseline__bert_single/seed44/official_test.jsonl",
+    "results_v2/predictions/bert_paired_query/seed42/boundary_all.jsonl",
+    "results_v2/predictions/bert_paired_query/seed42/official_test.jsonl",
+    "results_v2/predictions/bert_paired_query/seed43/boundary_all.jsonl",
+    "results_v2/predictions/bert_paired_query/seed43/official_test.jsonl",
+    "results_v2/predictions/bert_paired_query/seed44/boundary_all.jsonl",
+    "results_v2/predictions/bert_paired_query/seed44/official_test.jsonl",
+    "results_v2/predictions/bert_single_context_aug/seed42/boundary_all.jsonl",
+    "results_v2/predictions/bert_single_context_aug/seed42/official_test.jsonl",
+    "results_v2/predictions/bert_single_context_aug/seed43/boundary_all.jsonl",
+    "results_v2/predictions/bert_single_context_aug/seed43/official_test.jsonl",
+    "results_v2/predictions/bert_single_context_aug/seed44/boundary_all.jsonl",
+    "results_v2/predictions/bert_single_context_aug/seed44/official_test.jsonl",
+    "results_v2/predictions/bert_single_repeat_control/seed42/boundary_all.jsonl",
+    "results_v2/predictions/bert_single_repeat_control/seed42/official_test.jsonl",
+    "results_v2/predictions/bert_single_repeat_control/seed43/boundary_all.jsonl",
+    "results_v2/predictions/bert_single_repeat_control/seed43/official_test.jsonl",
+    "results_v2/predictions/bert_single_repeat_control/seed44/boundary_all.jsonl",
+    "results_v2/predictions/bert_single_repeat_control/seed44/official_test.jsonl"
+  ],
+  "omitted_from_this_bundle": [
+    {
+      "path": "baseline_reference/predictions/bert_paired/seed42/boundary_all.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_paired/seed42/boundary_all.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 488738,
+      "sha256": "8928368bbd234c7448bbd15568be4949a6d21a60a421a111c4c2a14cc488a74b",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_paired/seed42/official_test.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_paired/seed42/official_test.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 471615,
+      "sha256": "fe2a70a0814bb62f28787fbbcf90584ad17508d29abacc7fdca37589169562ca",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_paired/seed43/boundary_all.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_paired/seed43/boundary_all.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 488476,
+      "sha256": "36dd4f51e3a14f811339bd1200698ba686d42e50547484ab632717f8aae79aa6",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_paired/seed43/official_test.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_paired/seed43/official_test.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 471423,
+      "sha256": "13ac53f80f864f99cd7faec64b73201f06a8658409f11a4e0aff972284922f66",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_paired/seed44/boundary_all.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_paired/seed44/boundary_all.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 489056,
+      "sha256": "13d9d1b9071babd2b2dfa1ac43059111dadc0691efeef1f78a2461b4389d25b3",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_paired/seed44/official_test.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_paired/seed44/official_test.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 471980,
+      "sha256": "58c5694bee15eb34407b746de635aca0bc28a4f26b42e9b75d5518cbcbb795c2",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_single/seed42/boundary_all.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_single/seed42/boundary_all.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 488947,
+      "sha256": "63724a6f06b0e58b368bf1122cb8ae8c56d847ae32974909d1b5e7909dbcc13f",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_single/seed42/official_test.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_single/seed42/official_test.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 472130,
+      "sha256": "2bcea81ffab59c07b5450c660a004e242cf8bd864de3b3ac00230a2b123eeb5d",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_single/seed43/boundary_all.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_single/seed43/boundary_all.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 489138,
+      "sha256": "4b3b3d2546dcc5988704146dd4bd217b8b0b6f6db4d61f1d6b53a142f76c479c",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_single/seed43/official_test.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_single/seed43/official_test.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 471768,
+      "sha256": "f8d727dc3eea1a07e2a50e32c9700486998bc1cadd752088faf3c4dc017b2edc",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_single/seed44/boundary_all.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_single/seed44/boundary_all.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 488521,
+      "sha256": "a78d94598b631c116bea9354ab0ab2a08ae0e98034e22a28542565cce19b8137",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "baseline_reference/predictions/bert_single/seed44/official_test.jsonl",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/predictions/bert_single/seed44/official_test.jsonl",
+      "category": "original_baseline_prediction_rows",
+      "bytes": 471577,
+      "sha256": "30f2b050311a22a692e60f0a201e8155dab56c1ab731c6e14e31086fdf4896f9",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/augmentation/context_aug_added.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/augmentation/context_aug_added.jsonl",
+      "category": "derived_training_rows",
+      "bytes": 1386286,
+      "sha256": "881e6c1064e9a7640b8e168fbbb122fc1a77f3391c8a7291b90b1ccce0211398",
+      "reason": "Derived augmentation rows omitted from compact; use full archive for complete artifact verification."
+    },
+    {
+      "path": "results_v2/augmentation/repeat_control_added.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/augmentation/repeat_control_added.jsonl",
+      "category": "derived_training_rows",
+      "bytes": 738094,
+      "sha256": "4f0dc8242c042428f3223da596da74325a295c4867c3718becdf75e58e3e5b20",
+      "reason": "Derived augmentation rows omitted from compact; use full archive for complete artifact verification."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed42/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed42/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512738,
+      "sha256": "1ac9ac1c2008c024cd1c9a511fbca5c3f4e95d47ec580eda2d40edb674036d05",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed42/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed42/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513635,
+      "sha256": "7ef583620e034044d317494370b2bacce3862703a04b6e0e338512e5231ddbb9",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed43/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed43/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512476,
+      "sha256": "b3c29da2ba0975f4dc8f5cf6558e7b7a0fee7050732c86bca03d48cb894f80b9",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed43/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed43/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513443,
+      "sha256": "e92b0d4b71a19cad457087211d711f02ee84cce272ae1be94af1408b54c68532",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed44/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed44/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513056,
+      "sha256": "8de269e80e5706e19f742df9b98080ecbb49a1828b26ddd89438514348936b4c",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed44/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed44/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 514000,
+      "sha256": "d3ba9b9a4a273083a7fed4f7be5b92174b7fe22725a22651fc52ec767e11d5f7",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed42/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed42/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512947,
+      "sha256": "3d3ae48c639381c0e7c814ab9ddf09dbee4d56a48e5b87ef812215a59f22358e",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed42/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed42/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 514150,
+      "sha256": "7f8a9a230c4f5089a6ca3f471ef73b6363402e6e483cd8caca44a9ef201f1927",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed43/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed43/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513138,
+      "sha256": "3c633d0bf4d37987e5b635bcf5ca2efb553ebdbb8649f0e74108a5b68a16c661",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed43/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed43/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513788,
+      "sha256": "c924c898389140564415fb9ba8e248aa6ae74648534c71aff2336b337e115bb7",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed44/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed44/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512521,
+      "sha256": "824ebf8a2b2b2ce2e5d002a2589991b9dccb7617972927ddf54117eaa6124ae4",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed44/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed44/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513597,
+      "sha256": "9c0ffbed95e95cfab80242cb86bdd1706f18860d59d1f2a52f8b0273602cd627",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed42/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed42/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512688,
+      "sha256": "409d064b1d7fa4af984a310961b4286d9fef2cf50f12145789475c91dee8ffbb",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed42/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed42/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 514272,
+      "sha256": "d060d6d1435ccdd8c6b03cce3a3ddcc18d68c8cca8e373fa4cc4b4b8399badc2",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed43/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed43/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512628,
+      "sha256": "ecbb71e77075a09da080ae49378dd99250205bec0b1e206a857dce2906f1535a",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed43/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed43/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513445,
+      "sha256": "9dc4c1d940f93f3ab391501baa7592b739178662d741117b0af63093cf1f7359",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed44/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed44/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512717,
+      "sha256": "878cfc55b9e3b43da3067871f1b15696c2e1820a1cd7890402868f90887ca438",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed44/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed44/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513788,
+      "sha256": "30df3837053542f2879c5332cff75943b56317fb0bae499b18622bbba1b0dd1d",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed42/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed42/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512604,
+      "sha256": "69f7fdee7c6974565340d891404f67b3ae834da388ed8900ecb2bcc2ae202160",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed42/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed42/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513567,
+      "sha256": "eaae2d85f15f3cecd6726af41da83ecaa8845de6c1d974a86c00809ba3dd14b6",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed43/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed43/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512790,
+      "sha256": "e868146ca9d468096dcf6c305b0f070a431aab6129eda8eb589d655ede73ab7a",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed43/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed43/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513927,
+      "sha256": "260c8404b298821266e65dbf8094652db0fb5e6acbd1ea06c2973f3774c1d202",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed44/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed44/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512801,
+      "sha256": "fe805037385ff37495d49e3df33c65d07691b727fd3af759a27f8092859420cd",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed44/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed44/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 514022,
+      "sha256": "be765985d46125c7e3e016cdb736d2921d49d8f5260497379f29aa355cb548e6",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed42/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed42/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512636,
+      "sha256": "c7af643cd46cec62d30e22e9094f29c0656bd54189a81f091e0f35b0c3e12eff",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed42/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed42/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 513530,
+      "sha256": "9f81caba4cc9b5608269a2cb1cdc486be513be6d3da0d10cb5f9bfdb3ef93683",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed43/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed43/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512752,
+      "sha256": "7d199fde56fe48bbd3380a7706afb188a905a42e49e31e8aaf05e4be42a8c0c6",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed43/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed43/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 514207,
+      "sha256": "a2af6c9aaf87862d9a43b1c996454879967fff2fdb152f6a4d8745ad028318d5",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed44/boundary_all.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed44/boundary_all.jsonl",
+      "category": "prediction_rows",
+      "bytes": 512700,
+      "sha256": "1b2d71cd007f8ddc8bcc45a691b41bc4d41f0c9e6c86a546bf32cb92defc7e0d",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed44/official_test.jsonl",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed44/official_test.jsonl",
+      "category": "prediction_rows",
+      "bytes": 514177,
+      "sha256": "d80dec5da2c3dae1d9894accd3c710a7378ce1257eb5d1f2acc3d8f6ab54b298",
+      "reason": "Prediction rows omitted from compact; use full archive for prediction-based metric audit."
+    }
+  ],
+  "files": [
+    {
+      "path": "analysis_tests.xml",
+      "origin": "improvement",
+      "source_relative_path": "analysis_tests.xml",
+      "category": "test_results",
+      "bytes": 3723,
+      "sha256": "b5d6e7d426a6647a16afb9c6a5f2189a404f18d6e9f1b8522696075026236868"
+    },
+    {
+      "path": "analysis_v2/checks.json",
+      "origin": "improvement",
+      "source_relative_path": "analysis_v2/checks.json",
+      "category": "independent_analysis",
+      "bytes": 12655,
+      "sha256": "cc76d261a88232c2dac551b5e3149e13fbc416e5313050b50740f321832cae98"
+    },
+    {
+      "path": "analysis_v2/compactanalysis.json",
+      "origin": "improvement",
+      "source_relative_path": "analysis_v2/compactanalysis.json",
+      "category": "independent_analysis",
+      "bytes": 153586,
+      "sha256": "03fd4eb367c68192f47e77f1cd81a6a2c2cfa073accfc2c42f1730cdac168598"
+    },
+    {
+      "path": "analysis_v2/completion.json",
+      "origin": "improvement",
+      "source_relative_path": "analysis_v2/completion.json",
+      "category": "independent_analysis",
+      "bytes": 344,
+      "sha256": "de43c873beee55d526e917decf9e248449d6a4f18a6bc0d5e1f41b0ebc526c9d"
+    },
+    {
+      "path": "baseline/runtime.json",
+      "origin": "improvement",
+      "source_relative_path": "baseline_runtime.json",
+      "category": "inherited_baseline_runtime",
+      "bytes": 134,
+      "sha256": "f67d8cd68667f13c3e4330e278e40deaa8b7e8425ad92ebc2641b6bac20e1b6f",
+      "provenance_note": "Exact copy of /workspace/runtime.json inherited from the baseline container; not a newly measured improvement runtime."
+    },
+    {
+      "path": "baseline_reference/completion.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/completion.json",
+      "category": "baseline_provenance",
+      "bytes": 503,
+      "sha256": "71db865870a38e3f66c90011787f1829e71dadec56307fb25a5e2c658b1e43b9"
+    },
+    {
+      "path": "baseline_reference/data_manifest.json",
+      "origin": "baseline_project",
+      "source_relative_path": "data/manifest.json",
+      "category": "baseline_provenance",
+      "bytes": 3743,
+      "sha256": "bb70003d1442f81e3318d0bda9bd07e520ee53da3e8902a8a9dddb0e2cd14a93"
+    },
+    {
+      "path": "baseline_reference/model_manifest.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/model_manifest.json",
+      "category": "baseline_provenance",
+      "bytes": 393,
+      "sha256": "850179acf337634f05b0e1406b282557c47c974a13cccc3555cb3a8a5b508060"
+    },
+    {
+      "path": "baseline_reference/protocol.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/protocol.json",
+      "category": "baseline_provenance",
+      "bytes": 6402,
+      "sha256": "86fc3e27b88f13ce4732a805a7a66cea5f18ee8cb5fb0f9e15171c8ed73bb557"
+    },
+    {
+      "path": "baseline_reference/selections.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/selections.json",
+      "category": "baseline_provenance",
+      "bytes": 14311,
+      "sha256": "409deaad243e609c644d9e32cdfd7a989845e8b88c34982c5046d6baa934c374"
+    },
+    {
+      "path": "baseline_reference/validation/bert_paired/seed42/training_result.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/runs/bert_paired_seed42/training_result.json",
+      "category": "original_baseline_validation_scores",
+      "bytes": 55548,
+      "sha256": "1b02de6a1e5d04290231fe39380394db1fc1659142e5e0beb554cae5be0a0cd0"
+    },
+    {
+      "path": "baseline_reference/validation/bert_paired/seed43/training_result.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/runs/bert_paired_seed43/training_result.json",
+      "category": "original_baseline_validation_scores",
+      "bytes": 55465,
+      "sha256": "7298367fc9294f160e02c4ae3e871abf59997ef6de963cd2b22c7611572e0893"
+    },
+    {
+      "path": "baseline_reference/validation/bert_paired/seed44/training_result.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/runs/bert_paired_seed44/training_result.json",
+      "category": "original_baseline_validation_scores",
+      "bytes": 55830,
+      "sha256": "7e5460cabac4273e0749f36e939da0f9a21fe9ba27709a19fa563b5783974055"
+    },
+    {
+      "path": "baseline_reference/validation/bert_single/seed42/training_result.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/runs/bert_single_seed42/training_result.json",
+      "category": "original_baseline_validation_scores",
+      "bytes": 56125,
+      "sha256": "b29aee8710a06d236dad54f90e676239cc26b0b7deb0fce12224c2779dc7ffb0"
+    },
+    {
+      "path": "baseline_reference/validation/bert_single/seed43/training_result.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/runs/bert_single_seed43/training_result.json",
+      "category": "original_baseline_validation_scores",
+      "bytes": 55666,
+      "sha256": "84b8f12a58b131c3c19851225d7815bb8b7d8141a37d5736115c619519d9cf0c"
+    },
+    {
+      "path": "baseline_reference/validation/bert_single/seed44/training_result.json",
+      "origin": "baseline_project",
+      "source_relative_path": "results_bert_base/runs/bert_single_seed44/training_result.json",
+      "category": "original_baseline_validation_scores",
+      "bytes": 55586,
+      "sha256": "c92c4295bcf48f6fd00ac9079082cedb693f7e8745b925e6c333039d4f05a7b4"
+    },
+    {
+      "path": "diagnostics/completion.json",
+      "origin": "improvement",
+      "source_relative_path": "diagnostics/completion.json",
+      "category": "earlier_saved_score_diagnostics",
+      "bytes": 327,
+      "sha256": "df59ce87d294b57fb2c8f945f4fcc1ca445b6cb816cf906fb297eecc79d73fba"
+    },
+    {
+      "path": "diagnostics/diagnostics.json",
+      "origin": "improvement",
+      "source_relative_path": "diagnostics/diagnostics.json",
+      "category": "earlier_saved_score_diagnostics",
+      "bytes": 1482882,
+      "sha256": "4ca20410550056410cca2e542c3b55f6b0418073f0b9f1984496b24574a7c1b5"
+    },
+    {
+      "path": "diagnostics/input_manifest.json",
+      "origin": "improvement",
+      "source_relative_path": "diagnostics/input_manifest.json",
+      "category": "earlier_saved_score_diagnostics",
+      "bytes": 11471,
+      "sha256": "8083e37b53ea4ad056eddf142bf43750d79c91a825143050d1d9c88a94d2941b"
+    },
+    {
+      "path": "diagnostics/thresholds_frozen.json",
+      "origin": "improvement",
+      "source_relative_path": "diagnostics/thresholds_frozen.json",
+      "category": "earlier_saved_score_diagnostics",
+      "bytes": 22404,
+      "sha256": "9a16ea5398c99a7b9cd8c48337abdb158e5008f9ec83223d78e0b83235e921c2"
+    },
+    {
+      "path": "final_tests.log",
+      "origin": "improvement",
+      "source_relative_path": "final_tests.log",
+      "category": "supporting_log_or_hash_record",
+      "bytes": 261,
+      "sha256": "8cb644a161d67beef4fbca9330284b188fbe239d0cbe0e64f0ba8be352920702"
+    },
+    {
+      "path": "final_tests.xml",
+      "origin": "improvement",
+      "source_relative_path": "final_tests.xml",
+      "category": "test_results",
+      "bytes": 14006,
+      "sha256": "afa43fc690c5afafb36c1e3450fb3d7729ef8404631c3e4fefd379e60b5fa680"
+    },
+    {
+      "path": "gpu.csv",
+      "origin": "improvement",
+      "source_relative_path": "gpu.csv",
+      "category": "sampled_gpu_usage",
+      "bytes": 25322,
+      "sha256": "211f8398ce92c4b46d37976d5bd3c028827f66f4bc2d7b05c0054262edebef97"
+    },
+    {
+      "path": "package_improvement_evidence.sh",
+      "origin": "improvement",
+      "source_relative_path": "package_improvement_evidence.sh",
+      "category": "packaging_source",
+      "bytes": 24663,
+      "sha256": "e8ee5e87860dabe3b73f71ef30b87b94ad91ef1a25f6caf2cee9484b429e2f1a"
+    },
+    {
+      "path": "plan_v2.json",
+      "origin": "improvement",
+      "source_relative_path": "plan_v2.json",
+      "category": "frozen_plan",
+      "bytes": 3756,
+      "sha256": "4e59a1129bd14a66bc2b7e92a1d497c282c57f027e922ebee8121be5ca8095e9"
+    },
+    {
+      "path": "preflight.log",
+      "origin": "improvement",
+      "source_relative_path": "preflight.log",
+      "category": "supporting_log_or_hash_record",
+      "bytes": 116,
+      "sha256": "c3d1b5e3c2e2c840b4bee17c6db8819d2966e6b1b26d923d21408cbc5d68799b"
+    },
+    {
+      "path": "results_v2/all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 39270,
+      "sha256": "95100ae839bfee074b25917be15b5df9fd16c91ae2e7bff6f06bca6aae90a7fb"
+    },
+    {
+      "path": "results_v2/augmentation/manifest.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/augmentation/manifest.json",
+      "category": "experiment_results",
+      "bytes": 454180,
+      "sha256": "09ca1d49824cdd6f939df6e56933cce04437ca4dd1369c3e3b0df7525c2ff596"
+    },
+    {
+      "path": "results_v2/augmentation/template_samples.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/augmentation/template_samples.json",
+      "category": "experiment_results",
+      "bytes": 37290,
+      "sha256": "d3dde2052d8cd0cf809671c5cfd679e33e7d6a8830da8474d1ef38c0aa30f19d"
+    },
+    {
+      "path": "results_v2/completion.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/completion.json",
+      "category": "experiment_results",
+      "bytes": 10202,
+      "sha256": "19043f9490f6d9236ae0fc1db037d86e79e165de28918d88c2dbb2703f36c855"
+    },
+    {
+      "path": "results_v2/exit_code",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/exit_code",
+      "category": "experiment_results",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "results_v2/matched_baseline_comparisons.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/matched_baseline_comparisons.json",
+      "category": "experiment_results",
+      "bytes": 164295,
+      "sha256": "416613c9bfb48125241acfe09e5690a71d73135614be6283bdb2a99d86b6b8dd"
+    },
+    {
+      "path": "results_v2/matched_control_comparisons.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/matched_control_comparisons.json",
+      "category": "experiment_results",
+      "bytes": 56287,
+      "sha256": "3e7cbfadd16c3f52a0914d11f543f220b576aa5130fcd8af709fb1f2b847cad4"
+    },
+    {
+      "path": "results_v2/operating_point_changes.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/operating_point_changes.json",
+      "category": "experiment_results",
+      "bytes": 95761,
+      "sha256": "51391cf590b3afff72a565b170364195e779149e62c149a2a1b56c4dedb623b3"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed42/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed42/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1608,
+      "sha256": "d69e5fb01c5cbf20282b407660bd6b02d54f0cc046972d6cabe7fb72a724290c"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed42/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed42/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1587,
+      "sha256": "54248b7f67e75b709365d978f231ed8d9108f9865c00d718262fb07025f364a7"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed43/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed43/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1718,
+      "sha256": "49233b7f287bc7d3c34551dd05a52cef7afa4bc126ed31078b6a5c9e3e0fa398"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed43/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed43/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1581,
+      "sha256": "93c306e2696ed1c394d3f1bf99419f09afc3444c4b594aee1b81bfe8de4b4951"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed44/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed44/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1656,
+      "sha256": "99d436cbb13442cbca643ba9b21190eccac9be7ad27a4406766788ba9fc0deb2"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_paired/seed44/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_paired/seed44/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1585,
+      "sha256": "10bca84e47aa82064649071cb6a7f4cf6e170865d6604fae51772b71a9cb68a2"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed42/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed42/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1686,
+      "sha256": "0dbb614389a5717322446d50f54ed9aca7a86b8df4d45d77928f943ce919821c"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed42/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed42/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1587,
+      "sha256": "e3747bebad75943edaa1543974d49587a195889cfd0ec592ac5b5c65f6fc4760"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed43/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed43/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1650,
+      "sha256": "db7a8da1cc8089cf4f6fd44bfab493a57cbfa5b652a7595be6c332a061e0abab"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed43/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed43/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1581,
+      "sha256": "c70088cf341211352a260cb3d671cebd2b8942e2c20773dcd611acf5e311e77e"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed44/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed44/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1677,
+      "sha256": "005231a8e87f5cfdcb79cc2c1baeeb39c0875506df2222d842e7161f7b0388a2"
+    },
+    {
+      "path": "results_v2/predictions/baseline__bert_single/seed44/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/baseline__bert_single/seed44/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1584,
+      "sha256": "541a2720546c922503dba458dee827184f843d7bfc7051ae5dbf15666bcdf126"
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed42/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed42/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1527,
+      "sha256": "df4f7d85e06b680f7ad60343edf97428a9d63e14c7dbe489d9710a7ac66edc54"
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed42/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed42/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1399,
+      "sha256": "dc364d8985c5f8a6bec11223bfb91f0883df9547dd845f8eae52ff1166b92776"
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed43/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed43/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1482,
+      "sha256": "ef0046ea4935f67e15331976bae50874a9626dae42bff7efdb390831c127ed66"
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed43/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed43/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1393,
+      "sha256": "c0d44b9a4f5c0ea27bcc5f4c02e8a5d3091445f8a6507ed68c06241c40ff4625"
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed44/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed44/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1520,
+      "sha256": "953943086728f398f1957a2d1a2b3a1afdd781bb1c9b73964344ac0a0788c982"
+    },
+    {
+      "path": "results_v2/predictions/bert_paired_query/seed44/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_paired_query/seed44/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1395,
+      "sha256": "40b7c4eae571c9f546a8e9c40cb3d63f07958fba0485bb806bdac320af50b1d9"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed42/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed42/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1456,
+      "sha256": "844dcd2acb7673b96269de26026db7b6f5b37f69ca99a3d050c38c85b2568f2b"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed42/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed42/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1388,
+      "sha256": "062a1f6f743e2dd19fa7b28dbfe479210d8a075a65317803c7b8c74ef1fc17e7"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed43/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed43/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1459,
+      "sha256": "47214cf0f4506fca4fd5549f9d0a1d3de1ce70e05ca4e47d3241bcd3c3bdfd6e"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed43/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed43/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1385,
+      "sha256": "8cfd22bfa35a19cae7a1e83b87dc6c20e2f9c115007a0e176c774d06440e5364"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed44/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed44/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1481,
+      "sha256": "42226f514806868a46f47c5c2def36ad8e37988a315d1f187d2e8a698934e34f"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_context_aug/seed44/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_context_aug/seed44/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1393,
+      "sha256": "d045707dd9992a2fe82233f539bf098ee04da22b1b9255ff4986dc09c506921d"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed42/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed42/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1504,
+      "sha256": "923788e3b42539aff94b5fc08210b1952267761ef89c994431ae264e3f652b9e"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed42/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed42/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1405,
+      "sha256": "779bd9a6f9c33e31586e61866fc184d53b9ea04c7970a4f56916fa6674794e91"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed43/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed43/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1446,
+      "sha256": "0ac6e66f04d3934d3dd755622ab86f47b31080cd3911355c94744a86f70c8928"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed43/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed43/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1406,
+      "sha256": "d8bb14717c13545dc8142cd8c8cf70612d06a21c2b0292130f1b1572b42c41ae"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed44/boundary_all_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed44/boundary_all_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1491,
+      "sha256": "bd617eba2f0246a28d8b41fe05645dd9513bce20746d8e895122fac437b473b1"
+    },
+    {
+      "path": "results_v2/predictions/bert_single_repeat_control/seed44/official_test_metrics.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/predictions/bert_single_repeat_control/seed44/official_test_metrics.json",
+      "category": "experiment_results",
+      "bytes": 1405,
+      "sha256": "0bcc0e352c7f5b3b32a69c9218d6b05e0b7c5877c1381d73f99aa7e41157679a"
+    },
+    {
+      "path": "results_v2/preflight.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/preflight.json",
+      "category": "experiment_results",
+      "bytes": 2359,
+      "sha256": "0f1a2683b0c818876310fe8412347a0c2cbcffef5541e539ec211d22487b13a8"
+    },
+    {
+      "path": "results_v2/protocol.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/protocol.json",
+      "category": "experiment_results",
+      "bytes": 482999,
+      "sha256": "31e03be764496b6197ad2fa17c7c04f78d8d14ed0d285505972e3b1b70458344"
+    },
+    {
+      "path": "results_v2/retrieval/bert_paired_query/boundary_all_audit.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/retrieval/bert_paired_query/boundary_all_audit.json",
+      "category": "retrieval_audit_summary",
+      "bytes": 515,
+      "sha256": "01b9fda0efce39ffe8ab6b1549a593264bee54ac3b7e56f094ac485e59d65d28"
+    },
+    {
+      "path": "results_v2/retrieval/bert_paired_query/clean_validation_audit.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/retrieval/bert_paired_query/clean_validation_audit.json",
+      "category": "retrieval_audit_summary",
+      "bytes": 465,
+      "sha256": "232bbd31739dbdf8aa1532ed5b00d434e280d57db5b1c7892c8703276c27a6ce"
+    },
+    {
+      "path": "results_v2/retrieval/bert_paired_query/official_test_audit.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/retrieval/bert_paired_query/official_test_audit.json",
+      "category": "retrieval_audit_summary",
+      "bytes": 466,
+      "sha256": "73aa486129f53453ba5a791cc6fb42deed592e40c2be8c701c6336551357cbc7"
+    },
+    {
+      "path": "results_v2/retrieval/bert_paired_query/train_audit.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/retrieval/bert_paired_query/train_audit.json",
+      "category": "retrieval_audit_summary",
+      "bytes": 483,
+      "sha256": "5a7cf26b9778b20aaaffbeb446c6d989c40a2e0cdbddaf73822027c596f9adca"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed42/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed42/history.json",
+      "category": "selected_training_history",
+      "bytes": 1391,
+      "sha256": "25a7feef3d8dae52ef65e4be4baa485b13d016cc51885c751aa8147114513e28"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed42/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed42/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1820,
+      "sha256": "6e839b7f0d876e47b3884f9f1c8cd63dc5c3b78dc01e0a8bef9a0a037a9ad645"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed42/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed42/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57610,
+      "sha256": "c9f822f16ae2315d2a68a8fe8d13fb87032e34b5f726873acca0a0432ab65583"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed43/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed43/history.json",
+      "category": "selected_training_history",
+      "bytes": 1391,
+      "sha256": "d9ce2d93bcb59971dd9e1ce6cb62b99835f82c5bfc592fb98670510b8d4d6f0a"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed43/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed43/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1820,
+      "sha256": "3bca03ba3774d60a19988b171ff31ea15ed000a568b21df84101a129d3a5e3e2"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed43/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed43/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 56905,
+      "sha256": "225f7066bb0490db473ffb2e9d591aff5d7eea976a379767dd147c4f9b142b8a"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed44/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed44/history.json",
+      "category": "selected_training_history",
+      "bytes": 1390,
+      "sha256": "7e178680963929b75686b1d692a8c4763ae30c9c3bfbde5a7d93e37c5237a700"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed44/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed44/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1820,
+      "sha256": "6d68cae4eb66e5752b75c45a749cf65ae176a0d22fb84addfe914b98cbc442a9"
+    },
+    {
+      "path": "results_v2/runs/bert_paired_query_seed44/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_paired_query_seed44/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57153,
+      "sha256": "14b6a9de57e3f06399cc9efa337b941bca09c031154ead52c7d6b3cc2ee4e416"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed42/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed42/history.json",
+      "category": "selected_training_history",
+      "bytes": 1393,
+      "sha256": "d8080b8fe00771d9d8bc3c8ba0499d856907635279d3ad92270c3e75d8de7a05"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed42/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed42/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1831,
+      "sha256": "0c267cff0700c52656cd7d13a27520221dd0f33f1c1c64d3c11b005870b4a039"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed42/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed42/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57011,
+      "sha256": "4b521bf6b161fb4e130e4bceb78ed44858ffee99f21722d1749e6c24c14a82a3"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed43/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed43/history.json",
+      "category": "selected_training_history",
+      "bytes": 1393,
+      "sha256": "3933bc85e17bccbe1c31549807ed32593488ea1510179b6e98a5ecc5a908fdb5"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed43/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed43/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1831,
+      "sha256": "4d0ef4960fb993888596b907903257d1d0ad267e412c28ac47e02b0ad6529e16"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed43/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed43/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57297,
+      "sha256": "814d708baec99fe4b3bfc38046114a4fdfb4d86e171e9bd4f417e677cb5674cf"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed44/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed44/history.json",
+      "category": "selected_training_history",
+      "bytes": 1398,
+      "sha256": "b296735cb3ac75be27787e11fa3c84c3d249895618536905718579471021a2b0"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed44/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed44/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1831,
+      "sha256": "595d93c627effd301542965843462e5b33cb8cef39dd32b66bac2ae83d7601d1"
+    },
+    {
+      "path": "results_v2/runs/bert_single_context_aug_seed44/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_context_aug_seed44/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57512,
+      "sha256": "4633499dadaa8aab3734f82e31f6d313d317b0189c4ffe002fb9310fd9b70ec8"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed42/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed42/history.json",
+      "category": "selected_training_history",
+      "bytes": 1392,
+      "sha256": "e76483bb4c58c7ca1a7b443d9e78de1a354a7e261a02f223a49c58f79099a613"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed42/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed42/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1817,
+      "sha256": "b267d3b0d6bfd45eafe775774b49d0692bd5f9d8ec5d6ecb9f8ab86bbe55bf2b"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed42/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed42/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57025,
+      "sha256": "3af8ede2cbbf861312481a4430a423ea780debd194ed938451b840274ce6ee0f"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed43/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed43/history.json",
+      "category": "selected_training_history",
+      "bytes": 1395,
+      "sha256": "114524e5548079c71ad685fbbbbb1cfe070779353290082e4ad1c6c43dce8700"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed43/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed43/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1817,
+      "sha256": "4b2d2e970f8e1a14863e10f7632d16ba8dfb6c470128b00ad6bfbbd8787eea62"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed43/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed43/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57568,
+      "sha256": "deeb55925adf51128e1fce3350b3ef372843924340c19f7e4dcb9e2e08d2c1c8"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed44/history.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed44/history.json",
+      "category": "selected_training_history",
+      "bytes": 1395,
+      "sha256": "8cfff0387181046f82bc716cb1855993f4ad0f3fc59b0ef41eef724a2974b4d2"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed44/run_config.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed44/run_config.json",
+      "category": "selected_training_history",
+      "bytes": 1817,
+      "sha256": "77a8b3b6c736e7c627955c08da6eb2d1be2dfe219c82b360785cdfb7f59fa465"
+    },
+    {
+      "path": "results_v2/runs/bert_single_repeat_control_seed44/training_result.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/runs/bert_single_repeat_control_seed44/training_result.json",
+      "category": "selected_training_history",
+      "bytes": 57524,
+      "sha256": "93adc3c48d0e12cc022deeea06ffb476e37b3ae98766e59f818e33739db3e041"
+    },
+    {
+      "path": "results_v2/selections.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/selections.json",
+      "category": "experiment_results",
+      "bytes": 38412,
+      "sha256": "222c3ff6575c743f0f4d0159880492718f869f8b5257a1428fc68948df8c82ff"
+    },
+    {
+      "path": "results_v2/summary.json",
+      "origin": "improvement",
+      "source_relative_path": "results_v2/summary.json",
+      "category": "experiment_results",
+      "bytes": 28512,
+      "sha256": "b50ff44d9b5179796700153640ed19d619040ef3e18cda7cb968d07c28ed25ae"
+    },
+    {
+      "path": "run_training.sh",
+      "origin": "improvement",
+      "source_relative_path": "run_training.sh",
+      "category": "execution_wrapper",
+      "bytes": 1709,
+      "sha256": "8c4eba6358307ae90ca73dee11a98fd14ddeaa31a946ffc0ad9428c44c7a5f9c"
+    },
+    {
+      "path": "src/AGENTS.md",
+      "origin": "improvement",
+      "source_relative_path": "src/AGENTS.md",
+      "category": "execution_policy",
+      "bytes": 1155,
+      "sha256": "dad4940655e32160d4c7231ddeb22a9b76552a83012ea4edcb9121bc9d809f33"
+    },
+    {
+      "path": "src/analyze_improvements.py",
+      "origin": "improvement",
+      "source_relative_path": "src/analyze_improvements.py",
+      "category": "analysis_source",
+      "bytes": 33096,
+      "sha256": "918a091d36b99adc41e12c7b13a54ae26f30e675e0c4b6f5a6efca380b7e00d7"
+    },
+    {
+      "path": "src/bert_runner.py",
+      "origin": "improvement",
+      "source_relative_path": "src/bert_runner.py",
+      "category": "frozen_source",
+      "bytes": 22124,
+      "sha256": "860c8de85d859df1fc1c1e9efcac5fd541a498dc96248428cbb982f8be2e26a1"
+    },
+    {
+      "path": "src/context_augmentation.py",
+      "origin": "improvement",
+      "source_relative_path": "src/context_augmentation.py",
+      "category": "frozen_source",
+      "bytes": 14504,
+      "sha256": "53abeb7f407485788ff97a3a9df6641a1a3584214d8778449423f2b5f514b3a5"
+    },
+    {
+      "path": "src/data_pipeline.py",
+      "origin": "improvement",
+      "source_relative_path": "src/data_pipeline.py",
+      "category": "frozen_source",
+      "bytes": 16194,
+      "sha256": "c7ac9b5f951bef8bbded403bca4dfe9cb047cad39d49528287b275ec0767c357"
+    },
+    {
+      "path": "src/diagnose_baseline.py",
+      "origin": "improvement",
+      "source_relative_path": "src/diagnose_baseline.py",
+      "category": "frozen_source",
+      "bytes": 31221,
+      "sha256": "7133e795a6f34b6a28a1c44f62262803d7cb550ee0b91ab6732f3985eb6a6e83"
+    },
+    {
+      "path": "src/experiment.py",
+      "origin": "improvement",
+      "source_relative_path": "src/experiment.py",
+      "category": "frozen_source",
+      "bytes": 32327,
+      "sha256": "815441c8bdf6521f2490e2767e8a72b0f108e16f1d5680f681461d87d504c293"
+    },
+    {
+      "path": "src/improvement_experiment.py",
+      "origin": "improvement",
+      "source_relative_path": "src/improvement_experiment.py",
+      "category": "frozen_source",
+      "bytes": 38196,
+      "sha256": "23aa600054fc2ff53bf7da513aa7837c561b62eead02fda0e46e8e82fea9b804"
+    },
+    {
+      "path": "src/prediction_comparison.py",
+      "origin": "improvement",
+      "source_relative_path": "src/prediction_comparison.py",
+      "category": "frozen_source",
+      "bytes": 2244,
+      "sha256": "697512fbd44d6e2eda1c4508c898da3f843e3bfc2f9b1632f5e3465b7acee842"
+    },
+    {
+      "path": "src/requirements-experiment.txt",
+      "origin": "improvement",
+      "source_relative_path": "src/requirements-experiment.txt",
+      "category": "frozen_source",
+      "bytes": 350,
+      "sha256": "d7d4ea76a210294654f354f8a8b7869cd0efcb05973ed67682c7faec3259483e"
+    },
+    {
+      "path": "src/retrieval.py",
+      "origin": "improvement",
+      "source_relative_path": "src/retrieval.py",
+      "category": "frozen_source",
+      "bytes": 9672,
+      "sha256": "b3f377669296d522fd8c3b9bbf9b1c7441838607006995f1951453ec1489521f"
+    },
+    {
+      "path": "src/tests/test_context_augmentation.py",
+      "origin": "improvement",
+      "source_relative_path": "src/tests/test_context_augmentation.py",
+      "category": "test_source",
+      "bytes": 9889,
+      "sha256": "c0b766ddd079794df51477377b92bd09abf7cc5355c96dd068347c79fe4640bd"
+    },
+    {
+      "path": "src/tests/test_data_pipeline.py",
+      "origin": "improvement",
+      "source_relative_path": "src/tests/test_data_pipeline.py",
+      "category": "test_source",
+      "bytes": 3724,
+      "sha256": "5ba73862122806e4d2b06c0121027e0a047bb9198fa59fd2d3010ba8e160a458"
+    },
+    {
+      "path": "src/tests/test_diagnostics.py",
+      "origin": "improvement",
+      "source_relative_path": "src/tests/test_diagnostics.py",
+      "category": "test_source",
+      "bytes": 10340,
+      "sha256": "35addba5adf6b373ee0cd6f81c4efaac33384a2170f880ca5c53afe257b281be"
+    },
+    {
+      "path": "src/tests/test_encoding.py",
+      "origin": "improvement",
+      "source_relative_path": "src/tests/test_encoding.py",
+      "category": "test_source",
+      "bytes": 5279,
+      "sha256": "f6d3459a814d749118a2c7cd17e25e0aaa11b4ea428eaf2a2e6993cef0ef78ac"
+    },
+    {
+      "path": "src/tests/test_improvements.py",
+      "origin": "improvement",
+      "source_relative_path": "src/tests/test_improvements.py",
+      "category": "test_source",
+      "bytes": 11365,
+      "sha256": "65137661637a2616398849261c4b605b746ceb5ce153de9ae4278be7c9f122e9"
+    },
+    {
+      "path": "src/tests/test_prediction_comparison.py",
+      "origin": "improvement",
+      "source_relative_path": "src/tests/test_prediction_comparison.py",
+      "category": "test_source",
+      "bytes": 1542,
+      "sha256": "0473bf5ea75ae53ff8bdb85459b18b85958c5e12e860fce1de7cf6ffa547a349"
+    },
+    {
+      "path": "src/tests/test_retrieval.py",
+      "origin": "improvement",
+      "source_relative_path": "src/tests/test_retrieval.py",
+      "category": "test_source",
+      "bytes": 5568,
+      "sha256": "1d4e89c2438f5930831f958fe5a25146a5abc7984c920f303c81741a1757c643"
+    },
+    {
+      "path": "test_analysis_helpers.py",
+      "origin": "improvement",
+      "source_relative_path": "test_analysis_helpers.py",
+      "category": "test_source",
+      "bytes": 4559,
+      "sha256": "00b158150ee2003ca04ffd367ef0d34123e72a132db00f09a0c8438c951b8738"
+    },
+    {
+      "path": "training.log",
+      "origin": "improvement",
+      "source_relative_path": "training.log",
+      "category": "execution_log",
+      "bytes": 85893,
+      "sha256": "0437921226a6d1a651ce137cfce215c8f9575eef1c80765cbd6508da69966213"
+    },
+    {
+      "path": "training_exit_code",
+      "origin": "improvement",
+      "source_relative_path": "training_exit_code",
+      "category": "execution_status",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  ],
+  "generated_files": [
+    "evidence_manifest.json",
+    "SHA256SUMS"
+  ],
+  "compact_notice": "Compact omits score rows and generated training rows. Use the full archive to rerun the unmodified complete artifact/metric audit."
+}

@@ -1,0 +1,61 @@
+{
+  "mode": "paired",
+  "model_path": "/workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594",
+  "seed": 42,
+  "learning_rate": 3e-05,
+  "epochs": 3,
+  "batch_size": 8,
+  "device": "cuda",
+  "warmup_steps": 415,
+  "total_steps": 4143,
+  "evaluation_batch_size": 16,
+  "fixed_threshold": 0.5,
+  "weight_decay": 0.01,
+  "max_gradient_norm": 1.0,
+  "precision": "float32",
+  "parameter_count": 109483778,
+  "selection_rule": "max validation F1, min FPR, threshold nearest 0.5, earlier epoch",
+  "threshold_comparison": "probability >= threshold",
+  "encoding_stats": {
+    "train": {
+      "records": 11045,
+      "target_token_limit": 192,
+      "reference_token_limit": 96,
+      "target_truncated": 0,
+      "benign_truncated": 1,
+      "injection_truncated": 1,
+      "max_target_original_tokens": 108,
+      "max_total_tokens": 214,
+      "mean_total_tokens": 44.677229515617924,
+      "p95_total_tokens": 71.0
+    },
+    "validation": {
+      "records": 1985,
+      "target_token_limit": 192,
+      "reference_token_limit": 96,
+      "target_truncated": 0,
+      "benign_truncated": 0,
+      "injection_truncated": 0,
+      "max_target_original_tokens": 38,
+      "max_total_tokens": 137,
+      "mean_total_tokens": 41.245843828715365,
+      "p95_total_tokens": 64.0
+    }
+  },
+  "input_contract": {
+    "schema_version": 2,
+    "mode": "paired",
+    "target_token_limit": 192,
+    "reference_token_limit": 96,
+    "reference_markers": {
+      "benign": "benign example:",
+      "injection": "injection example:"
+    },
+    "target_token_type_id": 0,
+    "reference_token_type_id": 1,
+    "reference_order": "benign before injection; same-class references keep retrieval rank",
+    "max_total_tokens": 512,
+    "truncation_side": "right",
+    "padding_side": "right"
+  }
+}

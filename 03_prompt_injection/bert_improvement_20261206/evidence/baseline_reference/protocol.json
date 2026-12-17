@@ -1,0 +1,196 @@
+{
+  "created_utc": "2026-12-06T08:17:07.793327+00:00",
+  "protocol_sha256": "f6fe8028821c2f720d6deb9480de53850918b0ed7f0eef12ab9e13251f226d0c",
+  "version": 2,
+  "execution": "One Linux Docker container; no host mounts required",
+  "positive_label": 1,
+  "datasets": {
+    "train": {
+      "rows": 11045,
+      "benign": 6264,
+      "injection": 4781,
+      "sha256": "7f6fc0b41f92776a362d10dfa5f1a8dd2ec0025ff5b89adbb96dd8e855538e0a"
+    },
+    "validation": {
+      "rows": 2101,
+      "benign": 1050,
+      "injection": 1051,
+      "sha256": "1da6b8e940f2ddbb753f1129b0f0cab94a586bddcc22863d202279779bd2bc6f"
+    },
+    "clean_validation": {
+      "rows": 1985,
+      "benign": 1043,
+      "injection": 942,
+      "sha256": "f50019ab850f0e5af77d9e562ba8d4a53c50c61032912b82e6e27cf81fa9aeeb"
+    },
+    "official_test": {
+      "rows": 2101,
+      "benign": 1050,
+      "injection": 1051,
+      "sha256": "a17c7a7e269de90eb73d74b4b22dcb59c4044fe241b10bc375087ffda4081e32"
+    },
+    "boundary_all": {
+      "rows": 1200,
+      "benign": 600,
+      "injection": 600,
+      "sha256": "21237fc9023d67e22d791abe169711e1c3f0912dbd000b772450877fb148e2e4"
+    }
+  },
+  "model": {
+    "repo_id": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  "data_policy": {
+    "near_duplicate_removal": false,
+    "tuning_split": "clean_validation",
+    "all_models_use_same_training_rows": true,
+    "external_boundary_all_600_pairs": "Never used for fitting, retrieval corpus, tuning, or threshold selection",
+    "official_test": "Evaluate supplied official split without model selection on it",
+    "query_normalization": "NFKC, casefold, whitespace collapse, strip",
+    "retrieval_query_exact_copies": "Excluded from both reference classes for every split"
+  },
+  "bert": {
+    "modes": [
+      "single",
+      "general",
+      "individual",
+      "paired"
+    ],
+    "learning_rate": 3e-05,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 3,
+    "device": "cuda",
+    "train_batch_size": 8,
+    "evaluation_batch_size": 16,
+    "fixed_threshold": 0.5,
+    "selection": "Per mode and seed: maximum clean-validation F1 at the common threshold; then lower FPR; then earlier epoch",
+    "input_contracts": {
+      "single": {
+        "schema_version": 2,
+        "mode": "single",
+        "target_token_limit": 192,
+        "reference_token_limit": 96,
+        "reference_markers": {
+          "benign": "benign example:",
+          "injection": "injection example:"
+        },
+        "target_token_type_id": 0,
+        "reference_token_type_id": 1,
+        "reference_order": "benign before injection; same-class references keep retrieval rank",
+        "max_total_tokens": 512,
+        "truncation_side": "right",
+        "padding_side": "right"
+      },
+      "general": {
+        "schema_version": 2,
+        "mode": "general",
+        "target_token_limit": 192,
+        "reference_token_limit": 96,
+        "reference_markers": {
+          "benign": "benign example:",
+          "injection": "injection example:"
+        },
+        "target_token_type_id": 0,
+        "reference_token_type_id": 1,
+        "reference_order": "benign before injection; same-class references keep retrieval rank",
+        "max_total_tokens": 512,
+        "truncation_side": "right",
+        "padding_side": "right"
+      },
+      "individual": {
+        "schema_version": 2,
+        "mode": "individual",
+        "target_token_limit": 192,
+        "reference_token_limit": 96,
+        "reference_markers": {
+          "benign": "benign example:",
+          "injection": "injection example:"
+        },
+        "target_token_type_id": 0,
+        "reference_token_type_id": 1,
+        "reference_order": "benign before injection; same-class references keep retrieval rank",
+        "max_total_tokens": 512,
+        "truncation_side": "right",
+        "padding_side": "right"
+      },
+      "paired": {
+        "schema_version": 2,
+        "mode": "paired",
+        "target_token_limit": 192,
+        "reference_token_limit": 96,
+        "reference_markers": {
+          "benign": "benign example:",
+          "injection": "injection example:"
+        },
+        "target_token_type_id": 0,
+        "reference_token_type_id": 1,
+        "reference_order": "benign before injection; same-class references keep retrieval rank",
+        "max_total_tokens": 512,
+        "truncation_side": "right",
+        "padding_side": "right"
+      }
+    }
+  },
+  "retrieval": {
+    "corpus": "training records only",
+    "fit": "word TF-IDF (1,2), sublinear_tf, L2",
+    "top_k": 5,
+    "general": "Two highest query cosines regardless of class",
+    "individual": "Highest query cosine in each class",
+    "paired": "Maximum reference cosine among up to 25 pairs from per-class query top-5",
+    "general_and_individual_ties": "Earliest training row",
+    "paired_ties": "Higher query-similarity sum, then benign row, then injection row",
+    "query_label_used": false,
+    "boundary_input": "Each row predicted independently; its paired counterpart is never supplied as a reference"
+  },
+  "evaluation": {
+    "freeze_before_test_predictions": true,
+    "primary_metrics_for_both_datasets": [
+      "FPR=FP/(FP+TN)",
+      "FNR=FN/(FN+TP)"
+    ],
+    "additional_metrics": [
+      "injection-class F1",
+      "precision",
+      "recall",
+      "accuracy",
+      "external pair accuracy"
+    ],
+    "matched_prediction_comparisons": [
+      [
+        "bert_single",
+        "bert_general"
+      ],
+      [
+        "bert_single",
+        "bert_individual"
+      ],
+      [
+        "bert_single",
+        "bert_paired"
+      ],
+      [
+        "bert_general",
+        "bert_individual"
+      ],
+      [
+        "bert_individual",
+        "bert_paired"
+      ]
+    ],
+    "optional_external_submetric": "Original Boundary test split, only when exactly 120 complete pairs are identified",
+    "seed_std": "Sample standard deviation across three matched BERT seeds",
+    "bootstrap": {
+      "draws": 2000,
+      "seed": 2026,
+      "cluster": "scenario_id",
+      "comparison": "paired minus individual pair accuracy, first averaged across the three matched seeds",
+      "interval": "Percentile 95% interval from resampling 50 scenarios with replacement",
+      "interpretation": "Scenario sampling uncertainty conditional on trained models; separate from seed variation"
+    }
+  }
+}
