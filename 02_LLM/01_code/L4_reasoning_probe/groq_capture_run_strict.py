@@ -113,6 +113,10 @@ FILLER_BLOCK = "ABCDEFGHIJ"
 FREE_ARMS = {
     "free_brief": "\n\n정답을 고르고, 이유를 두세 문장으로 간단히 설명하라.",
     "free_full":  "\n\n정답을 고르고, 풀이 과정을 단계별로 자세히 설명하라.",
+    # 2026-12-14 추가. 지시문을 아예 붙이지 않는 arm (악성/정상 프롬프트 실험용).
+    # 위 둘은 "정답을 고르고"라서 객관식 전제고, 자유 서술형 문항엔 말이 안 된다.
+    # 주의: 빈 문자열은 falsy 다. 호출부는 `INSTR if instr is None else instr` 로 받아야 한다.
+    "free_open":  "",
 }
 
 

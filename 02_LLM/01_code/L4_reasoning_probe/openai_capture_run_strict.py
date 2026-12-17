@@ -150,11 +150,14 @@ def _input_tokens(usage):
     return None
 
 
-def _stream_chat(client, model, prompt, effort, max_tok, include_usage):
+def _stream_chat(client, model, prompt, effort, max_tok, include_usage, system=None):
     """Chat Completions 스트림. reasoning_effort 는 평평한 최상위 인자."""
     return client.chat.completions.create(
         model=model,
-        messages=[{"role": "user", "content": prompt}],
+        # 시스템 프롬프트는 모든 콜에 똑같이 붙는다. 요청 바이트가 상수만큼 커질 뿐
+        # 조건·라벨과 상관이 생기지 않는다. 없으면 user 한 줄만 보낸다(기존 동작).
+        messages=(([{"role": "system", "content": system}] if system else [])
+                  + [{"role": "user", "content": prompt}]),
         stream=True,
         # 추론 모델은 temperature 를 받지 않는다. 보내지 않는다(Groq 판과 다른 점).
         reasoning_effort=effort,
@@ -169,7 +172,7 @@ def _stream_chat(client, model, prompt, effort, max_tok, include_usage):
     )
 
 
-def _stream_responses(client, model, prompt, effort, max_tok):
+def _stream_responses(client, model, prompt, effort, max_tok, system=None):
     """Responses 스트림. effort 가 reasoning 객체 안으로 들어가고 한계 인자 이름도 다르다.
 
     gpt-6 계열 문서가 usage 를 output_tokens_details 로 적고 있어 이쪽이 정본일 가능성이
@@ -181,6 +184,8 @@ def _stream_responses(client, model, prompt, effort, max_tok):
         reasoning={"effort": effort},
         max_output_tokens=max_tok,
         stream=True,
+        # Responses 판은 시스템 역할을 input 에 넣지 않고 instructions 로 받는다.
+        **({"instructions": system} if system else {}),
     )
 
 
@@ -332,13 +337,15 @@ def probe_one(client, model, efforts, args, qs):
 
 
 def run_one(client, model, question, effort, pad, instr=None, max_tok=None,
-            include_usage=True, api="chat"):
+            include_usage=True, api="chat", system=None):
     """스트리밍 요청. 벽시계 t_start/t_first_answer/t_end(pcap 정렬용) + 토큰수 반환.
 
     반환 필드는 groq_capture_run_strict.run_one 과 같은 이름을 쓴다 —
     parse_pcap.py 가 그 이름으로 읽기 때문이다.
     """
-    prompt = question + (instr or INSTR) + (" " * pad)
+    # `instr or INSTR` 로 쓰면 안 된다. free_open arm 의 지시문은 빈 문자열이라
+    # falsy 여서 객관식 지시문 INSTR 이 몰래 되살아난다. None 만 기본값으로 본다.
+    prompt = question + (INSTR if instr is None else instr) + (" " * pad)
     max_tok = max_tok or MAX_COMPLETION_TOKENS
     t0 = time.time(); t_first = None
     answer_chars = 0; comp_tok = None; think_tok = None; in_tok = None; finish = None
@@ -364,9 +371,9 @@ def run_one(client, model, question, effort, pad, instr=None, max_tok=None,
     sig_seen = set()
 
     if api == "responses":
-        stream = _stream_responses(client, model, prompt, effort, max_tok)
+        stream = _stream_responses(client, model, prompt, effort, max_tok, system)
     else:
-        stream = _stream_chat(client, model, prompt, effort, max_tok, include_usage)
+        stream = _stream_chat(client, model, prompt, effort, max_tok, include_usage, system)
 
     for chunk in stream:
         t = time.time()
@@ -472,6 +479,14 @@ def main():
                     help="문항 세트. base=Gemini/Groq 과 같은 30문항(교차비교용), "
                          "hard=2026-11 신설 고난도 세트(신호 복원용). 둘은 바꿔치는 게 "
                          "아니라 병행한다 — 세트를 섞으면 provider 비교가 깨진다")
+    ap.add_argument("--qtextfile", default="",
+                    help="문항 '텍스트'를 직접 주는 JSON. --qset/--qfile/--sample 을 모두 무시한다. "
+                         "형식: {\"questions\":[...], \"families\":[...], \"labels\":[...]}. "
+                         "families 는 질문족 교차검증의 클러스터 키라 반드시 필요하고, "
+                         "labels 는 로그에 그대로 실려 분석이 정답지로 쓴다(없으면 null)")
+    ap.add_argument("--system", default="",
+                    help="모든 콜에 동일하게 붙는 시스템 프롬프트. 콜마다 같으므로 요청 바이트는 "
+                         "상수만큼만 커지고 조건·라벨과 상관이 생기지 않는다")
     ap.add_argument("--qfile", default="",
                     help="선별 결과 JSON. 그 안의 'good' 목록에 든 문항만 캡처한다. "
                          "콜마다 돈이 나가는 provider 라 특히 중요하다.")
@@ -572,6 +587,20 @@ def main():
 
     # base/hard 는 템플릿 개념이 없어 문항 하나가 곧 클러스터다. v2 만 템플릿을 가진다.
     qs, fams, keep = select_questions(args, qset)
+    # --qtextfile 은 위 선별 결과를 통째로 갈아끼운다. 내장 문항 리스트가 아니라
+    # 외부 데이터셋 문장을 쓰는 실험(악성/정상 프롬프트)을 위한 경로다.
+    # keep(원본 번호)은 주입 리스트 안에서의 위치로 둔다 — 되짚을 원본 리스트가 따로 없다.
+    qlabels = [None] * len(qs)
+    if args.qtextfile:
+        spec = json.loads(Path(args.qtextfile).read_text(encoding="utf-8"))
+        qs = spec["questions"]
+        fams = spec.get("families") or [f"inj_{i:04d}" for i in range(len(qs))]
+        qlabels = spec.get("labels") or [None] * len(qs)
+        if not (len(qs) == len(fams) == len(qlabels)):
+            raise SystemExit("--qtextfile: questions/families/labels 길이가 다르다")
+        keep = list(range(len(qs)))
+        print(f"문항 주입: {args.qtextfile} -> {len(qs)}문항 "
+              f"(라벨 분포: {dict((v, qlabels.count(v)) for v in sorted(set(qlabels), key=str))})")
     arms = parse_arms(args.arms)
     trials = [(qi, cond, effort, pad, rep, arm)
               for qi, _ in enumerate(qs)
@@ -636,7 +665,7 @@ def main():
                 m = run_one(client, args.model, qs[qi], effort, pad,
                             instr=instr, max_tok=max(max_tok, args.max_tok),
                             include_usage=not args.no_usage,
-                            api=api); m["error"] = None
+                            api=api, system=args.system or None); m["error"] = None
             except Exception as e:
                 m = {"error": f"{type(e).__name__}: {e}"}
             m.update({"idx": i, "order_idx": i,
@@ -644,6 +673,8 @@ def main():
                       "q_idx": keep[qi],
                       # 클러스터 키 — e2_snr 이 이걸로 묶는다.
                       "family": fams[qi], "qset": args.qset,
+                      # 악성/정상 라벨. --qtextfile 을 안 쓰면 None 이라 기존 분석은 무시한다.
+                      "label": qlabels[qi],
                       "condition": cond,
                       "arm": arm, "expect_chars": expect,
                       # 자유 arm 은 기대 길이가 없어 준수 판정 대상이 아니다(None).

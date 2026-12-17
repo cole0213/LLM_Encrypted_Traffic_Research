@@ -54,3 +54,12 @@ vendor/
 
 # CSV 백업본(재파싱으로 복원 가능 — pcap 이 원본이다)
 *.csv.bak_*
+
+# 런타임 락(동시 캡처 방지). 내용 없는 빈 파일이다.
+02_LLM/01_code/L4_reasoning_probe/out/.capture.lock
+# 패치 스크립트가 남긴 원본 백업. 원본만 추적한다.
+*.bak_pi
+*.bak_pi2
+*.bak_pi3
+*.bak_lock
+*.bak_err

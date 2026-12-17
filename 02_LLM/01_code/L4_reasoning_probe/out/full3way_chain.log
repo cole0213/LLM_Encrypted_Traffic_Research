@@ -1,0 +1,9 @@
+=== [13:17:41] 1/4 haiku 대기
+=== [05:05:24] 2/4 terra 시작 (price 1/5, 상한 9)
+=== [07:43:45] 3/4 luna 시작 (price 0.10/0.50, 상한 1.5)
+=== [08:19:58] 4/4 Gemini 시작 (무료, 3조건 420콜)
+=== [09:31:34] 전부 끝
+  anthropic_strict_f140_haiku : 700줄
+  openai_strict_f140_terra : 700줄
+  openai_strict_f140_luna : 700줄
+  gem_strict_f140_gem : 420줄
