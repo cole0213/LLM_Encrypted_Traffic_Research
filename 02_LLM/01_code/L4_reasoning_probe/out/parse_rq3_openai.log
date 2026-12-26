@@ -1,0 +1,127 @@
+[시작] 20261216  pcap=openai_strict_rq3o_20261216_20261216_072642.pcap  로그=openai_strict_rq3o_20261216_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 420개
+pcap 읽는 중...
+패킷 157731개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   140      296.9      3691.8      172495.5      557.5
+think_high  140      286.4     17836.9      212324.5      632.5
+think_medium 140      302.8      6361.6      177137.0      564.5
+
+[out] out/openai_rq3o_20261216.csv  (420행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261216 rc=0  421줄 -> out/openai_rq3o_20261216.csv
+[시작] 20261217  pcap=openai_strict_rq3o_20261217_20261217_130001.pcap  로그=openai_strict_rq3o_20261217_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 419개
+pcap 읽는 중...
+패킷 171587개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   139      299.5      5134.7        166285        543
+think_high  140      267.5     20720.9      204621.0      587.5
+think_medium 140      266.8      7490.4      180926.5      581.5
+
+[out] out/openai_rq3o_20261217.csv  (419행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261217 rc=0  420줄 -> out/openai_rq3o_20261217.csv
+[시작] 20261218  pcap=openai_strict_rq3o_20261218_20261218_130001.pcap  로그=openai_strict_rq3o_20261218_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 420개
+pcap 읽는 중...
+패킷 170222개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   140      261.4      3699.8      166205.5      534.0
+think_high  140      262.0     16879.0      202800.0      598.5
+think_medium 140      291.3      6529.6      179702.0      576.5
+
+[out] out/openai_rq3o_20261218.csv  (420행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261218 rc=0  421줄 -> out/openai_rq3o_20261218.csv
+[시작] 20261219  pcap=openai_strict_rq3o_20261219_20261219_130001.pcap  로그=openai_strict_rq3o_20261219_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 420개
+pcap 읽는 중...
+패킷 139154개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   140      270.5      2456.9      154107.5      501.5
+think_high  140      265.8     12433.3      187355.0      548.5
+think_medium 140      264.8      4885.1      165442.0      528.5
+
+[out] out/openai_rq3o_20261219.csv  (420행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261219 rc=0  421줄 -> out/openai_rq3o_20261219.csv
+[시작] 20261220  pcap=openai_strict_rq3o_20261220_20261220_130001.pcap  로그=openai_strict_rq3o_20261220_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 420개
+pcap 읽는 중...
+패킷 129733개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   140      265.5      2586.5      154780.0      498.5
+think_high  140      265.6     12754.6      192000.5      554.0
+think_medium 140      267.1      4715.2      163743.0      519.5
+
+[out] out/openai_rq3o_20261220.csv  (420행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261220 rc=0  421줄 -> out/openai_rq3o_20261220.csv
+[시작] 20261221  pcap=openai_strict_rq3o_20261221_20261221_130001.pcap  로그=openai_strict_rq3o_20261221_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 420개
+pcap 읽는 중...
+패킷 146563개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   140      252.3      3328.4      154303.0      501.0
+think_high  140      265.6     14803.5      185843.0      535.0
+think_medium 140      253.0      5781.9      169560.0      539.0
+
+[out] out/openai_rq3o_20261221.csv  (420행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261221 rc=0  421줄 -> out/openai_rq3o_20261221.csv
+[시작] 20261222  pcap=openai_strict_rq3o_20261222_20261222_131226.pcap  로그=openai_strict_rq3o_20261222_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 417개
+pcap 읽는 중...
+패킷 149201개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   139      284.2      3316.8        149286        485
+think_high  140      284.6     14552.1      190522.5      550.5
+think_medium 138      263.9      5859.6      162584.5      516.5
+
+[out] out/openai_rq3o_20261222.csv  (417행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261222 rc=0  418줄 -> out/openai_rq3o_20261222.csv
+[전체완료] 2026-12-26 05:56:02 UTC

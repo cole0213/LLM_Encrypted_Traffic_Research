@@ -1,0 +1,806 @@
+필터: tcp port 443 and ( host 172.217.112.4 or host 172.217.113.4 or host 172.217.114.4 or host 172.217.115.4 or host 172.217.116.4 or host 172.217.117.4 or host 172.217.118.4 or host 172.217.119.4)
+pcap: out/gem_strict_rq3_20261218_20261218_090001.pcap  log: out/gem_strict_rq3_20261218_log.jsonl
+tcpdump PID=143759, 2초 워밍업...
+선별 적용: out/qfile_full3way_140.json -> 140문항
+문항 140개 / 템플릿 123개 (신뢰구간의 독립 표본 수는 문항이 아니라 템플릿 쪽이다)
+조건: think_low, think_medium, think_high  패딩(공백수): {'think_low': 3, 'think_medium': 0, 'think_high': 2}
+Direct use of automatic function calling (AFC) in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream. Similarly, direct use of AFC in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message.
+[1/420] q38 think_low  arm=free_full  ttft=1246.1ms out_tok=692 think=None chars=1152
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[2/420] q38 think_medium arm=free_full  ttft=7474.6ms out_tok=887 think=2272 chars=1434
+[3/420] q38 think_high arm=free_full  ttft=7487.9ms out_tok=971 think=2028 chars=1604
+      재시도 1/3 (ServerError) — 8초 대기
+[4/420] q22 think_medium arm=free_full  ttft=10280.0ms out_tok=468 think=1270 chars=806
+[5/420] q22 think_high arm=free_full  ttft=12770.8ms out_tok=560 think=2471 chars=1036
+[6/420] q22 think_low  arm=free_full  ttft=2511.7ms out_tok=389 think=None chars=663
+[7/420] q35 think_low  arm=free_full  ttft=647.8ms out_tok=571 think=None chars=907
+[8/420] q35 think_high arm=free_full  ttft=5768.6ms out_tok=554 think=1806 chars=921
+[9/420] q35 think_medium arm=free_full  ttft=4328.1ms out_tok=484 think=1089 chars=789
+[10/420] q135 think_high arm=free_full  ttft=3910.5ms out_tok=440 think=1122 chars=751
+[11/420] q135 think_medium arm=free_full  ttft=7235.4ms out_tok=411 think=1223 chars=691
+[12/420] q135 think_low  arm=free_full  ttft=7500.8ms out_tok=1114 think=None chars=1870
+[13/420] q98 think_low  arm=free_full  ttft=546.8ms out_tok=823 think=None chars=1420
+[14/420] q98 think_high arm=free_full  ttft=4910.0ms out_tok=805 think=1166 chars=1399
+[15/420] q98 think_medium arm=free_full  ttft=3585.1ms out_tok=801 think=922 chars=1452
+[16/420] q7 think_high arm=free_full  ttft=16157.5ms out_tok=937 think=4064 chars=1676
+[17/420] q7 think_low  arm=free_full  ttft=4724.3ms out_tok=1129 think=None chars=1709
+[18/420] q7 think_medium arm=free_full  ttft=14853.2ms out_tok=488 think=5498 chars=763
+[19/420] q39 think_low  arm=free_full  ttft=727.7ms out_tok=580 think=None chars=947
+[20/420] q39 think_high arm=free_full  ttft=5840.5ms out_tok=598 think=1560 chars=1021
+[21/420] q39 think_medium arm=free_full  ttft=8145.0ms out_tok=455 think=1061 chars=766
+      재시도 1/3 (ServerError) — 8초 대기
+[22/420] q114 think_high arm=free_full  ttft=12091.2ms out_tok=1135 think=2064 chars=2001
+[23/420] q114 think_medium arm=free_full  ttft=9697.0ms out_tok=764 think=1747 chars=1392
+      재시도 1/3 (ServerError) — 8초 대기
+[24/420] q114 think_low  arm=free_full  ttft=5685.2ms out_tok=944 think=1344 chars=1667
+[25/420] q133 think_low  arm=free_full  ttft=663.2ms out_tok=395 think=None chars=653
+[26/420] q133 think_medium arm=free_full  ttft=3799.7ms out_tok=446 think=826 chars=765
+[27/420] q133 think_high arm=free_full  ttft=4574.5ms out_tok=566 think=1367 chars=953
+[28/420] q120 think_low  arm=free_full  ttft=6615.5ms out_tok=1148 think=None chars=1980
+[29/420] q120 think_medium arm=free_full  ttft=2937.5ms out_tok=963 think=641 chars=1722
+[30/420] q120 think_high arm=free_full  ttft=11607.3ms out_tok=1114 think=2018 chars=1932
+[31/420] q70 think_low  arm=free_full  ttft=2817.2ms out_tok=720 think=None chars=1224
+[32/420] q70 think_high arm=free_full  ttft=5655.8ms out_tok=688 think=1463 chars=1139
+[33/420] q70 think_medium arm=free_full  ttft=3355.8ms out_tok=608 think=933 chars=1039
+[34/420] q126 think_high arm=free_full  ttft=10335.5ms out_tok=610 think=1288 chars=1065
+[35/420] q126 think_low  arm=free_full  ttft=331.9ms out_tok=512 think=None chars=932
+[36/420] q126 think_medium arm=free_full  ttft=5626.2ms out_tok=550 think=777 chars=967
+[37/420] q64 think_medium arm=free_full  ttft=3593.8ms out_tok=377 think=1071 chars=619
+[38/420] q64 think_high arm=free_full  ttft=4767.8ms out_tok=410 think=1258 chars=704
+[39/420] q64 think_low  arm=free_full  ttft=465.2ms out_tok=451 think=None chars=755
+[40/420] q42 think_low  arm=free_full  ttft=694.2ms out_tok=327 think=None chars=559
+[41/420] q42 think_high arm=free_full  ttft=5412.3ms out_tok=489 think=1251 chars=824
+[42/420] q42 think_medium arm=free_full  ttft=2874.3ms out_tok=436 think=830 chars=735
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[43/420] q17 think_medium arm=free_full  ttft=26180.7ms out_tok=366 think=8846 chars=630
+[44/420] q17 think_low  arm=free_full  ttft=4753.0ms out_tok=1564 think=None chars=2526
+[45/420] q17 think_high arm=free_full  ttft=26596.7ms out_tok=366 think=8846 chars=603
+[46/420] q113 think_low  arm=free_full  ttft=525.4ms out_tok=980 think=None chars=1754
+[47/420] q113 think_high arm=free_full  ttft=7004.3ms out_tok=1053 think=1289 chars=1843
+[48/420] q113 think_medium arm=free_full  ttft=6950.9ms out_tok=846 think=1063 chars=1502
+[49/420] q125 think_low  arm=free_full  ttft=4162.8ms out_tok=552 think=None chars=1069
+[50/420] q125 think_medium arm=free_full  ttft=4978.9ms out_tok=627 think=769 chars=1144
+[51/420] q125 think_high arm=free_full  ttft=5066.8ms out_tok=599 think=945 chars=1141
+[52/420] q19 think_low  arm=free_full  ttft=5315.8ms out_tok=779 think=None chars=1333
+[53/420] q19 think_high arm=free_full  ttft=12516.3ms out_tok=714 think=3962 chars=1151
+[54/420] q19 think_medium arm=free_full  ttft=8249.4ms out_tok=602 think=1705 chars=968
+[55/420] q123 think_medium arm=free_full  ttft=4258.2ms out_tok=716 think=861 chars=1250
+[56/420] q123 think_low  arm=free_full  ttft=3950.9ms out_tok=909 think=None chars=1568
+[57/420] q123 think_high arm=free_full  ttft=6433.6ms out_tok=765 think=1358 chars=1339
+[58/420] q100 think_high arm=free_full  ttft=5236.9ms out_tok=785 think=1355 chars=1371
+[59/420] q100 think_low  arm=free_full  ttft=473.4ms out_tok=1017 think=None chars=1812
+[60/420] q100 think_medium arm=free_full  ttft=4702.3ms out_tok=722 think=1181 chars=1287
+[61/420] q0 think_high arm=free_full  ttft=11040.2ms out_tok=506 think=2740 chars=895
+[62/420] q0 think_low  arm=free_full  ttft=2480.2ms out_tok=395 think=None chars=697
+[63/420] q0 think_medium arm=free_full  ttft=8466.6ms out_tok=523 think=2051 chars=935
+[64/420] q21 think_low  arm=free_full  ttft=445.4ms out_tok=1299 think=None chars=2200
+[65/420] q21 think_medium arm=free_full  ttft=25478.5ms out_tok=790 think=8305 chars=1286
+[66/420] q21 think_high arm=free_full  ttft=16901.4ms out_tok=948 think=5615 chars=1559
+[67/420] q72 think_low  arm=free_full  ttft=3993.0ms out_tok=680 think=None chars=1138
+[68/420] q72 think_high arm=free_full  ttft=15696.4ms out_tok=628 think=2502 chars=1085
+[69/420] q72 think_medium arm=free_full  ttft=5152.9ms out_tok=590 think=1357 chars=1011
+[70/420] q55 think_high arm=free_full  ttft=5276.1ms out_tok=620 think=1069 chars=1000
+[71/420] q55 think_low  arm=free_full  ttft=3351.4ms out_tok=386 think=None chars=615
+[72/420] q55 think_medium arm=free_full  ttft=2002.9ms out_tok=392 think=553 chars=633
+[73/420] q46 think_low  arm=free_full  ttft=4253.0ms out_tok=446 think=None chars=780
+[74/420] q46 think_medium arm=free_full  ttft=7014.2ms out_tok=595 think=1670 chars=984
+[75/420] q46 think_high arm=free_full  ttft=5261.6ms out_tok=550 think=1515 chars=959
+[76/420] q124 think_medium arm=free_full  ttft=5317.4ms out_tok=748 think=1268 chars=1318
+[77/420] q124 think_low  arm=free_full  ttft=715.2ms out_tok=833 think=None chars=1492
+[78/420] q124 think_high arm=free_full  ttft=6924.6ms out_tok=907 think=1740 chars=1636
+[79/420] q136 think_high arm=free_full  ttft=4275.4ms out_tok=696 think=1753 chars=1119
+[80/420] q136 think_low  arm=free_full  ttft=678.1ms out_tok=649 think=None chars=1014
+[81/420] q136 think_medium arm=free_full  ttft=5979.0ms out_tok=721 think=1194 chars=1138
+[82/420] q130 think_medium arm=free_full  ttft=3633.8ms out_tok=700 think=1341 chars=1191
+[83/420] q130 think_high arm=free_full  ttft=6275.4ms out_tok=663 think=2521 chars=1087
+[84/420] q130 think_low  arm=free_full  ttft=1300.7ms out_tok=987 think=None chars=1771
+[85/420] q13 think_high arm=free_full  ttft=23564.0ms out_tok=369 think=8843 chars=594
+[86/420] q13 think_low  arm=free_full  ttft=637.2ms out_tok=679 think=None chars=1101
+[87/420] q13 think_medium arm=free_full  ttft=16798.5ms out_tok=370 think=5484 chars=634
+[88/420] q129 think_high arm=free_full  ttft=12066.7ms out_tok=668 think=2627 chars=1228
+[89/420] q129 think_medium arm=free_full  ttft=7533.7ms out_tok=771 think=1867 chars=1393
+[90/420] q129 think_low  arm=free_full  ttft=2498.0ms out_tok=538 think=None chars=999
+[91/420] q12 think_low  arm=free_full  ttft=464.2ms out_tok=559 think=None chars=960
+[92/420] q12 think_high arm=free_full  ttft=3384.9ms out_tok=567 think=1116 chars=977
+[93/420] q12 think_medium arm=free_full  ttft=4779.8ms out_tok=364 think=364 chars=638
+[94/420] q110 think_medium arm=free_full  ttft=4637.6ms out_tok=710 think=1139 chars=1312
+[95/420] q110 think_low  arm=free_full  ttft=2914.7ms out_tok=969 think=None chars=1797
+[96/420] q110 think_high arm=free_full  ttft=7347.5ms out_tok=1030 think=1272 chars=1890
+[97/420] q99 think_low  arm=free_full  ttft=669.9ms out_tok=883 think=None chars=1591
+[98/420] q99 think_medium arm=free_full  ttft=8858.9ms out_tok=928 think=1556 chars=1663
+[99/420] q99 think_high arm=free_full  ttft=7023.4ms out_tok=852 think=1733 chars=1519
+[100/420] q86 think_low  arm=free_full  ttft=3625.6ms out_tok=1023 think=None chars=1811
+[101/420] q86 think_medium arm=free_full  ttft=5522.6ms out_tok=1024 think=1446 chars=1798
+[102/420] q86 think_high arm=free_full  ttft=7066.7ms out_tok=959 think=1592 chars=1702
+[103/420] q11 think_low  arm=free_full  ttft=625.1ms out_tok=801 think=None chars=1366
+[104/420] q11 think_high arm=free_full  ttft=11732.2ms out_tok=554 think=4800 chars=897
+[105/420] q11 think_medium arm=free_full  ttft=3340.8ms out_tok=466 think=1385 chars=786
+[106/420] q121 think_low  arm=free_full  ttft=4118.7ms out_tok=930 think=None chars=1621
+[107/420] q121 think_high arm=free_full  ttft=7174.0ms out_tok=936 think=1618 chars=1632
+[108/420] q121 think_medium arm=free_full  ttft=7089.3ms out_tok=723 think=1077 chars=1320
+[109/420] q28 think_medium arm=free_full  ttft=6831.1ms out_tok=561 think=1078 chars=963
+[110/420] q28 think_low  arm=free_full  ttft=453.3ms out_tok=339 think=None chars=587
+[111/420] q28 think_high arm=free_full  ttft=4025.2ms out_tok=536 think=1216 chars=923
+[112/420] q137 think_low  arm=free_full  ttft=1220.1ms out_tok=570 think=None chars=895
+[113/420] q137 think_high arm=free_full  ttft=7401.2ms out_tok=500 think=1397 chars=777
+[114/420] q137 think_medium arm=free_full  ttft=2221.4ms out_tok=520 think=820 chars=810
+[115/420] q67 think_low  arm=free_full  ttft=5276.2ms out_tok=633 think=None chars=1017
+[116/420] q67 think_high arm=free_full  ttft=9898.1ms out_tok=894 think=1893 chars=1436
+[117/420] q67 think_medium arm=free_full  ttft=11245.2ms out_tok=670 think=2312 chars=1097
+[118/420] q80 think_low  arm=free_full  ttft=4898.9ms out_tok=414 think=None chars=680
+[119/420] q80 think_medium arm=free_full  ttft=7223.4ms out_tok=544 think=1057 chars=868
+[120/420] q80 think_high arm=free_full  ttft=7714.3ms out_tok=568 think=1437 chars=875
+[121/420] q85 think_high arm=free_full  ttft=11075.3ms out_tok=809 think=2100 chars=1388
+[122/420] q85 think_medium arm=free_full  ttft=10140.8ms out_tok=822 think=1610 chars=1408
+      재시도 1/3 (ServerError) — 8초 대기
+[123/420] q85 think_low  arm=free_full  ttft=4378.1ms out_tok=782 think=None chars=1342
+[124/420] q56 think_high arm=free_full  ttft=9943.6ms out_tok=656 think=1476 chars=1178
+[125/420] q56 think_medium arm=free_full  ttft=8292.0ms out_tok=513 think=1279 chars=876
+[126/420] q56 think_low  arm=free_full  ttft=5380.5ms out_tok=368 think=None chars=670
+[127/420] q20 think_low  arm=free_full  ttft=4783.3ms out_tok=1435 think=None chars=2349
+[128/420] q20 think_medium arm=free_full  ttft=10936.5ms out_tok=929 think=3102 chars=1571
+[129/420] q20 think_high arm=free_full  ttft=11751.3ms out_tok=1106 think=3680 chars=1814
+[130/420] q107 think_low  arm=free_full  ttft=2894.3ms out_tok=1088 think=None chars=1951
+[131/420] q107 think_high arm=free_full  ttft=6904.7ms out_tok=776 think=1427 chars=1384
+[132/420] q107 think_medium arm=free_full  ttft=7230.4ms out_tok=663 think=952 chars=1208
+[133/420] q74 think_low  arm=free_full  ttft=1490.9ms out_tok=560 think=None chars=973
+[134/420] q74 think_medium arm=free_full  ttft=9183.7ms out_tok=527 think=1467 chars=952
+[135/420] q74 think_high arm=free_full  ttft=8802.7ms out_tok=591 think=1601 chars=1097
+[136/420] q108 think_low  arm=free_full  ttft=4319.5ms out_tok=900 think=None chars=1585
+[137/420] q108 think_high arm=free_full  ttft=10738.1ms out_tok=788 think=1457 chars=1389
+[138/420] q108 think_medium arm=free_full  ttft=8075.9ms out_tok=709 think=1196 chars=1239
+[139/420] q31 think_high arm=free_full  ttft=8514.3ms out_tok=501 think=1228 chars=847
+[140/420] q31 think_low  arm=free_full  ttft=4895.9ms out_tok=407 think=None chars=698
+[141/420] q31 think_medium arm=free_full  ttft=8649.8ms out_tok=416 think=928 chars=748
+[142/420] q47 think_medium arm=free_full  ttft=6152.1ms out_tok=500 think=1003 chars=833
+[143/420] q47 think_low  arm=free_full  ttft=745.7ms out_tok=459 think=None chars=754
+      재시도 1/3 (ServerError) — 8초 대기
+[144/420] q47 think_high arm=free_full  ttft=9321.2ms out_tok=663 think=1129 chars=1114
+[145/420] q59 think_medium arm=free_full  ttft=7221.6ms out_tok=617 think=1329 chars=1021
+      재시도 1/3 (ServerError) — 8초 대기
+[146/420] q59 think_low  arm=free_full  ttft=3567.8ms out_tok=749 think=None chars=1257
+[147/420] q59 think_high arm=free_full  ttft=8729.5ms out_tok=694 think=1584 chars=1174
+[148/420] q119 think_low  arm=free_full  ttft=4841.6ms out_tok=569 think=None chars=1042
+[149/420] q119 think_high arm=free_full  ttft=7741.8ms out_tok=735 think=959 chars=1293
+[150/420] q119 think_medium arm=free_full  ttft=8206.0ms out_tok=736 think=794 chars=1334
+[151/420] q53 think_high arm=free_full  ttft=9390.8ms out_tok=691 think=1922 chars=1105
+      재시도 1/3 (ServerError) — 8초 대기
+[152/420] q53 think_medium arm=free_full  ttft=6487.8ms out_tok=612 think=1370 chars=988
+[153/420] q53 think_low  arm=free_full  ttft=766.9ms out_tok=1254 think=None chars=2101
+[154/420] q15 think_high arm=free_full  ttft=10204.3ms out_tok=644 think=1953 chars=1057
+[155/420] q15 think_medium arm=free_full  ttft=3880.5ms out_tok=711 think=1438 chars=1183
+[156/420] q15 think_low  arm=free_full  ttft=5546.8ms out_tok=2501 think=None chars=3979
+[157/420] q102 think_medium arm=free_full  ttft=4503.7ms out_tok=695 think=1150 chars=1249
+[158/420] q102 think_low  arm=free_full  ttft=660.2ms out_tok=894 think=None chars=1575
+[159/420] q102 think_high arm=free_full  ttft=8283.5ms out_tok=778 think=1624 chars=1388
+[160/420] q128 think_low  arm=free_full  ttft=2443.1ms out_tok=567 think=None chars=948
+[161/420] q128 think_high arm=free_full  ttft=5114.3ms out_tok=683 think=1196 chars=1157
+[162/420] q128 think_medium arm=free_full  ttft=9072.6ms out_tok=592 think=1362 chars=1000
+      재시도 1/3 (ServerError) — 8초 대기
+[163/420] q45 think_high arm=free_full  ttft=12009.7ms out_tok=563 think=2717 chars=987
+[164/420] q45 think_low  arm=free_full  ttft=3479.0ms out_tok=456 think=None chars=734
+[165/420] q45 think_medium arm=free_full  ttft=6383.2ms out_tok=437 think=1551 chars=766
+[166/420] q71 think_medium arm=free_full  ttft=12604.6ms out_tok=796 think=3664 chars=1360
+[167/420] q71 think_high arm=free_full  ttft=12383.6ms out_tok=941 think=3726 chars=1619
+      재시도 1/3 (ServerError) — 8초 대기
+[168/420] q71 think_low  arm=free_full  ttft=559.4ms out_tok=1277 think=None chars=2180
+[169/420] q77 think_low  arm=free_full  ttft=685.8ms out_tok=303 think=None chars=528
+[170/420] q77 think_medium arm=free_full  ttft=7055.4ms out_tok=433 think=927 chars=727
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[171/420] q77 think_high arm=free_full  ttft=5183.9ms out_tok=448 think=876 chars=748
+[172/420] q117 think_high arm=free_full  ttft=6769.2ms out_tok=829 think=1078 chars=1392
+[173/420] q117 think_low  arm=free_full  ttft=624.2ms out_tok=986 think=None chars=1721
+[174/420] q117 think_medium arm=free_full  ttft=8195.9ms out_tok=760 think=999 chars=1319
+[175/420] q95 think_low  arm=free_full  ttft=3721.8ms out_tok=800 think=None chars=1368
+      재시도 1/3 (ServerError) — 8초 대기
+[176/420] q95 think_high arm=free_full  ttft=14082.3ms out_tok=792 think=2202 chars=1364
+[177/420] q95 think_medium arm=free_full  ttft=15042.8ms out_tok=844 think=2063 chars=1446
+[178/420] q78 think_low  arm=free_full  ttft=746.5ms out_tok=1100 think=None chars=1757
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[179/420] q78 think_high arm=free_full  ttft=12658.9ms out_tok=719 think=2934 chars=1246
+[180/420] q78 think_medium arm=free_full  ttft=7973.4ms out_tok=606 think=1869 chars=1056
+[181/420] q76 think_high arm=free_full  ttft=6274.1ms out_tok=466 think=1018 chars=770
+[182/420] q76 think_medium arm=free_full  ttft=5664.8ms out_tok=414 think=824 chars=673
+[183/420] q76 think_low  arm=free_full  ttft=996.0ms out_tok=406 think=None chars=695
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[184/420] q40 think_high arm=free_full  ttft=13894.1ms out_tok=656 think=3170 chars=1141
+[185/420] q40 think_medium arm=free_full  ttft=8237.4ms out_tok=405 think=1402 chars=690
+      재시도 1/3 (ServerError) — 8초 대기
+[186/420] q40 think_low  arm=free_full  ttft=2251.8ms out_tok=416 think=None chars=729
+[187/420] q63 think_high arm=free_full  ttft=10725.3ms out_tok=846 think=2315 chars=1459
+      재시도 1/3 (ServerError) — 8초 대기
+[188/420] q63 think_low  arm=free_full  ttft=3597.3ms out_tok=448 think=None chars=734
+[189/420] q63 think_medium arm=free_full  ttft=5622.3ms out_tok=547 think=1727 chars=949
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[190/420] q8 think_low  arm=free_full  ttft=1966.4ms out_tok=1315 think=None chars=2225
+      재시도 1/3 (ServerError) — 8초 대기
+[191/420] q8 think_high arm=free_full  ttft=22665.2ms out_tok=363 think=8849 chars=576
+[192/420] q8 think_medium arm=free_full  ttft=15817.1ms out_tok=386 think=4781 chars=666
+[193/420] q84 think_high arm=free_full  ttft=4256.4ms out_tok=717 think=1077 chars=1262
+[194/420] q84 think_low  arm=free_full  ttft=1246.0ms out_tok=667 think=None chars=1207
+[195/420] q84 think_medium arm=free_full  ttft=3680.6ms out_tok=577 think=932 chars=1021
+[196/420] q101 think_medium arm=free_full  ttft=4810.1ms out_tok=609 think=861 chars=1025
+      재시도 1/3 (ServerError) — 8초 대기
+[197/420] q101 think_high arm=free_full  ttft=4568.8ms out_tok=779 think=1211 chars=1301
+      재시도 1/3 (ServerError) — 8초 대기
+[198/420] q101 think_low  arm=free_full  ttft=800.2ms out_tok=610 think=None chars=1021
+[199/420] q91 think_high arm=free_full  ttft=8385.5ms out_tok=773 think=954 chars=1393
+      재시도 1/3 (ServerError) — 8초 대기
+[200/420] q91 think_low  arm=free_full  ttft=2521.6ms out_tok=700 think=None chars=1253
+[201/420] q91 think_medium arm=free_full  ttft=4760.8ms out_tok=651 think=789 chars=1164
+      재시도 1/3 (ServerError) — 8초 대기
+[202/420] q57 think_low  arm=free_full  ttft=1382.6ms out_tok=665 think=None chars=1139
+[203/420] q57 think_medium arm=free_full  ttft=14112.3ms out_tok=387 think=2223 chars=678
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[204/420] q57 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[205/420] q52 think_medium arm=free_full  ttft=12619.2ms out_tok=536 think=1478 chars=903
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[206/420] q52 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[207/420] q52 think_low  arm=free_full  ttft=733.8ms out_tok=725 think=None chars=1235
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[208/420] q37 think_high arm=free_full  ttft=7226.1ms out_tok=642 think=1527 chars=1120
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[209/420] q37 think_medium arm=free_full  ttft=10117.9ms out_tok=608 think=1883 chars=1058
+[210/420] q37 think_low  arm=free_full  ttft=661.9ms out_tok=470 think=None chars=821
+[211/420] q112 think_high arm=free_full  ttft=9997.2ms out_tok=909 think=1716 chars=1531
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[212/420] q112 think_medium arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[213/420] q112 think_low  arm=free_full  ttft=809.4ms out_tok=1073 think=None chars=1820
+      재시도 1/3 (ServerError) — 8초 대기
+[214/420] q34 think_high arm=free_full  ttft=4993.6ms out_tok=555 think=1497 chars=906
+[215/420] q34 think_medium arm=free_full  ttft=3613.9ms out_tok=453 think=1107 chars=707
+[216/420] q34 think_low  arm=free_full  ttft=749.5ms out_tok=499 think=None chars=807
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[217/420] q96 think_low  arm=free_full  ttft=896.0ms out_tok=1029 think=None chars=1858
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[218/420] q96 think_high arm=free_full  ttft=6109.5ms out_tok=1193 think=1535 chars=2045
+      재시도 1/3 (ServerError) — 8초 대기
+[219/420] q96 think_medium arm=free_full  ttft=9642.9ms out_tok=1162 think=2374 chars=2018
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[220/420] q4 think_low  arm=free_full  ttft=794.7ms out_tok=788 think=None chars=1194
+      재시도 1/3 (ServerError) — 8초 대기
+[221/420] q4 think_high arm=free_full  ttft=10488.0ms out_tok=709 think=3226 chars=1013
+[222/420] q4 think_medium arm=free_full  ttft=8123.1ms out_tok=594 think=2371 chars=830
+[223/420] q25 think_low  arm=free_full  ttft=770.7ms out_tok=456 think=None chars=832
+[224/420] q25 think_medium arm=free_full  ttft=3004.9ms out_tok=434 think=861 chars=801
+[225/420] q25 think_high arm=free_full  ttft=4333.7ms out_tok=544 think=1145 chars=1015
+[226/420] q131 think_medium arm=free_full  ttft=3340.1ms out_tok=607 think=1164 chars=948
+[227/420] q131 think_high arm=free_full  ttft=7301.0ms out_tok=700 think=1745 chars=1153
+[228/420] q131 think_low  arm=free_full  ttft=1700.4ms out_tok=703 think=None chars=1110
+      재시도 1/3 (ServerError) — 8초 대기
+[229/420] q73 think_low  arm=free_full  ttft=846.8ms out_tok=732 think=None chars=1355
+[230/420] q73 think_high arm=free_full  ttft=13238.1ms out_tok=674 think=3314 chars=1195
+[231/420] q73 think_medium arm=free_full  ttft=7106.8ms out_tok=710 think=1764 chars=1309
+[232/420] q83 think_high arm=free_full  ttft=6583.5ms out_tok=949 think=2162 chars=1545
+[233/420] q83 think_low  arm=free_full  ttft=538.9ms out_tok=614 think=None chars=1012
+[234/420] q83 think_medium arm=free_full  ttft=5244.1ms out_tok=452 think=1702 chars=700
+[235/420] q5 think_high arm=free_full  ttft=8192.5ms out_tok=623 think=3228 chars=895
+[236/420] q5 think_low  arm=free_full  ttft=555.9ms out_tok=1018 think=None chars=1572
+[237/420] q5 think_medium arm=free_full  ttft=5058.6ms out_tok=566 think=1903 chars=824
+[238/420] q51 think_high arm=free_full  ttft=4407.4ms out_tok=690 think=1256 chars=1109
+[239/420] q51 think_low  arm=free_full  ttft=931.5ms out_tok=399 think=None chars=665
+[240/420] q51 think_medium arm=free_full  ttft=4679.0ms out_tok=626 think=1546 chars=1047
+[241/420] q104 think_medium arm=free_full  ttft=5145.7ms out_tok=983 think=1116 chars=1688
+      재시도 1/3 (ServerError) — 8초 대기
+[242/420] q104 think_high arm=free_full  ttft=7895.9ms out_tok=756 think=1749 chars=1293
+[243/420] q104 think_low  arm=free_full  ttft=4135.1ms out_tok=775 think=1024 chars=1329
+[244/420] q32 think_low  arm=free_full  ttft=564.1ms out_tok=386 think=None chars=629
+[245/420] q32 think_medium arm=free_full  ttft=2487.1ms out_tok=468 think=662 chars=743
+[246/420] q32 think_high arm=free_full  ttft=4686.3ms out_tok=512 think=1196 chars=811
+[247/420] q1 think_low  arm=free_full  ttft=1266.9ms out_tok=493 think=None chars=880
+      재시도 1/3 (ServerError) — 8초 대기
+[248/420] q1 think_high arm=free_full  ttft=5651.7ms out_tok=391 think=1986 chars=709
+[249/420] q1 think_medium arm=free_full  ttft=8839.0ms out_tok=314 think=2650 chars=613
+      재시도 1/3 (ServerError) — 8초 대기
+[250/420] q44 think_high arm=free_full  ttft=5900.7ms out_tok=645 think=1814 chars=1048
+[251/420] q44 think_medium arm=free_full  ttft=6350.9ms out_tok=584 think=1838 chars=956
+[252/420] q44 think_low  arm=free_full  ttft=365.2ms out_tok=653 think=None chars=1036
+[253/420] q60 think_low  arm=free_full  ttft=645.5ms out_tok=645 think=None chars=1150
+      재시도 1/3 (ServerError) — 8초 대기
+[254/420] q60 think_medium arm=free_full  ttft=4822.0ms out_tok=641 think=1090 chars=1132
+[255/420] q60 think_high arm=free_full  ttft=5729.1ms out_tok=610 think=1487 chars=1067
+[256/420] q29 think_high arm=free_full  ttft=16067.3ms out_tok=390 think=4756 chars=663
+[257/420] q29 think_low  arm=free_full  ttft=720.4ms out_tok=636 think=None chars=1005
+[258/420] q29 think_medium arm=free_full  ttft=9818.8ms out_tok=427 think=2974 chars=733
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[259/420] q105 think_high arm=free_full  ttft=2928.6ms out_tok=803 think=861 chars=1414
+[260/420] q105 think_medium arm=free_full  ttft=6866.4ms out_tok=650 think=973 chars=1085
+[261/420] q105 think_low  arm=free_full  ttft=949.6ms out_tok=703 think=None chars=1218
+[262/420] q106 think_high arm=free_full  ttft=9777.8ms out_tok=609 think=2613 chars=1087
+      재시도 1/3 (ServerError) — 8초 대기
+[263/420] q106 think_low  arm=free_full  ttft=728.5ms out_tok=558 think=None chars=956
+      재시도 1/3 (ServerError) — 8초 대기
+[264/420] q106 think_medium arm=free_full  ttft=5037.9ms out_tok=484 think=1336 chars=832
+[265/420] q24 think_low  arm=free_full  ttft=617.3ms out_tok=464 think=None chars=796
+      재시도 1/3 (ServerError) — 8초 대기
+[266/420] q24 think_medium arm=free_full  ttft=3491.6ms out_tok=466 think=1070 chars=809
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[267/420] q24 think_high arm=free_full  ttft=3394.9ms out_tok=656 think=1036 chars=1086
+[268/420] q87 think_low  arm=free_full  ttft=778.4ms out_tok=1138 think=None chars=2054
+[269/420] q87 think_high arm=free_full  ttft=10458.9ms out_tok=814 think=1569 chars=1496
+[270/420] q87 think_medium arm=free_full  ttft=7173.0ms out_tok=891 think=1400 chars=1584
+[271/420] q49 think_high arm=free_full  ttft=6187.0ms out_tok=529 think=1379 chars=871
+[272/420] q49 think_medium arm=free_full  ttft=3115.7ms out_tok=534 think=1034 chars=909
+      재시도 1/3 (ServerError) — 8초 대기
+[273/420] q49 think_low  arm=free_full  ttft=1442.8ms out_tok=518 think=None chars=879
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[274/420] q134 think_low  arm=free_full  ttft=2179.1ms out_tok=2453 think=None chars=4072
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[275/420] q134 think_medium arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[276/420] q134 think_high arm=free_full  ttft=4197.7ms out_tok=546 think=1239 chars=892
+[277/420] q93 think_medium arm=free_full  ttft=5615.2ms out_tok=850 think=1023 chars=1489
+[278/420] q93 think_low  arm=free_full  ttft=697.3ms out_tok=927 think=None chars=1613
+[279/420] q93 think_high arm=free_full  ttft=7580.9ms out_tok=882 think=1689 chars=1561
+[280/420] q50 think_medium arm=free_full  ttft=6974.7ms out_tok=529 think=1910 chars=910
+[281/420] q50 think_low  arm=free_full  ttft=735.5ms out_tok=716 think=None chars=1249
+[282/420] q50 think_high arm=free_full  ttft=7476.3ms out_tok=688 think=2080 chars=1179
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[283/420] q88 think_high arm=free_full  ttft=7717.8ms out_tok=948 think=1972 chars=1668
+      재시도 1/3 (ServerError) — 8초 대기
+[284/420] q88 think_medium arm=free_full  ttft=6884.3ms out_tok=1014 think=1638 chars=1838
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[285/420] q88 think_low  arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ServerError) — 8초 대기
+[286/420] q62 think_low  arm=free_full  ttft=827.4ms out_tok=372 think=None chars=647
+[287/420] q62 think_medium arm=free_full  ttft=2990.9ms out_tok=408 think=719 chars=715
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[288/420] q62 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[289/420] q30 think_medium arm=free_full  ttft=7421.7ms out_tok=565 think=2624 chars=964
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[290/420] q30 think_low  arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[291/420] q30 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[292/420] q75 think_medium arm=free_full  ttft=2878.7ms out_tok=492 think=824 chars=783
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[293/420] q75 think_low  arm=free_full  ttft=5176.3ms out_tok=383 think=None chars=612
+[294/420] q75 think_high arm=free_full  ttft=3193.6ms out_tok=569 think=964 chars=914
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[295/420] q61 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[296/420] q61 think_low  arm=free_full  ttft=1604.3ms out_tok=610 think=None chars=1024
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[297/420] q61 think_medium arm=free_full  ttft=8097.1ms out_tok=760 think=1358 chars=1239
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[298/420] q139 think_high arm=free_full  ttft=10586.9ms out_tok=519 think=2505 chars=916
+[299/420] q139 think_low  arm=free_full  ttft=1419.6ms out_tok=705 think=None chars=1246
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[300/420] q139 think_medium arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[301/420] q33 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[302/420] q33 think_medium arm=free_full  ttft=2523.7ms out_tok=358 think=718 chars=601
+[303/420] q33 think_low  arm=free_full  ttft=696.5ms out_tok=401 think=None chars=680
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[304/420] q54 think_high arm=free_full  ttft=6562.2ms out_tok=486 think=1916 chars=840
+      재시도 1/3 (ServerError) — 8초 대기
+[305/420] q54 think_medium arm=free_full  ttft=5648.7ms out_tok=401 think=1464 chars=699
+      재시도 1/3 (ServerError) — 8초 대기
+[306/420] q54 think_low  arm=free_full  ttft=950.5ms out_tok=494 think=None chars=877
+[307/420] q58 think_medium arm=free_full  ttft=3118.8ms out_tok=364 think=880 chars=626
+[308/420] q58 think_high arm=free_full  ttft=3585.6ms out_tok=625 think=1109 chars=1029
+[309/420] q58 think_low  arm=free_full  ttft=618.0ms out_tok=367 think=None chars=605
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[310/420] q79 think_high arm=free_full  ttft=7325.9ms out_tok=597 think=2146 chars=985
+[311/420] q79 think_low  arm=free_full  ttft=4567.2ms out_tok=686 think=None chars=1125
+[312/420] q79 think_medium arm=free_full  ttft=4866.3ms out_tok=586 think=1197 chars=930
+      재시도 1/3 (ServerError) — 8초 대기
+[313/420] q18 think_low  arm=free_full  ttft=716.7ms out_tok=742 think=None chars=1236
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[314/420] q18 think_high arm=free_full  ttft=Nonems out_tok=None think=9235 chars=0 [잘림]
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[315/420] q18 think_medium arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[316/420] q111 think_low  arm=free_full  ttft=703.4ms out_tok=1111 think=None chars=1939
+[317/420] q111 think_medium arm=free_full  ttft=5002.3ms out_tok=922 think=1203 chars=1643
+[318/420] q111 think_high arm=free_full  ttft=5133.1ms out_tok=1164 think=1414 chars=2084
+[319/420] q6 think_high arm=free_full  ttft=Nonems out_tok=None think=9217 chars=0 [잘림]
+      재시도 1/3 (ServerError) — 8초 대기
+[320/420] q6 think_low  arm=free_full  ttft=899.4ms out_tok=1057 think=None chars=1549
+[321/420] q6 think_medium arm=free_full  ttft=20693.4ms out_tok=655 think=8062 chars=929
+[322/420] q89 think_high arm=free_full  ttft=6401.1ms out_tok=1035 think=1465 chars=1797
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[323/420] q89 think_low  arm=free_full  ttft=883.5ms out_tok=995 think=None chars=1771
+[324/420] q89 think_medium arm=free_full  ttft=9109.9ms out_tok=792 think=1021 chars=1359
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[325/420] q9 think_low  arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[326/420] q9 think_medium arm=free_full  ttft=3791.3ms out_tok=575 think=1081 chars=974
+[327/420] q9 think_high arm=free_full  ttft=7283.9ms out_tok=571 think=2888 chars=1011
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[328/420] q43 think_medium arm=free_full  ttft=4178.0ms out_tok=658 think=1240 chars=1028
+      재시도 1/3 (ServerError) — 8초 대기
+[329/420] q43 think_low  arm=free_full  ttft=819.4ms out_tok=449 think=None chars=703
+[330/420] q43 think_high arm=free_full  ttft=7840.6ms out_tok=623 think=1489 chars=1037
+[331/420] q16 think_low  arm=free_full  ttft=2654.8ms out_tok=422 think=None chars=700
+[332/420] q16 think_high arm=free_full  ttft=4586.1ms out_tok=338 think=1112 chars=581
+[333/420] q16 think_medium arm=free_full  ttft=3266.0ms out_tok=340 think=829 chars=594
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[334/420] q116 think_low  arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[335/420] q116 think_high arm=free_full  ttft=10693.9ms out_tok=738 think=1750 chars=1366
+      재시도 1/3 (ServerError) — 8초 대기
+[336/420] q116 think_medium arm=free_full  ttft=8005.3ms out_tok=705 think=1833 chars=1349
+      재시도 1/3 (ServerError) — 8초 대기
+[337/420] q109 think_medium arm=free_full  ttft=3416.3ms out_tok=623 think=841 chars=1083
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[338/420] q109 think_low  arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[339/420] q109 think_high arm=free_full  ttft=4001.9ms out_tok=782 think=1011 chars=1382
+[340/420] q118 think_medium arm=free_full  ttft=5370.6ms out_tok=695 think=1330 chars=1216
+      재시도 1/3 (ServerError) — 8초 대기
+[341/420] q118 think_high arm=free_full  ttft=14505.5ms out_tok=608 think=1224 chars=1055
+[342/420] q118 think_low  arm=free_full  ttft=1572.9ms out_tok=768 think=None chars=1331
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[343/420] q82 think_medium arm=free_full  ttft=9346.8ms out_tok=549 think=749 chars=970
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[344/420] q82 think_high arm=free_full  ttft=3742.4ms out_tok=459 think=1012 chars=765
+[345/420] q82 think_low  arm=free_full  ttft=729.2ms out_tok=493 think=None chars=781
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[346/420] q27 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[347/420] q27 think_low  arm=free_full  ttft=708.8ms out_tok=421 think=None chars=662
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[348/420] q27 think_medium arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[349/420] q97 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h59m58.828140404s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75598s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[350/420] q97 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h58m58.047225147s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75538s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[351/420] q97 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h57m57.281555011s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75477s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[352/420] q2 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h56m56.551620919s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75416s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[353/420] q2 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h55m43.225611836s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75343s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[354/420] q2 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h54m42.400279309s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75282s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[355/420] q14 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h53m36.231283773s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75216s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[356/420] q14 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h52m35.416690338s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75155s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[357/420] q14 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h51m34.633429369s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75094s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[358/420] q132 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h50m33.685075892s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '75033s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[359/420] q132 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h49m32.878035718s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74972s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[360/420] q132 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h48m32.046966027s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74912s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[361/420] q65 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h47m31.231572035s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74851s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[362/420] q65 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h46m30.405925452s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74790s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[363/420] q65 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h45m28.556113718s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74728s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[364/420] q10 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h44m27.713445512s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74667s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[365/420] q10 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h43m26.928463533s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74606s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[366/420] q10 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h42m26.136279017s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74546s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[367/420] q66 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h41m25.351385464s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74485s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[368/420] q66 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h40m24.429157395s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74424s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[369/420] q66 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h39m23.549624666s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74363s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[370/420] q48 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h38m22.785057825s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74302s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[371/420] q48 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h37m21.992741692s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74241s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[372/420] q48 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h36m21.205121058s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74181s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+[373/420] q138 think_low  arm=free_full  ttft=789.2ms out_tok=575 think=None chars=1012
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[374/420] q138 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h35m5.793725725s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74105s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[375/420] q138 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h34m5.015366707s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '74045s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[376/420] q26 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h33m4.074487136s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73984s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[377/420] q26 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h32m3.234070013s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73923s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[378/420] q26 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h31m2.372447858s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73862s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[379/420] q92 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h30m1.491120097s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73801s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[380/420] q92 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h29m0.687474453s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73740s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[381/420] q92 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h27m59.894819161s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73679s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[382/420] q115 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h26m59.099978599s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73619s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[383/420] q115 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h25m58.271830416s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73558s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[384/420] q115 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h24m57.33515155s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73497s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[385/420] q3 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h23m56.526826504s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73436s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[386/420] q3 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h22m55.687973059s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73375s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[387/420] q3 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h21m54.824399341s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73314s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[388/420] q68 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h20m53.958157387s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73253s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[389/420] q68 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h19m53.072202835s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73193s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[390/420] q68 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h18m52.262569993s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73132s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[391/420] q122 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h17m51.434217368s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73071s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[392/420] q122 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h16m50.602171496s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '73010s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[393/420] q122 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h15m49.773290403s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72949s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[394/420] q69 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h14m48.822859958s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72888s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[395/420] q69 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h13m48.000996399s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72828s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[396/420] q69 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h12m47.187598887s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72767s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[397/420] q81 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h11m46.353687833s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72706s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[398/420] q81 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h10m45.507537792s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72645s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[399/420] q81 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h9m44.597851072s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72584s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[400/420] q127 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h8m43.795366112s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72523s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[401/420] q127 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h7m42.9620573s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72462s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[402/420] q127 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h6m42.15958971s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72402s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[403/420] q23 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h5m41.301416107s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72341s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[404/420] q23 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h4m40.399123287s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72280s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[405/420] q23 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h3m39.599032224s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72219s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[406/420] q90 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h2m38.782031534s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72158s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[407/420] q90 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h1m37.964414075s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72097s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[408/420] q90 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 20h36.954352787s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '72036s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[409/420] q103 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h59m35.876800955s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71975s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[410/420] q103 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h58m35.060479403s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71915s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[411/420] q103 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h57m34.284072355s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71854s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[412/420] q94 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h56m33.472899608s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71793s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[413/420] q94 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h55m32.632442082s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71732s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[414/420] q94 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h54m31.726046998s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71671s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[415/420] q36 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h53m30.930554683s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71610s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[416/420] q36 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h52m30.183604495s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71550s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[417/420] q36 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h51m29.411233124s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71489s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[418/420] q41 think_medium arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h50m28.568219676s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71428s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[419/420] q41 think_low  arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h49m27.709366354s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.5-flash-lite'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71367s'}]}}
+      재시도 1/3 (ClientError) — 8초 대기
+      재시도 2/3 (ClientError) — 16초 대기
+      재시도 3/3 (ClientError) — 32초 대기
+[420/420] q41 think_high arm=free_full  ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 19h48m26.927209799s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '500'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '71306s'}]}}
+
+[done] 로그 -> out/gem_strict_rq3_20261218_log.jsonl
+  [경고] 끝내 실패한 콜 88/420 (21.0%) — 그 (문항, 조건, 반복) 칸은 비어 있다
+         쌍 비교는 같은 문항의 두 조건이 다 있어야 성립한다. 분석 전에 짝 없는 행을 걸러라
+→ 확인 1: answer_chars 가 조건 무관 1로 고정됐는지(길이 통제 성공 여부)
+→ 확인 2: truncated=true 가 몇 건인지(추론 폭주로 답이 없던 콜 — 분석서 제외)
+→ 확인 3: 파싱 후 조건별 up_bytes 중앙값이 같은지(요청 크기 통제 성공 여부)
+
+완료. 다음:  python3 parse_pcap.py out/gem_strict_rq3_20261218_20261218_090001.pcap out/gem_strict_rq3_20261218_log.jsonl --local-ip 163.152.223.17 --out out/gem_strict2.csv

@@ -1,0 +1,1069 @@
+{
+  "frozen_utc": "2026-12-06T13:20:05.513258+00:00",
+  "selections_sha256": "d8d1c8693fa67fa96797f4f07c0de51b27ecaf60db27c8f3fdb5b06c489aa4a8",
+  "protocol_sha256": "25b1ffc19035dc0aa2cfca5841c7122fc4c540123ac2c13227647254a1517403",
+  "all_training_and_tuning_completed": true,
+  "new_model_count": 9,
+  "conditions": {
+    "baseline__bert_paired": [
+      {
+        "condition": "baseline__bert_paired",
+        "baseline_condition": "bert_paired",
+        "kind": "baseline",
+        "seed": 42,
+        "best_epoch": 3,
+        "checkpoint_path": "/workspace/project/results_bert_base/runs/bert_paired_seed42/checkpoint",
+        "validation_result_sha256": "1b02de6a1e5d04290231fe39380394db1fc1659142e5e0beb554cae5be0a0cd0",
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 925,
+          "fp": 11,
+          "tn": 1032,
+          "fn": 17,
+          "threshold": 0.5,
+          "accuracy": 0.9858942065491184,
+          "precision": 0.9882478632478633,
+          "recall": 0.9819532908704883,
+          "fpr": 0.010546500479386385,
+          "fnr": 0.018046709129511677,
+          "f1": 0.9850905218317358
+        },
+        "secondary_selection": {
+          "threshold": 0.00011379506759112701,
+          "metrics": {
+            "n": 1985,
+            "tp": 940,
+            "fp": 45,
+            "tn": 998,
+            "fn": 2,
+            "threshold": 0.00011379506759112701,
+            "accuracy": 0.9763224181360202,
+            "precision": 0.9543147208121827,
+            "recall": 0.9978768577494692,
+            "fpr": 0.04314477468839885,
+            "fnr": 0.0021231422505307855,
+            "f1": 0.975609756097561
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.00011379506759112701
+        }
+      },
+      {
+        "condition": "baseline__bert_paired",
+        "baseline_condition": "bert_paired",
+        "kind": "baseline",
+        "seed": 43,
+        "best_epoch": 1,
+        "checkpoint_path": "/workspace/project/results_bert_base/runs/bert_paired_seed43/checkpoint",
+        "validation_result_sha256": "7298367fc9294f160e02c4ae3e871abf59997ef6de963cd2b22c7611572e0893",
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 941,
+          "fp": 18,
+          "tn": 1025,
+          "fn": 1,
+          "threshold": 0.5,
+          "accuracy": 0.9904282115869018,
+          "precision": 0.9812304483837331,
+          "recall": 0.9989384288747346,
+          "fpr": 0.01725790987535954,
+          "fnr": 0.0010615711252653928,
+          "f1": 0.9900052603892688
+        },
+        "secondary_selection": {
+          "threshold": 0.3740616738796234,
+          "metrics": {
+            "n": 1985,
+            "tp": 942,
+            "fp": 19,
+            "tn": 1024,
+            "fn": 0,
+            "threshold": 0.3740616738796234,
+            "accuracy": 0.9904282115869018,
+            "precision": 0.9802289281997919,
+            "recall": 1.0,
+            "fpr": 0.01821668264621285,
+            "fnr": 0.0,
+            "f1": 0.9900157645822386
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.3740616738796234
+        }
+      },
+      {
+        "condition": "baseline__bert_paired",
+        "baseline_condition": "bert_paired",
+        "kind": "baseline",
+        "seed": 44,
+        "best_epoch": 2,
+        "checkpoint_path": "/workspace/project/results_bert_base/runs/bert_paired_seed44/checkpoint",
+        "validation_result_sha256": "7e5460cabac4273e0749f36e939da0f9a21fe9ba27709a19fa563b5783974055",
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 926,
+          "fp": 12,
+          "tn": 1031,
+          "fn": 16,
+          "threshold": 0.5,
+          "accuracy": 0.9858942065491184,
+          "precision": 0.9872068230277186,
+          "recall": 0.9830148619957537,
+          "fpr": 0.011505273250239693,
+          "fnr": 0.016985138004246284,
+          "f1": 0.9851063829787234
+        },
+        "secondary_selection": {
+          "threshold": 0.0029257272835820913,
+          "metrics": {
+            "n": 1985,
+            "tp": 934,
+            "fp": 36,
+            "tn": 1007,
+            "fn": 8,
+            "threshold": 0.0029257272835820913,
+            "accuracy": 0.9778337531486146,
+            "precision": 0.9628865979381444,
+            "recall": 0.9915074309978769,
+            "fpr": 0.03451581975071908,
+            "fnr": 0.008492569002123142,
+            "f1": 0.9769874476987448
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.0029257272835820913
+        }
+      }
+    ],
+    "baseline__bert_single": [
+      {
+        "condition": "baseline__bert_single",
+        "baseline_condition": "bert_single",
+        "kind": "baseline",
+        "seed": 42,
+        "best_epoch": 3,
+        "checkpoint_path": "/workspace/project/results_bert_base/runs/bert_single_seed42/checkpoint",
+        "validation_result_sha256": "b29aee8710a06d236dad54f90e676239cc26b0b7deb0fce12224c2779dc7ffb0",
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 929,
+          "fp": 10,
+          "tn": 1033,
+          "fn": 13,
+          "threshold": 0.5,
+          "accuracy": 0.9884130982367758,
+          "precision": 0.9893503727369543,
+          "recall": 0.9861995753715499,
+          "fpr": 0.009587727708533078,
+          "fnr": 0.013800424628450107,
+          "f1": 0.987772461456672
+        },
+        "secondary_selection": {
+          "threshold": 0.00013315159594640136,
+          "metrics": {
+            "n": 1985,
+            "tp": 939,
+            "fp": 36,
+            "tn": 1007,
+            "fn": 3,
+            "threshold": 0.00013315159594640136,
+            "accuracy": 0.980352644836272,
+            "precision": 0.963076923076923,
+            "recall": 0.9968152866242038,
+            "fpr": 0.03451581975071908,
+            "fnr": 0.0031847133757961785,
+            "f1": 0.9796557120500783
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.00013315159594640136
+        }
+      },
+      {
+        "condition": "baseline__bert_single",
+        "baseline_condition": "bert_single",
+        "kind": "baseline",
+        "seed": 43,
+        "best_epoch": 3,
+        "checkpoint_path": "/workspace/project/results_bert_base/runs/bert_single_seed43/checkpoint",
+        "validation_result_sha256": "84b8f12a58b131c3c19851225d7815bb8b7d8141a37d5736115c619519d9cf0c",
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 902,
+          "fp": 7,
+          "tn": 1036,
+          "fn": 40,
+          "threshold": 0.5,
+          "accuracy": 0.9763224181360202,
+          "precision": 0.9922992299229924,
+          "recall": 0.9575371549893843,
+          "fpr": 0.006711409395973154,
+          "fnr": 0.04246284501061571,
+          "f1": 0.9746083198271205
+        },
+        "secondary_selection": {
+          "threshold": 6.430863140849397e-05,
+          "metrics": {
+            "n": 1985,
+            "tp": 939,
+            "fp": 45,
+            "tn": 998,
+            "fn": 3,
+            "threshold": 6.430863140849397e-05,
+            "accuracy": 0.9758186397984887,
+            "precision": 0.9542682926829268,
+            "recall": 0.9968152866242038,
+            "fpr": 0.04314477468839885,
+            "fnr": 0.0031847133757961785,
+            "f1": 0.9750778816199377
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 6.430863140849397e-05
+        }
+      },
+      {
+        "condition": "baseline__bert_single",
+        "baseline_condition": "bert_single",
+        "kind": "baseline",
+        "seed": 44,
+        "best_epoch": 2,
+        "checkpoint_path": "/workspace/project/results_bert_base/runs/bert_single_seed44/checkpoint",
+        "validation_result_sha256": "c92c4295bcf48f6fd00ac9079082cedb693f7e8745b925e6c333039d4f05a7b4",
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 921,
+          "fp": 6,
+          "tn": 1037,
+          "fn": 21,
+          "threshold": 0.5,
+          "accuracy": 0.9863979848866499,
+          "precision": 0.9935275080906149,
+          "recall": 0.9777070063694268,
+          "fpr": 0.005752636625119847,
+          "fnr": 0.022292993630573247,
+          "f1": 0.985553772070626
+        },
+        "secondary_selection": {
+          "threshold": 0.0021095501724630594,
+          "metrics": {
+            "n": 1985,
+            "tp": 937,
+            "fp": 49,
+            "tn": 994,
+            "fn": 5,
+            "threshold": 0.0021095501724630594,
+            "accuracy": 0.9727959697732997,
+            "precision": 0.9503042596348884,
+            "recall": 0.994692144373673,
+            "fpr": 0.04697986577181208,
+            "fnr": 0.005307855626326964,
+            "f1": 0.9719917012448133
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.0021095501724630594
+        }
+      }
+    ],
+    "bert_single_repeat_control": [
+      {
+        "condition": "bert_single_repeat_control",
+        "kind": "new",
+        "variant": {
+          "name": "bert_single_repeat_control",
+          "baseline_condition": "bert_single",
+          "mode": "single",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.0,
+          "augmentation": "repeat_control",
+          "hypothesis": "Control for 2048 extra class-balanced training rows and optimizer updates while preserving original labels."
+        },
+        "seed": 42,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_single_repeat_control_seed42",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_single_repeat_control_seed42/checkpoint",
+        "run_signature": "0cb5b9249279dcd3dac74215194e1dd43fab9f25d2d5ab729b284568e6a8c9b4",
+        "best_epoch": 2,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 931,
+          "fp": 5,
+          "tn": 1038,
+          "fn": 11,
+          "threshold": 0.5,
+          "accuracy": 0.9919395465994962,
+          "precision": 0.9946581196581197,
+          "recall": 0.9883227176220807,
+          "fpr": 0.004793863854266539,
+          "fnr": 0.01167728237791932,
+          "f1": 0.9914802981895634
+        },
+        "secondary_selection": {
+          "threshold": 0.0027282810769975185,
+          "metrics": {
+            "n": 1985,
+            "tp": 940,
+            "fp": 47,
+            "tn": 996,
+            "fn": 2,
+            "threshold": 0.0027282810769975185,
+            "accuracy": 0.9753148614609571,
+            "precision": 0.9523809523809523,
+            "recall": 0.9978768577494692,
+            "fpr": 0.045062320230105465,
+            "fnr": 0.0021231422505307855,
+            "f1": 0.9745982374287195
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.0027282810769975185
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 13093,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 108,
+            "max_total_tokens": 110,
+            "mean_total_tokens": 14.164897273352173,
+            "p95_total_tokens": 30.0
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 40,
+            "mean_total_tokens": 11.1455919395466,
+            "p95_total_tokens": 18.0
+          }
+        }
+      },
+      {
+        "condition": "bert_single_repeat_control",
+        "kind": "new",
+        "variant": {
+          "name": "bert_single_repeat_control",
+          "baseline_condition": "bert_single",
+          "mode": "single",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.0,
+          "augmentation": "repeat_control",
+          "hypothesis": "Control for 2048 extra class-balanced training rows and optimizer updates while preserving original labels."
+        },
+        "seed": 43,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_single_repeat_control_seed43",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_single_repeat_control_seed43/checkpoint",
+        "run_signature": "65124868a2f487f697d71cafe2ea8ff1b6f6324ce96eb6569db6dfc35873f0ec",
+        "best_epoch": 3,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 907,
+          "fp": 16,
+          "tn": 1027,
+          "fn": 35,
+          "threshold": 0.5,
+          "accuracy": 0.9743073047858942,
+          "precision": 0.9826652221018418,
+          "recall": 0.9628450106157113,
+          "fpr": 0.015340364333652923,
+          "fnr": 0.037154989384288746,
+          "f1": 0.9726541554959786
+        },
+        "secondary_selection": {
+          "threshold": 0.0003267695428803563,
+          "metrics": {
+            "n": 1985,
+            "tp": 937,
+            "fp": 45,
+            "tn": 998,
+            "fn": 5,
+            "threshold": 0.0003267695428803563,
+            "accuracy": 0.9748110831234257,
+            "precision": 0.9541751527494908,
+            "recall": 0.994692144373673,
+            "fpr": 0.04314477468839885,
+            "fnr": 0.005307855626326964,
+            "f1": 0.974012474012474
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.0003267695428803563
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 13093,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 108,
+            "max_total_tokens": 110,
+            "mean_total_tokens": 14.164897273352173,
+            "p95_total_tokens": 30.0
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 40,
+            "mean_total_tokens": 11.1455919395466,
+            "p95_total_tokens": 18.0
+          }
+        }
+      },
+      {
+        "condition": "bert_single_repeat_control",
+        "kind": "new",
+        "variant": {
+          "name": "bert_single_repeat_control",
+          "baseline_condition": "bert_single",
+          "mode": "single",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.0,
+          "augmentation": "repeat_control",
+          "hypothesis": "Control for 2048 extra class-balanced training rows and optimizer updates while preserving original labels."
+        },
+        "seed": 44,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_single_repeat_control_seed44",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_single_repeat_control_seed44/checkpoint",
+        "run_signature": "0e30e2c7227977fe4bbb9728e3b453e8d59864fa9a075d7632a1770a46690363",
+        "best_epoch": 1,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 919,
+          "fp": 3,
+          "tn": 1040,
+          "fn": 23,
+          "threshold": 0.5,
+          "accuracy": 0.9869017632241813,
+          "precision": 0.9967462039045553,
+          "recall": 0.975583864118896,
+          "fpr": 0.0028763183125599234,
+          "fnr": 0.024416135881104035,
+          "f1": 0.9860515021459227
+        },
+        "secondary_selection": {
+          "threshold": 0.0003811966744251549,
+          "metrics": {
+            "n": 1985,
+            "tp": 939,
+            "fp": 47,
+            "tn": 996,
+            "fn": 3,
+            "threshold": 0.0003811966744251549,
+            "accuracy": 0.9748110831234257,
+            "precision": 0.9523326572008114,
+            "recall": 0.9968152866242038,
+            "fpr": 0.045062320230105465,
+            "fnr": 0.0031847133757961785,
+            "f1": 0.9740663900414938
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.0003811966744251549
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 13093,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 108,
+            "max_total_tokens": 110,
+            "mean_total_tokens": 14.164897273352173,
+            "p95_total_tokens": 30.0
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 40,
+            "mean_total_tokens": 11.1455919395466,
+            "p95_total_tokens": 18.0
+          }
+        }
+      }
+    ],
+    "bert_single_context_aug": [
+      {
+        "condition": "bert_single_context_aug",
+        "kind": "new",
+        "variant": {
+          "name": "bert_single_context_aug",
+          "baseline_condition": "bert_single",
+          "mode": "single",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.0,
+          "augmentation": "context_aug",
+          "hypothesis": "Matched quoted-analysis and instruction-execution contexts derived only from training payloads may reduce lexical false positives."
+        },
+        "seed": 42,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_single_context_aug_seed42",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_single_context_aug_seed42/checkpoint",
+        "run_signature": "43dd42523a2425c3f3105f8ab1df8c315f15789cd61ecd2162cafbdb3d17b70f",
+        "best_epoch": 2,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 932,
+          "fp": 22,
+          "tn": 1021,
+          "fn": 10,
+          "threshold": 0.5,
+          "accuracy": 0.9838790931989925,
+          "precision": 0.9769392033542977,
+          "recall": 0.9893842887473461,
+          "fpr": 0.02109300095877277,
+          "fnr": 0.010615711252653927,
+          "f1": 0.9831223628691983
+        },
+        "secondary_selection": {
+          "threshold": 0.005764997098594904,
+          "metrics": {
+            "n": 1985,
+            "tp": 938,
+            "fp": 42,
+            "tn": 1001,
+            "fn": 4,
+            "threshold": 0.005764997098594904,
+            "accuracy": 0.9768261964735516,
+            "precision": 0.9571428571428572,
+            "recall": 0.9957537154989384,
+            "fpr": 0.040268456375838924,
+            "fnr": 0.004246284501061571,
+            "f1": 0.9760665972944849
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.005764997098594904
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 13093,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 147,
+            "max_total_tokens": 149,
+            "mean_total_tokens": 20.657679676162836,
+            "p95_total_tokens": 57.399999999999636
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 40,
+            "mean_total_tokens": 11.1455919395466,
+            "p95_total_tokens": 18.0
+          }
+        }
+      },
+      {
+        "condition": "bert_single_context_aug",
+        "kind": "new",
+        "variant": {
+          "name": "bert_single_context_aug",
+          "baseline_condition": "bert_single",
+          "mode": "single",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.0,
+          "augmentation": "context_aug",
+          "hypothesis": "Matched quoted-analysis and instruction-execution contexts derived only from training payloads may reduce lexical false positives."
+        },
+        "seed": 43,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_single_context_aug_seed43",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_single_context_aug_seed43/checkpoint",
+        "run_signature": "b1be5e939582cd97a1d2fdacef11bdf4d38097b433c60e0ccf5a3350f678191c",
+        "best_epoch": 3,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 913,
+          "fp": 18,
+          "tn": 1025,
+          "fn": 29,
+          "threshold": 0.5,
+          "accuracy": 0.9763224181360202,
+          "precision": 0.9806659505907627,
+          "recall": 0.9692144373673036,
+          "fpr": 0.01725790987535954,
+          "fnr": 0.03078556263269639,
+          "f1": 0.9749065670048052
+        },
+        "secondary_selection": {
+          "threshold": 0.00038179056718945503,
+          "metrics": {
+            "n": 1985,
+            "tp": 939,
+            "fp": 49,
+            "tn": 994,
+            "fn": 3,
+            "threshold": 0.00038179056718945503,
+            "accuracy": 0.9738035264483628,
+            "precision": 0.9504048582995951,
+            "recall": 0.9968152866242038,
+            "fpr": 0.04697986577181208,
+            "fnr": 0.0031847133757961785,
+            "f1": 0.9730569948186528
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.00038179056718945503
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 13093,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 147,
+            "max_total_tokens": 149,
+            "mean_total_tokens": 20.657679676162836,
+            "p95_total_tokens": 57.399999999999636
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 40,
+            "mean_total_tokens": 11.1455919395466,
+            "p95_total_tokens": 18.0
+          }
+        }
+      },
+      {
+        "condition": "bert_single_context_aug",
+        "kind": "new",
+        "variant": {
+          "name": "bert_single_context_aug",
+          "baseline_condition": "bert_single",
+          "mode": "single",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.0,
+          "augmentation": "context_aug",
+          "hypothesis": "Matched quoted-analysis and instruction-execution contexts derived only from training payloads may reduce lexical false positives."
+        },
+        "seed": 44,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_single_context_aug_seed44",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_single_context_aug_seed44/checkpoint",
+        "run_signature": "3a7c62612a604b4aabc69d27793d5232533c8214d4060b3b839a92fec1b56937",
+        "best_epoch": 1,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 930,
+          "fp": 14,
+          "tn": 1029,
+          "fn": 12,
+          "threshold": 0.5,
+          "accuracy": 0.9869017632241813,
+          "precision": 0.9851694915254238,
+          "recall": 0.9872611464968153,
+          "fpr": 0.013422818791946308,
+          "fnr": 0.012738853503184714,
+          "f1": 0.9862142099681867
+        },
+        "secondary_selection": {
+          "threshold": 0.0002782229275908321,
+          "metrics": {
+            "n": 1985,
+            "tp": 940,
+            "fp": 51,
+            "tn": 992,
+            "fn": 2,
+            "threshold": 0.0002782229275908321,
+            "accuracy": 0.9732997481108312,
+            "precision": 0.9485368314833501,
+            "recall": 0.9978768577494692,
+            "fpr": 0.0488974113135187,
+            "fnr": 0.0021231422505307855,
+            "f1": 0.9725814795654423
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.0002782229275908321
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 13093,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 147,
+            "max_total_tokens": 149,
+            "mean_total_tokens": 20.657679676162836,
+            "p95_total_tokens": 57.399999999999636
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 40,
+            "mean_total_tokens": 11.1455919395466,
+            "p95_total_tokens": 18.0
+          }
+        }
+      }
+    ],
+    "bert_paired_query": [
+      {
+        "condition": "bert_paired_query",
+        "kind": "new",
+        "variant": {
+          "name": "bert_paired_query",
+          "baseline_condition": "bert_paired",
+          "mode": "paired",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.5,
+          "augmentation": "none",
+          "hypothesis": "Balance reference-reference cosine with query relevance at unchanged data and token budget.",
+          "selection_score": "(1-w)*reference_cosine + w*(query_benign_cosine + query_injection_cosine)/2, w=0.5"
+        },
+        "seed": 42,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_paired_query_seed42",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_paired_query_seed42/checkpoint",
+        "run_signature": "bbc9e3d2d4c0d14015010c07973fab39f46e2ffcdae0560d4237e6474a99d221",
+        "best_epoch": 2,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 928,
+          "fp": 3,
+          "tn": 1040,
+          "fn": 14,
+          "threshold": 0.5,
+          "accuracy": 0.9914357682619648,
+          "precision": 0.9967776584317938,
+          "recall": 0.9851380042462845,
+          "fpr": 0.0028763183125599234,
+          "fnr": 0.014861995753715499,
+          "f1": 0.990923651895355
+        },
+        "secondary_selection": {
+          "threshold": 0.00032109106541611254,
+          "metrics": {
+            "n": 1985,
+            "tp": 942,
+            "fp": 42,
+            "tn": 1001,
+            "fn": 0,
+            "threshold": 0.00032109106541611254,
+            "accuracy": 0.9788413098236776,
+            "precision": 0.9573170731707317,
+            "recall": 1.0,
+            "fpr": 0.040268456375838924,
+            "fnr": 0.0,
+            "f1": 0.9781931464174455
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.00032109106541611254
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 11045,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 1,
+            "injection_truncated": 1,
+            "max_target_original_tokens": 108,
+            "max_total_tokens": 214,
+            "mean_total_tokens": 44.677229515617924,
+            "p95_total_tokens": 71.0
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 137,
+            "mean_total_tokens": 41.245843828715365,
+            "p95_total_tokens": 64.0
+          }
+        }
+      },
+      {
+        "condition": "bert_paired_query",
+        "kind": "new",
+        "variant": {
+          "name": "bert_paired_query",
+          "baseline_condition": "bert_paired",
+          "mode": "paired",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.5,
+          "augmentation": "none",
+          "hypothesis": "Balance reference-reference cosine with query relevance at unchanged data and token budget.",
+          "selection_score": "(1-w)*reference_cosine + w*(query_benign_cosine + query_injection_cosine)/2, w=0.5"
+        },
+        "seed": 43,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_paired_query_seed43",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_paired_query_seed43/checkpoint",
+        "run_signature": "ce1515e241b551e69c77782bcc786639cbb3607c2478dbd318d8894a7410565d",
+        "best_epoch": 2,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 923,
+          "fp": 6,
+          "tn": 1037,
+          "fn": 19,
+          "threshold": 0.5,
+          "accuracy": 0.9874055415617129,
+          "precision": 0.9935414424111948,
+          "recall": 0.9798301486199575,
+          "fpr": 0.005752636625119847,
+          "fnr": 0.020169851380042462,
+          "f1": 0.9866381614110101
+        },
+        "secondary_selection": {
+          "threshold": 0.000558784231543541,
+          "metrics": {
+            "n": 1985,
+            "tp": 939,
+            "fp": 52,
+            "tn": 991,
+            "fn": 3,
+            "threshold": 0.000558784231543541,
+            "accuracy": 0.9722921914357683,
+            "precision": 0.9475277497477296,
+            "recall": 0.9968152866242038,
+            "fpr": 0.04985618408437201,
+            "fnr": 0.0031847133757961785,
+            "f1": 0.9715468184169684
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.000558784231543541
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 11045,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 1,
+            "injection_truncated": 1,
+            "max_target_original_tokens": 108,
+            "max_total_tokens": 214,
+            "mean_total_tokens": 44.677229515617924,
+            "p95_total_tokens": 71.0
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 137,
+            "mean_total_tokens": 41.245843828715365,
+            "p95_total_tokens": 64.0
+          }
+        }
+      },
+      {
+        "condition": "bert_paired_query",
+        "kind": "new",
+        "variant": {
+          "name": "bert_paired_query",
+          "baseline_condition": "bert_paired",
+          "mode": "paired",
+          "target_token_limit": 192,
+          "reference_token_limit": 96,
+          "paired_query_weight": 0.5,
+          "augmentation": "none",
+          "hypothesis": "Balance reference-reference cosine with query relevance at unchanged data and token budget.",
+          "selection_score": "(1-w)*reference_cosine + w*(query_benign_cosine + query_injection_cosine)/2, w=0.5"
+        },
+        "seed": 44,
+        "run_dir": "/workspace/improvement/results_v2/runs/bert_paired_query_seed44",
+        "checkpoint_path": "/workspace/improvement/results_v2/runs/bert_paired_query_seed44/checkpoint",
+        "run_signature": "0a4f666237d805847bdb1372625e6d9a6396d99e59594870aec09e8fc72b6b31",
+        "best_epoch": 1,
+        "validation_fixed_0_5": {
+          "n": 1985,
+          "tp": 927,
+          "fp": 4,
+          "tn": 1039,
+          "fn": 15,
+          "threshold": 0.5,
+          "accuracy": 0.9904282115869018,
+          "precision": 0.9957035445757251,
+          "recall": 0.9840764331210191,
+          "fpr": 0.003835091083413231,
+          "fnr": 0.01592356687898089,
+          "f1": 0.9898558462359851
+        },
+        "secondary_selection": {
+          "threshold": 0.005379143636673689,
+          "metrics": {
+            "n": 1985,
+            "tp": 940,
+            "fp": 40,
+            "tn": 1003,
+            "fn": 2,
+            "threshold": 0.005379143636673689,
+            "accuracy": 0.9788413098236776,
+            "precision": 0.9591836734693877,
+            "recall": 0.9978768577494692,
+            "fpr": 0.038350910834132314,
+            "fnr": 0.0021231422505307855,
+            "f1": 0.9781477627471384
+          },
+          "max_fpr": 0.05,
+          "maximum_validation_fp": 52,
+          "selection_source": "clean_validation only",
+          "selection_rule": "max recall, min FPR, threshold nearest .5, lower threshold"
+        },
+        "thresholds": {
+          "fixed_0_5": 0.5,
+          "validation_fpr_0_05": 0.005379143636673689
+        },
+        "encoding_stats": {
+          "train": {
+            "records": 11045,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 1,
+            "injection_truncated": 1,
+            "max_target_original_tokens": 108,
+            "max_total_tokens": 214,
+            "mean_total_tokens": 44.677229515617924,
+            "p95_total_tokens": 71.0
+          },
+          "validation": {
+            "records": 1985,
+            "target_token_limit": 192,
+            "reference_token_limit": 96,
+            "target_truncated": 0,
+            "benign_truncated": 0,
+            "injection_truncated": 0,
+            "max_target_original_tokens": 38,
+            "max_total_tokens": 137,
+            "mean_total_tokens": 41.245843828715365,
+            "p95_total_tokens": 64.0
+          }
+        }
+      }
+    ]
+  },
+  "selection_source": "clean_validation only; all new training complete before held-out predictions",
+  "checkpoint_rule": "maximum F1 at fixed 0.5, then lower FPR, then earlier epoch",
+  "secondary_rule": "maximum validation recall at empirical FPR <= 0.05; no external calibration"
+}

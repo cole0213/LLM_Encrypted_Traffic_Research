@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "recorded_utc": "2026-12-06T13:50:54.132383+00:00",
+  "repository": "cole0213/boundarylab-prompt-injection",
+  "branch": "experiment/bert-base-comparison",
+  "published_commit": "06710225d8bb9762ba7665d32488543aca556612",
+  "publication_status": "published",
+  "remote_publication_verification": "Parent agent verified successful atomic push, remote branch/tag targets and clean publication worktree; this archival step performed no Git operation.",
+  "annotated_tags": {
+    "bert-base-v1": {
+      "peeled_commit": "cd3f9165b07650c9e56b458aa038c7cf167dc2df",
+      "url": "https://github.com/cole0213/boundarylab-prompt-injection/tree/bert-base-v1"
+    },
+    "bert-base-v2": {
+      "peeled_commit": "06710225d8bb9762ba7665d32488543aca556612",
+      "url": "https://github.com/cole0213/boundarylab-prompt-injection/tree/bert-base-v2"
+    }
+  },
+  "current_baseline_version": "v1",
+  "latest_completed_version": "v2",
+  "v2_adoption": "completed_exploratory_not_promoted",
+  "history_document_url": "https://github.com/cole0213/boundarylab-prompt-injection/blob/06710225d8bb9762ba7665d32488543aca556612/EXPERIMENT_VERSIONS.md",
+  "local_history_path": "../version_history/EXPERIMENT_VERSIONS.md",
+  "supersedes": {
+    "file": "session_completion.json",
+    "scope": "Only the earlier improvement Git-publication status; previous operational facts remain valid.",
+    "original_receipt_unchanged": true
+  },
+  "original_session_receipt_sha256": "a039a3f007f1636c0cbd5631b03027268b542c8ae64e3f47608ecd6ecbab5f51",
+  "frozen_archives_unchanged": true,
+  "source_artifact_hash_validation": {
+    "status": "passed",
+    "total_artifacts": 52,
+    "manifests": [
+      {
+        "version": "v1",
+        "artifact_count": 14,
+        "source_manifest_sha256": "b1652b1a4936ba21cd75faa8a7ac4d4c8349c6ad341a3058313d246819e8939a",
+        "source_verified": true,
+        "destination_verified": true
+      },
+      {
+        "version": "v2",
+        "artifact_count": 38,
+        "source_manifest_sha256": "49c173eb3d93c26f8a6f57aacf50db4c629c76e62edc08f151e95f7cb22e5cd8",
+        "source_verified": true,
+        "destination_verified": true
+      }
+    ]
+  },
+  "public_tree_copy_validation": {
+    "status": "passed",
+    "files": 60,
+    "new_files": 60,
+    "unexpected_overwrites": 0,
+    "relative_document_links_verified": 61
+  },
+  "public_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 2623,
+      "sha256": "283b932029d18a903d4bc9a6b53e2c8b198364a7a9fe37ebbe046a0d408d097f",
+      "already_identical": false
+    },
+    {
+      "path": "EXPERIMENT_VERSIONS.md",
+      "bytes": 7703,
+      "sha256": "2ffb93c7077fba80236f63fd000f330989fe619a64bcf8a18c2e7601ce290d11",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/.gitattributes",
+      "bytes": 114,
+      "sha256": "dab357870b79ff30d3c4ad64990b0eddae44efcbfab4b307555c885e3089e274",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/README.md",
+      "bytes": 8860,
+      "sha256": "db2f0b1381a9096efded38bb6dac177b6262e1078ed9ebbae4d8a95a19a08f08",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/artifacts/bert-base-v1-presentation.pptx",
+      "bytes": 54014,
+      "sha256": "9f5379b2daa297eea85d5af2896204ea7fd7119998d399936de6549a308832d4",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/artifacts/bert-base-v1-report.docx",
+      "bytes": 129600,
+      "sha256": "1145b13da0b9c3554876de6e9fa509bfde04444142dad3f5f5781e86d883142b",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/manifest.json",
+      "bytes": 5538,
+      "sha256": "b1652b1a4936ba21cd75faa8a7ac4d4c8349c6ad341a3058313d246819e8939a",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/all_metrics.json",
+      "bytes": 15942,
+      "sha256": "7594b7457b3e1ec1812aedd62038c4c591a19044369ff8a9a727ab0d9718dc55",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/completion.json",
+      "bytes": 503,
+      "sha256": "71db865870a38e3f66c90011787f1829e71dadec56307fb25a5e2c658b1e43b9",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/data_manifest.json",
+      "bytes": 3743,
+      "sha256": "bb70003d1442f81e3318d0bda9bd07e520ee53da3e8902a8a9dddb0e2cd14a93",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/model_manifest.json",
+      "bytes": 393,
+      "sha256": "850179acf337634f05b0e1406b282557c47c974a13cccc3555cb3a8a5b508060",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/paired_vs_individual_bootstrap.json",
+      "bytes": 636,
+      "sha256": "a1c1f1771db537e43b35eeab21d2637f0e469dfeb06e35266f2364a12fe7ea33",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/prediction_changes.json",
+      "bytes": 96356,
+      "sha256": "e0a7630c5a353815697be6baf1d8e0727d98ba074fda9326254a2c7a733e7a65",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/protocol.json",
+      "bytes": 6402,
+      "sha256": "86fc3e27b88f13ce4732a805a7a66cea5f18ee8cb5fb0f9e15171c8ed73bb557",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/runtime.json",
+      "bytes": 134,
+      "sha256": "f67d8cd68667f13c3e4330e278e40deaa8b7e8425ad92ebc2641b6bac20e1b6f",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/selections.json",
+      "bytes": 14311,
+      "sha256": "409deaad243e609c644d9e32cdfd7a989845e8b88c34982c5046d6baa934c374",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/source_provenance.json",
+      "bytes": 194,
+      "sha256": "4b4c18b8b7f24e68344832fb5694739d060979c0a84cddb264741ae0f39de2f6",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/summary.json",
+      "bytes": 9903,
+      "sha256": "82285c27bb3c0a62e58ca9921b41ed9338bdf0b0fa1336d699213d3ba797edae",
+      "already_identical": false
+    },
+    {
+      "path": "baselines/bert-base-v1-20261206/results/validation.xml",
+      "bytes": 3187,
+      "sha256": "7f878479fefe65605fa3885092a34f5bff485d5433c30db5449e6b8d6143147e",
+      "already_identical": false
+    },
+    {
+      "path": "experiment_versions.json",
+      "bytes": 3326,
+      "sha256": "82098ae16599e0b69c74508ed676090ae77a79a712533b603a67bfd9869d0017",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/.gitattributes",
+      "bytes": 72,
+      "sha256": "2e1fada8d2fbd9c3181ae1b8c300073970155a51570cc0f20af216f77b494925",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/README.md",
+      "bytes": 15971,
+      "sha256": "960da95376eb0bb9b51f71ff02ca22680a78ef811648cab12274001b6225a434",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/analysis/checks.json",
+      "bytes": 12655,
+      "sha256": "cc76d261a88232c2dac551b5e3149e13fbc416e5313050b50740f321832cae98",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/analysis/compactanalysis.json",
+      "bytes": 153586,
+      "sha256": "03fd4eb367c68192f47e77f1cd81a6a2c2cfa073accfc2c42f1730cdac168598",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/analysis/completion.json",
+      "bytes": 344,
+      "sha256": "de43c873beee55d526e917decf9e248449d6a4f18a6bc0d5e1f41b0ebc526c9d",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/evidence/improvement_evidence_v2_compact.tar.gz",
+      "bytes": 828902,
+      "sha256": "0dcda0b47e147d563ada0fb6040be688668d549f3c6fa7760b52902d8145ea44",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/manifest.json",
+      "bytes": 16411,
+      "sha256": "49c173eb3d93c26f8a6f57aacf50db4c629c76e62edc08f151e95f7cb22e5cd8",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/package_improvement_evidence.sh",
+      "bytes": 24663,
+      "sha256": "e8ee5e87860dabe3b73f71ef30b87b94ad91ef1a25f6caf2cee9484b429e2f1a",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/plan_v2.json",
+      "bytes": 3756,
+      "sha256": "4e59a1129bd14a66bc2b7e92a1d497c282c57f027e922ebee8121be5ca8095e9",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/all_metrics.json",
+      "bytes": 39270,
+      "sha256": "95100ae839bfee074b25917be15b5df9fd16c91ae2e7bff6f06bca6aae90a7fb",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/completion.json",
+      "bytes": 10202,
+      "sha256": "19043f9490f6d9236ae0fc1db037d86e79e165de28918d88c2dbb2703f36c855",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/matched_baseline_comparisons.json",
+      "bytes": 164295,
+      "sha256": "416613c9bfb48125241acfe09e5690a71d73135614be6283bdb2a99d86b6b8dd",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/matched_control_comparisons.json",
+      "bytes": 56287,
+      "sha256": "3e7cbfadd16c3f52a0914d11f543f220b576aa5130fcd8af709fb1f2b847cad4",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/operating_point_changes.json",
+      "bytes": 95761,
+      "sha256": "51391cf590b3afff72a565b170364195e779149e62c149a2a1b56c4dedb623b3",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/preflight.json",
+      "bytes": 2359,
+      "sha256": "0f1a2683b0c818876310fe8412347a0c2cbcffef5541e539ec211d22487b13a8",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/protocol.json",
+      "bytes": 482999,
+      "sha256": "31e03be764496b6197ad2fa17c7c04f78d8d14ed0d285505972e3b1b70458344",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/selections.json",
+      "bytes": 38412,
+      "sha256": "222c3ff6575c743f0f4d0159880492718f869f8b5257a1428fc68948df8c82ff",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/results/summary.json",
+      "bytes": 28512,
+      "sha256": "b50ff44d9b5179796700153640ed19d619040ef3e18cda7cb968d07c28ed25ae",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/run_training.sh",
+      "bytes": 1709,
+      "sha256": "8c4eba6358307ae90ca73dee11a98fd14ddeaa31a946ffc0ad9428c44c7a5f9c",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/AGENTS.md",
+      "bytes": 1155,
+      "sha256": "dad4940655e32160d4c7231ddeb22a9b76552a83012ea4edcb9121bc9d809f33",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/analyze_improvements.py",
+      "bytes": 33096,
+      "sha256": "918a091d36b99adc41e12c7b13a54ae26f30e675e0c4b6f5a6efca380b7e00d7",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/bert_runner.py",
+      "bytes": 22124,
+      "sha256": "860c8de85d859df1fc1c1e9efcac5fd541a498dc96248428cbb982f8be2e26a1",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/context_augmentation.py",
+      "bytes": 14504,
+      "sha256": "53abeb7f407485788ff97a3a9df6641a1a3584214d8778449423f2b5f514b3a5",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/data_pipeline.py",
+      "bytes": 16194,
+      "sha256": "c7ac9b5f951bef8bbded403bca4dfe9cb047cad39d49528287b275ec0767c357",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/diagnose_baseline.py",
+      "bytes": 31221,
+      "sha256": "7133e795a6f34b6a28a1c44f62262803d7cb550ee0b91ab6732f3985eb6a6e83",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/experiment.py",
+      "bytes": 32327,
+      "sha256": "815441c8bdf6521f2490e2767e8a72b0f108e16f1d5680f681461d87d504c293",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/improvement_experiment.py",
+      "bytes": 38196,
+      "sha256": "23aa600054fc2ff53bf7da513aa7837c561b62eead02fda0e46e8e82fea9b804",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/prediction_comparison.py",
+      "bytes": 2244,
+      "sha256": "697512fbd44d6e2eda1c4508c898da3f843e3bfc2f9b1632f5e3465b7acee842",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/requirements-experiment.txt",
+      "bytes": 350,
+      "sha256": "d7d4ea76a210294654f354f8a8b7869cd0efcb05973ed67682c7faec3259483e",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/retrieval.py",
+      "bytes": 9672,
+      "sha256": "b3f377669296d522fd8c3b9bbf9b1c7441838607006995f1951453ec1489521f",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/tests/test_context_augmentation.py",
+      "bytes": 9889,
+      "sha256": "c0b766ddd079794df51477377b92bd09abf7cc5355c96dd068347c79fe4640bd",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/tests/test_data_pipeline.py",
+      "bytes": 3724,
+      "sha256": "5ba73862122806e4d2b06c0121027e0a047bb9198fa59fd2d3010ba8e160a458",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/tests/test_diagnostics.py",
+      "bytes": 10340,
+      "sha256": "35addba5adf6b373ee0cd6f81c4efaac33384a2170f880ca5c53afe257b281be",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/tests/test_encoding.py",
+      "bytes": 5279,
+      "sha256": "f6d3459a814d749118a2c7cd17e25e0aaa11b4ea428eaf2a2e6993cef0ef78ac",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/tests/test_improvements.py",
+      "bytes": 11365,
+      "sha256": "65137661637a2616398849261c4b605b746ceb5ce153de9ae4278be7c9f122e9",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/tests/test_prediction_comparison.py",
+      "bytes": 1542,
+      "sha256": "0473bf5ea75ae53ff8bdb85459b18b85958c5e12e860fce1de7cf6ffa547a349",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/src/tests/test_retrieval.py",
+      "bytes": 5568,
+      "sha256": "1d4e89c2438f5930831f958fe5a25146a5abc7984c920f303c81741a1757c643",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/test_analysis_helpers.py",
+      "bytes": 4559,
+      "sha256": "00b158150ee2003ca04ffd367ef0d34123e72a132db00f09a0c8438c951b8738",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/validation/analysis_tests.xml",
+      "bytes": 3723,
+      "sha256": "b5d6e7d426a6647a16afb9c6a5f2189a404f18d6e9f1b8522696075026236868",
+      "already_identical": false
+    },
+    {
+      "path": "experiments/bert-base-v2-20261206/validation/final_tests.xml",
+      "bytes": 14006,
+      "sha256": "afa43fc690c5afafb36c1e3450fb3d7729ef8404631c3e4fefd379e60b5fa680",
+      "already_identical": false
+    }
+  ],
+  "standing_version_policy": "For every improvement record version, change and reason, settings and data/model revisions, all-seed metrics and tradeoffs, tests and limitations, and adoption. Preserve published tags, prior results and report/presentation content; identical reruns use distinct run IDs."
+}

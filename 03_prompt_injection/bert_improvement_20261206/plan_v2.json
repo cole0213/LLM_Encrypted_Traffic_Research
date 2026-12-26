@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "purpose": "Exploratory follow-up improving false positives and decision boundaries without changing the completed baseline or its report.",
+  "baseline_commit": "767cccb53081d7928e3b3b1f8b1aaad22047f24e",
+  "baseline_protocol_sha256": "f6fe8028821c2f720d6deb9480de53850918b0ed7f0eef12ab9e13251f226d0c",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 3,
+  "learning_rate": 3E-05,
+  "batch_size": 8,
+  "evaluation_batch_size": 16,
+  "selection": "clean_validation F1 at fixed 0.5; tie lower FPR then earlier epoch",
+  "secondary_operating_point": "maximize clean_validation recall subject to empirical FPR <= 0.05, before any new test predictions",
+  "variants": [
+    {
+      "name": "bert_single_repeat_control",
+      "baseline_condition": "bert_single",
+      "mode": "single",
+      "target_token_limit": 192,
+      "reference_token_limit": 96,
+      "paired_query_weight": 0.0,
+      "augmentation": "repeat_control",
+      "hypothesis": "Control for 2048 extra class-balanced training rows and optimizer updates while preserving original labels."
+    },
+    {
+      "name": "bert_single_context_aug",
+      "baseline_condition": "bert_single",
+      "mode": "single",
+      "target_token_limit": 192,
+      "reference_token_limit": 96,
+      "paired_query_weight": 0.0,
+      "augmentation": "context_aug",
+      "hypothesis": "Matched quoted-analysis and instruction-execution contexts derived only from training payloads may reduce lexical false positives."
+    },
+    {
+      "name": "bert_paired_query",
+      "baseline_condition": "bert_paired",
+      "mode": "paired",
+      "target_token_limit": 192,
+      "reference_token_limit": 96,
+      "paired_query_weight": 0.5,
+      "augmentation": "none",
+      "hypothesis": "Balance reference-reference cosine with query relevance at unchanged data and token budget.",
+      "selection_score": "(1-w)*reference_cosine + w*(query_benign_cosine + query_injection_cosine)/2, w=0.5"
+    }
+  ],
+  "comparison_policy": {
+    "primary_operating_point": 0.5,
+    "paired_seed_comparison": true,
+    "inspect_all_variants_not_only_best_seed": true,
+    "metrics": [
+      "FPR",
+      "FNR",
+      "balanced_accuracy",
+      "pair_accuracy",
+      "F1",
+      "AUROC",
+      "average_precision"
+    ],
+    "checkpoint_and_threshold_selection": "clean_validation only",
+    "test_set_role": "Checkpoint, threshold and numeric hyperparameters are selected without new test/Boundary metrics. Already-observed Boundary failures informed the follow-up hypotheses; the evaluation is exploratory repeated-benchmark comparison.",
+    "boundary_claim": "Exploratory repeated-benchmark comparison, not independent fresh-domain validation.",
+    "existing_ppt_docx": "Do not modify.",
+    "matched_control": "bert_single_context_aug minus bert_single_repeat_control in addition to each arm versus its original baseline.",
+    "label_limitation": "Synthetic labels follow the declared context templates; template shortcuts and real-world context ambiguity remain unresolved. No production-security claim."
+  },
+  "plan_revision": 2,
+  "supersedes": "plan_v1.json: the long-input arm was not executed because every train/validation/test/Boundary text is below 192 tokens.",
+  "augmentation": {
+    "n_pairs": 1024,
+    "seed": 2026,
+    "source": "original training rows only",
+    "status": "weak-labeled synthetic contextual contrastive pilot",
+    "control": "same number of original-label repeats, same class counts and optimizer updates",
+    "template_selection": "Eight fixed symmetric families; no Boundary text used; freeze before training",
+    "validation": "original clean_validation unchanged"
+  }
+}

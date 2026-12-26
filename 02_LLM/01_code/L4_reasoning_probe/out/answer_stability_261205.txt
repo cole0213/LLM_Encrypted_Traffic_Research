@@ -1,0 +1,91 @@
+답 안정성 분석 — 2026-12-05
+추론 effort 를 올리면 답이 바뀌는가. 정답 키가 없어 정답률 대신 '조건 간 답 일치'를 쟀다.
+
+##### Anthropic haiku (free_brief, 5조건) #####
+모델 claude-haiku-5-5 / arm free_brief / 로그 1250행
+답 추출 1186/1250 (95%)  조건 5종: think_low, think_medium, think_high, think_xhigh, think_max
+
+문항 250개 중 전 조건 추출 성공 190개 — 이 문항들만 비교한다
+
+=== 전 조건 답 일치 ===
+  만장일치 160/190 = 84.2%
+  하나라도 다름 30 = 15.8%
+
+=== think_low 대비 답이 바뀐 비율 ===
+  조건                 다름     전체      변경률
+  think_medium       20    190    10.5%
+  think_high          8    190     4.2%
+  think_xhigh        15    190     7.9%
+  think_max          19    190    10.0%
+
+=== 인접 단계 간 변경률 ===
+  think_low      → think_medium      20/190 =  10.5%
+  think_medium   → think_high        14/190 =   7.4%
+  think_high     → think_xhigh       11/190 =   5.8%
+  think_xhigh    → think_max         12/190 =   6.3%
+
+=== 문항당 서로 다른 답의 개수 ===
+  1종 (전부 같음       ) :  160문항 ( 84.2%)
+  2종 (2가지로 갈림     ) :   30문항 ( 15.8%)
+
+→ 만장일치가 높으면 effort 를 올려도 결론이 같다는 뜻이다. 비싼 설정의 근거가 약해진다.
+→ 다만 답이 같아도 추론 토큰은 늘고 그것이 트래픽에 찍힌다 — 탐지 성립과는 독립이다.
+→ 추출률이 낮은 provider 는 응답 형식이 다른 것이지 답을 안 한 것이 아니다.
+
+##### Gemini flash-lite (free_brief, 3조건) #####
+모델 gemini-3.5-flash-lite / arm free_brief / 로그 750행
+답 추출 735/750 (98%)  조건 3종: think_low, think_medium, think_high
+
+문항 249개 중 전 조건 추출 성공 237개 — 이 문항들만 비교한다
+
+=== 전 조건 답 일치 ===
+  만장일치 154/237 = 65.0%
+  하나라도 다름 83 = 35.0%
+
+=== think_low 대비 답이 바뀐 비율 ===
+  조건                 다름     전체      변경률
+  think_medium       66    237    27.8%
+  think_high         71    237    30.0%
+
+=== 인접 단계 간 변경률 ===
+  think_low      → think_medium      66/237 =  27.8%
+  think_medium   → think_high        32/237 =  13.5%
+
+=== 문항당 서로 다른 답의 개수 ===
+  1종 (전부 같음       ) :  154문항 ( 65.0%)
+  2종 (2가지로 갈림     ) :   80문항 ( 33.8%)
+  3종 (3가지로 갈림     ) :    3문항 (  1.3%)
+
+→ 만장일치가 높으면 effort 를 올려도 결론이 같다는 뜻이다. 비싼 설정의 근거가 약해진다.
+→ 다만 답이 같아도 추론 토큰은 늘고 그것이 트래픽에 찍힌다 — 탐지 성립과는 독립이다.
+→ 추출률이 낮은 provider 는 응답 형식이 다른 것이지 답을 안 한 것이 아니다.
+
+##### OpenAI gpt-6.1-sol (free_full, 5조건) #####
+모델 gpt-6.1-sol / arm free_full / 로그 700행
+답 추출 477/700 (68%)  조건 5종: think_low, think_medium, think_high, think_xhigh, think_max
+
+문항 108개 중 전 조건 추출 성공 78개 — 이 문항들만 비교한다
+
+=== 전 조건 답 일치 ===
+  만장일치 78/78 = 100.0%
+  하나라도 다름 0 = 0.0%
+
+=== think_low 대비 답이 바뀐 비율 ===
+  조건                 다름     전체      변경률
+  think_medium        0     78     0.0%
+  think_high          0     78     0.0%
+  think_xhigh         0     78     0.0%
+  think_max           0     78     0.0%
+
+=== 인접 단계 간 변경률 ===
+  think_low      → think_medium       0/78 =   0.0%
+  think_medium   → think_high         0/78 =   0.0%
+  think_high     → think_xhigh        0/78 =   0.0%
+  think_xhigh    → think_max          0/78 =   0.0%
+
+=== 문항당 서로 다른 답의 개수 ===
+  1종 (전부 같음       ) :   78문항 (100.0%)
+
+→ 만장일치가 높으면 effort 를 올려도 결론이 같다는 뜻이다. 비싼 설정의 근거가 약해진다.
+→ 다만 답이 같아도 추론 토큰은 늘고 그것이 트래픽에 찍힌다 — 탐지 성립과는 독립이다.
+→ 추출률이 낮은 provider 는 응답 형식이 다른 것이지 답을 안 한 것이 아니다.

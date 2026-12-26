@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "version": "v2",
+  "git_tag": "bert-base-v2",
+  "snapshot_id": "bert-base-v2-20261206",
+  "status": "completed_exploratory_not_promoted",
+  "path_base": "experiments/bert-base-v2-20261206/",
+  "path_convention": "files[].path is relative to path_base; source_archive_member refers to the unchanged compact evidence archive.",
+  "baseline_tag": "bert-base-v1",
+  "baseline_publication_commit": "cd3f9165b07650c9e56b458aa038c7cf167dc2df",
+  "baseline_source_commit": "767cccb53081d7928e3b3b1f8b1aaad22047f24e",
+  "git_branch": "experiment/bert-base-comparison",
+  "publication_commit_note": "The V2 publication commit is identified by the git tag; it is intentionally not self-referenced inside this file.",
+  "training_completed_utc": "2026-12-06T13:20:58.833154+00:00",
+  "analysis_completed_utc": "2026-12-06T13:22:07.745064+00:00",
+  "new_model_count": 9,
+  "reused_baseline_model_count": 6,
+  "matched_seeds": [
+    42,
+    43,
+    44
+  ],
+  "conditions": [
+    "baseline__bert_paired",
+    "baseline__bert_single",
+    "bert_single_repeat_control",
+    "bert_single_context_aug",
+    "bert_paired_query"
+  ],
+  "operating_points": [
+    "fixed_0_5",
+    "validation_fpr_0_05"
+  ],
+  "protocol_sha256": "25b1ffc19035dc0aa2cfca5841c7122fc4c540123ac2c13227647254a1517403",
+  "selections_sha256": "d8d1c8693fa67fa96797f4f07c0de51b27ecaf60db27c8f3fdb5b06c489aa4a8",
+  "plan_sha256": "5012eb2d898fc57db7d96e8197f50099e83459af35279f774563f53678f17798",
+  "frozen_execution_source_sha256": {
+    "improvement_experiment.py": "23aa600054fc2ff53bf7da513aa7837c561b62eead02fda0e46e8e82fea9b804",
+    "bert_runner.py": "860c8de85d859df1fc1c1e9efcac5fd541a498dc96248428cbb982f8be2e26a1",
+    "retrieval.py": "b3f377669296d522fd8c3b9bbf9b1c7441838607006995f1951453ec1489521f",
+    "experiment.py": "815441c8bdf6521f2490e2767e8a72b0f108e16f1d5680f681461d87d504c293",
+    "data_pipeline.py": "c7ac9b5f951bef8bbded403bca4dfe9cb047cad39d49528287b275ec0767c357",
+    "prediction_comparison.py": "697512fbd44d6e2eda1c4508c898da3f843e3bfc2f9b1632f5e3465b7acee842",
+    "diagnose_baseline.py": "7133e795a6f34b6a28a1c44f62262803d7cb550ee0b91ab6732f3985eb6a6e83",
+    "context_augmentation.py": "53abeb7f407485788ff97a3a9df6641a1a3584214d8778449423f2b5f514b3a5",
+    "requirements-experiment.txt": "d7d4ea76a210294654f354f8a8b7869cd0efcb05973ed67682c7faec3259483e"
+  },
+  "analysis_source_sha256": "918a091d36b99adc41e12c7b13a54ae26f30e675e0c4b6f5a6efca380b7e00d7",
+  "copied_artifact_file_count": 37,
+  "file_count": 38,
+  "byte_preservation": "All 37 copied artifacts retain the exact verified bytes. The publication adds .gitattributes, README.md, and this manifest; it does not change frozen sources, saved results, or the compact archive.",
+  "hash_notes": "files[].sha256 hashes actual published file bytes. protocol_sha256, selections_sha256, and plan_sha256 are canonical experiment-payload hashes, distinct from JSON file hashes.",
+  "compact_evidence": {
+    "path": "evidence/improvement_evidence_v2_compact.tar.gz",
+    "bytes": 828902,
+    "sha256": "0dcda0b47e147d563ada0fb6040be688668d549f3c6fa7760b52902d8145ea44",
+    "verified_archive_members": 123,
+    "included_source_files": 121,
+    "full_completion_artifact_verification_possible": false,
+    "missing_completion_artifact_count": 32,
+    "omitted_data": "All held-out prediction JSONL rows (including original baseline reference prediction rows) and complete generated augmentation rows are absent. Selected validation probabilities and small template examples remain in the compact evidence.",
+    "scope": "Suitable for reading saved metrics, provenance, tests, training history, and analysis. Rerunning the saved-score analysis requires omitted prediction files from the full evidence archive."
+  },
+  "full_evidence": {
+    "filename": "improvement_evidence_v2.tar.gz",
+    "published_here": false,
+    "retained_on_authorized_remote_server": true,
+    "bytes": 4514449,
+    "sha256": "fbe4e15b5e461e12ffe39a0b57dd6849d34290dba6765c0cd8ad756730e8ae2c",
+    "scope": "Full saved-score evidence, including omitted prediction and augmentation rows. Original raw datasets and model weights are excluded from this full archive as well."
+  },
+  "excluded_from_publication": [
+    "original raw datasets and prepared.json",
+    "model weights and checkpoint directories",
+    "full held-out prediction JSONL rows",
+    "complete generated augmentation rows",
+    "local Windows and Orca helper scripts",
+    "server connection metadata and local session receipts"
+  ],
+  "execution_layout_note": "Public results/, analysis/, and validation/ are reading-friendly aliases. The frozen code retains its original remote-container workspace paths; the compact archive preserves the original results_v2/, analysis_v2/, and root-level validation XML layout. Experiments remain remote Linux Docker only.",
+  "interpretation": "Exploratory repeated-benchmark study, not promoted over Base v1. Conditional scenario-bootstrap intervals exclude training-seed uncertainty and calibration-selection uncertainty and are not adjusted for multiple comparisons.",
+  "generated_documents_excluded_from_file_manifest": [
+    "README.md",
+    "manifest.json"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 72,
+      "sha256": "2e1fada8d2fbd9c3181ae1b8c300073970155a51570cc0f20af216f77b494925",
+      "category": "publication_byte_preservation_rule",
+      "source_archive_member": null,
+      "byte_preserved": null
+    },
+    {
+      "path": "analysis/checks.json",
+      "bytes": 12655,
+      "sha256": "cc76d261a88232c2dac551b5e3149e13fbc416e5313050b50740f321832cae98",
+      "category": "saved_independent_analysis",
+      "source_archive_member": "analysis_v2/checks.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "analysis/compactanalysis.json",
+      "bytes": 153586,
+      "sha256": "03fd4eb367c68192f47e77f1cd81a6a2c2cfa073accfc2c42f1730cdac168598",
+      "category": "saved_independent_analysis",
+      "source_archive_member": "analysis_v2/compactanalysis.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "analysis/completion.json",
+      "bytes": 344,
+      "sha256": "de43c873beee55d526e917decf9e248449d6a4f18a6bc0d5e1f41b0ebc526c9d",
+      "category": "saved_independent_analysis",
+      "source_archive_member": "analysis_v2/completion.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "evidence/improvement_evidence_v2_compact.tar.gz",
+      "bytes": 828902,
+      "sha256": "0dcda0b47e147d563ada0fb6040be688668d549f3c6fa7760b52902d8145ea44",
+      "category": "verified_compact_evidence_archive",
+      "source_archive_member": null,
+      "byte_preserved": true
+    },
+    {
+      "path": "package_improvement_evidence.sh",
+      "bytes": 24663,
+      "sha256": "e8ee5e87860dabe3b73f71ef30b87b94ad91ef1a25f6caf2cee9484b429e2f1a",
+      "category": "experiment_configuration_or_helper",
+      "source_archive_member": "package_improvement_evidence.sh",
+      "byte_preserved": true
+    },
+    {
+      "path": "plan_v2.json",
+      "bytes": 3756,
+      "sha256": "4e59a1129bd14a66bc2b7e92a1d497c282c57f027e922ebee8121be5ca8095e9",
+      "category": "experiment_configuration_or_helper",
+      "source_archive_member": "plan_v2.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/all_metrics.json",
+      "bytes": 39270,
+      "sha256": "95100ae839bfee074b25917be15b5df9fd16c91ae2e7bff6f06bca6aae90a7fb",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/all_metrics.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/completion.json",
+      "bytes": 10202,
+      "sha256": "19043f9490f6d9236ae0fc1db037d86e79e165de28918d88c2dbb2703f36c855",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/completion.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/matched_baseline_comparisons.json",
+      "bytes": 164295,
+      "sha256": "416613c9bfb48125241acfe09e5690a71d73135614be6283bdb2a99d86b6b8dd",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/matched_baseline_comparisons.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/matched_control_comparisons.json",
+      "bytes": 56287,
+      "sha256": "3e7cbfadd16c3f52a0914d11f543f220b576aa5130fcd8af709fb1f2b847cad4",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/matched_control_comparisons.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/operating_point_changes.json",
+      "bytes": 95761,
+      "sha256": "51391cf590b3afff72a565b170364195e779149e62c149a2a1b56c4dedb623b3",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/operating_point_changes.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/preflight.json",
+      "bytes": 2359,
+      "sha256": "0f1a2683b0c818876310fe8412347a0c2cbcffef5541e539ec211d22487b13a8",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/preflight.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/protocol.json",
+      "bytes": 482999,
+      "sha256": "31e03be764496b6197ad2fa17c7c04f78d8d14ed0d285505972e3b1b70458344",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/protocol.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/selections.json",
+      "bytes": 38412,
+      "sha256": "222c3ff6575c743f0f4d0159880492718f869f8b5257a1428fc68948df8c82ff",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/selections.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 28512,
+      "sha256": "b50ff44d9b5179796700153640ed19d619040ef3e18cda7cb968d07c28ed25ae",
+      "category": "saved_experiment_result",
+      "source_archive_member": "results_v2/summary.json",
+      "byte_preserved": true
+    },
+    {
+      "path": "run_training.sh",
+      "bytes": 1709,
+      "sha256": "8c4eba6358307ae90ca73dee11a98fd14ddeaa31a946ffc0ad9428c44c7a5f9c",
+      "category": "experiment_configuration_or_helper",
+      "source_archive_member": "run_training.sh",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/AGENTS.md",
+      "bytes": 1155,
+      "sha256": "dad4940655e32160d4c7231ddeb22a9b76552a83012ea4edcb9121bc9d809f33",
+      "category": "source_or_test",
+      "source_archive_member": "src/AGENTS.md",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/analyze_improvements.py",
+      "bytes": 33096,
+      "sha256": "918a091d36b99adc41e12c7b13a54ae26f30e675e0c4b6f5a6efca380b7e00d7",
+      "category": "source_or_test",
+      "source_archive_member": "src/analyze_improvements.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/bert_runner.py",
+      "bytes": 22124,
+      "sha256": "860c8de85d859df1fc1c1e9efcac5fd541a498dc96248428cbb982f8be2e26a1",
+      "category": "source_or_test",
+      "source_archive_member": "src/bert_runner.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/context_augmentation.py",
+      "bytes": 14504,
+      "sha256": "53abeb7f407485788ff97a3a9df6641a1a3584214d8778449423f2b5f514b3a5",
+      "category": "source_or_test",
+      "source_archive_member": "src/context_augmentation.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/data_pipeline.py",
+      "bytes": 16194,
+      "sha256": "c7ac9b5f951bef8bbded403bca4dfe9cb047cad39d49528287b275ec0767c357",
+      "category": "source_or_test",
+      "source_archive_member": "src/data_pipeline.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/diagnose_baseline.py",
+      "bytes": 31221,
+      "sha256": "7133e795a6f34b6a28a1c44f62262803d7cb550ee0b91ab6732f3985eb6a6e83",
+      "category": "source_or_test",
+      "source_archive_member": "src/diagnose_baseline.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/experiment.py",
+      "bytes": 32327,
+      "sha256": "815441c8bdf6521f2490e2767e8a72b0f108e16f1d5680f681461d87d504c293",
+      "category": "source_or_test",
+      "source_archive_member": "src/experiment.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/improvement_experiment.py",
+      "bytes": 38196,
+      "sha256": "23aa600054fc2ff53bf7da513aa7837c561b62eead02fda0e46e8e82fea9b804",
+      "category": "source_or_test",
+      "source_archive_member": "src/improvement_experiment.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/prediction_comparison.py",
+      "bytes": 2244,
+      "sha256": "697512fbd44d6e2eda1c4508c898da3f843e3bfc2f9b1632f5e3465b7acee842",
+      "category": "source_or_test",
+      "source_archive_member": "src/prediction_comparison.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/requirements-experiment.txt",
+      "bytes": 350,
+      "sha256": "d7d4ea76a210294654f354f8a8b7869cd0efcb05973ed67682c7faec3259483e",
+      "category": "source_or_test",
+      "source_archive_member": "src/requirements-experiment.txt",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/retrieval.py",
+      "bytes": 9672,
+      "sha256": "b3f377669296d522fd8c3b9bbf9b1c7441838607006995f1951453ec1489521f",
+      "category": "source_or_test",
+      "source_archive_member": "src/retrieval.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/tests/test_context_augmentation.py",
+      "bytes": 9889,
+      "sha256": "c0b766ddd079794df51477377b92bd09abf7cc5355c96dd068347c79fe4640bd",
+      "category": "source_or_test",
+      "source_archive_member": "src/tests/test_context_augmentation.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/tests/test_data_pipeline.py",
+      "bytes": 3724,
+      "sha256": "5ba73862122806e4d2b06c0121027e0a047bb9198fa59fd2d3010ba8e160a458",
+      "category": "source_or_test",
+      "source_archive_member": "src/tests/test_data_pipeline.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/tests/test_diagnostics.py",
+      "bytes": 10340,
+      "sha256": "35addba5adf6b373ee0cd6f81c4efaac33384a2170f880ca5c53afe257b281be",
+      "category": "source_or_test",
+      "source_archive_member": "src/tests/test_diagnostics.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/tests/test_encoding.py",
+      "bytes": 5279,
+      "sha256": "f6d3459a814d749118a2c7cd17e25e0aaa11b4ea428eaf2a2e6993cef0ef78ac",
+      "category": "source_or_test",
+      "source_archive_member": "src/tests/test_encoding.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/tests/test_improvements.py",
+      "bytes": 11365,
+      "sha256": "65137661637a2616398849261c4b605b746ceb5ce153de9ae4278be7c9f122e9",
+      "category": "source_or_test",
+      "source_archive_member": "src/tests/test_improvements.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/tests/test_prediction_comparison.py",
+      "bytes": 1542,
+      "sha256": "0473bf5ea75ae53ff8bdb85459b18b85958c5e12e860fce1de7cf6ffa547a349",
+      "category": "source_or_test",
+      "source_archive_member": "src/tests/test_prediction_comparison.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "src/tests/test_retrieval.py",
+      "bytes": 5568,
+      "sha256": "1d4e89c2438f5930831f958fe5a25146a5abc7984c920f303c81741a1757c643",
+      "category": "source_or_test",
+      "source_archive_member": "src/tests/test_retrieval.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "test_analysis_helpers.py",
+      "bytes": 4559,
+      "sha256": "00b158150ee2003ca04ffd367ef0d34123e72a132db00f09a0c8438c951b8738",
+      "category": "experiment_configuration_or_helper",
+      "source_archive_member": "test_analysis_helpers.py",
+      "byte_preserved": true
+    },
+    {
+      "path": "validation/analysis_tests.xml",
+      "bytes": 3723,
+      "sha256": "b5d6e7d426a6647a16afb9c6a5f2189a404f18d6e9f1b8522696075026236868",
+      "category": "remote_test_result",
+      "source_archive_member": "analysis_tests.xml",
+      "byte_preserved": true
+    },
+    {
+      "path": "validation/final_tests.xml",
+      "bytes": 14006,
+      "sha256": "afa43fc690c5afafb36c1e3450fb3d7729ef8404631c3e4fefd379e60b5fa680",
+      "category": "remote_test_result",
+      "source_archive_member": "final_tests.xml",
+      "byte_preserved": true
+    }
+  ]
+}

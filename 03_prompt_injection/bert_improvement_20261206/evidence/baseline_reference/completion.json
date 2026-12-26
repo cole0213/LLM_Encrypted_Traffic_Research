@@ -1,0 +1,15 @@
+{
+  "completed_utc": "2026-12-06T09:17:23.150278+00:00",
+  "protocol_sha256": "f6fe8028821c2f720d6deb9480de53850918b0ed7f0eef12ab9e13251f226d0c",
+  "selections_sha256": "00d682d6d2b48527420df4725626ab37bea75b9f5db9390cbf9520bcc8998afc",
+  "conditions": [
+    "bert_single",
+    "bert_general",
+    "bert_individual",
+    "bert_paired"
+  ],
+  "n_evaluated_models": 12,
+  "summary": "summary.json",
+  "prediction_changes": "prediction_changes.json",
+  "bootstrap": "paired_vs_individual_bootstrap.json"
+}

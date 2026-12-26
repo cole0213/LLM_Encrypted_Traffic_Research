@@ -48,6 +48,25 @@ def _num(v):
         return None
 
 
+def _answer_tokens(r, th):
+    """'길이 대조군' 에 쓸 답 토큰 수를 추론 누출 없이 돌려준다.
+
+    입력: CSV 한 행(dict), 그 행의 추론 토큰 수 th.
+    출력: 추론을 포함하지 않는 답 토큰 수(float).
+
+    answer_tokens 컬럼은 믿을 수 없다 — 캡처가 output_tokens 를 그대로 복사해 둔
+    파일이 있고, output_tokens 는 추론을 포함한다. 두 값이 같으면 오염으로 보고
+    output - thoughts 로 되돌린다. 음수는 0 으로 막는다(토큰 회계가 어긋난 행).
+    """
+    at = _num(r.get("answer_tokens"))
+    ot = _num(r.get("output_tokens"))
+    if at is not None and (ot is None or at != ot):
+        return at
+    if ot is not None:
+        return max(0.0, ot - th)
+    return 0.0
+
+
 def load(path):
     with open(path, encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
@@ -67,9 +86,16 @@ def load(path):
             "feat": {k: _num(r.get(k)) for k in PKT_FEATS},
             # 0.0 은 falsy 라 or 체인이 다음 값으로 넘어간다. Groq 의 output_tokens 는
             # 추론을 포함하므로 그게 '길이 대조군'에 섞이면 라벨을 보는 셈이 된다.
-            "alen": (_num(r.get("answer_tokens"))
-                     if _num(r.get("answer_tokens")) is not None
-                     else (_num(r.get("output_tokens")) or 0.0)),
+            #
+            # 2026-11-27: 그 누출이 실제로 일어나 있었다. 캡처 스크립트가 answer_tokens
+            # 컬럼에 output_tokens 를 그대로 써 넣어서, 검사한 CSV 6종 전수(luna250·
+            # terra250·sol250·b250_sol·f250_sol·anthropic_haiku250, 총 6,801행)에서
+            # answer_tokens == output_tokens 였다. output_tokens 는 추론을 포함하므로
+            # 길이 대조군이 사실상 라벨을 본 셈이고, arm 0 에서 순위상관 1.000 ·
+            # MAE 0.9~3.0 이 찍혔다. 이건 발견이 아니라 누출이다.
+            # 그래서 두 값이 같으면 답 토큰을 output - thoughts 로 되돌려 쓴다.
+            # (CSV 를 다시 뽑지 않고 기존 캡처를 그대로 살리기 위한 보정이다.)
+            "alen": _answer_tokens(r, th),
             "achars": _num(r.get("answer_chars")) or 0.0,
             "arm": r.get("arm") or "",
         })

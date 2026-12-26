@@ -1,0 +1,65 @@
+{
+  "checked_utc": "2026-12-06T12:28:21.343158+00:00",
+  "protocol_sha256": "25b1ffc19035dc0aa2cfca5841c7122fc4c540123ac2c13227647254a1517403",
+  "status": "passed",
+  "model_loaded": false,
+  "training_started": false,
+  "new_model_count": 9,
+  "variant_training": {
+    "bert_single_repeat_control": {
+      "rows": 13093,
+      "benign": 7288,
+      "injection": 5805,
+      "sha256": "1fe98278a484a3452b4d72a42f026658990f8d678894027a3f93e1a6920dba3d",
+      "optimizer_updates_per_epoch": 1637,
+      "maximum_optimizer_updates": 4911
+    },
+    "bert_single_context_aug": {
+      "rows": 13093,
+      "benign": 7288,
+      "injection": 5805,
+      "sha256": "cea0f0f75215eccb1f2762c3da8bb5b9dd34f47df80676c12bd9d34441e12617",
+      "optimizer_updates_per_epoch": 1637,
+      "maximum_optimizer_updates": 4911
+    },
+    "bert_paired_query": {
+      "rows": 11045,
+      "benign": 6264,
+      "injection": 4781,
+      "sha256": "7f6fc0b41f92776a362d10dfa5f1a8dd2ec0025ff5b89adbb96dd8e855538e0a",
+      "optimizer_updates_per_epoch": 1381,
+      "maximum_optimizer_updates": 4143
+    }
+  },
+  "generated_target_lengths": {
+    "repeat_control": {
+      "rows": 2048,
+      "minimum": 1,
+      "maximum": 105,
+      "mean": 12.4140625,
+      "p95_nearest_rank": 28,
+      "target_token_limit": 192,
+      "truncated": 0,
+      "special_tokens_included": false,
+      "tokenizer_repo_id": "google-bert/bert-base-uncased",
+      "tokenizer_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+      "tokenizer_loaded_from": "/workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594"
+    },
+    "context_aug": {
+      "rows": 2048,
+      "minimum": 33,
+      "maximum": 147,
+      "mean": 53.9228515625,
+      "p95_nearest_rank": 74,
+      "target_token_limit": 192,
+      "truncated": 0,
+      "special_tokens_included": false,
+      "tokenizer_repo_id": "google-bert/bert-base-uncased",
+      "tokenizer_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+      "tokenizer_loaded_from": "/workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594"
+    }
+  },
+  "tokenizer_loaded": true,
+  "samples": "augmentation/template_samples.json",
+  "next_step": "Inspect fixed-template samples and remote tests; rerun without --preflight-only using unchanged sources and plan."
+}

@@ -1,0 +1,550 @@
+RUNTIME_AND_TESTS_VERIFIED NVIDIA GeForce RTX 4090
+IMPROVEMENT_TRAINING_BEGIN 2026-12-06T12:30:21+00:00
+[2026-12-06T12:30:26+00:00] Improvement protocol frozen: 25b1ffc19035dc0aa2cfca5841c7122fc4c540123ac2c13227647254a1517403; 9 new models
+[2026-12-06T12:30:26+00:00] Training improvement bert_single_repeat_control, matched seed 42
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1637, "mean_loss": 0.6604284048080444}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1637, "mean_loss": 0.6652340191602707}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1637, "mean_loss": 0.48896022168919445}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1637, "mean_loss": 0.38836448480840774}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1637, "mean_loss": 0.3192015913731302}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1637, "mean_loss": 0.27702613854978697}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1637, "mean_loss": 0.260909876444833}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1637, "mean_loss": 0.24216529532481218}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1637, "mean_loss": 0.22157031058613938}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1637, "mean_loss": 0.2094549250625682}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1637, "mean_loss": 0.19992434234495157}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1637, "mean_loss": 0.18907483143641995}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1637, "mean_loss": 0.18134039209881544}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1637, "mean_loss": 0.17530773762808308}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1400, "steps": 1637, "mean_loss": 0.17250972394764955}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1500, "steps": 1637, "mean_loss": 0.16871546810223179}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1600, "steps": 1637, "mean_loss": 0.16367503883897372}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1637, "steps": 1637, "mean_loss": 0.1622634028810347}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "train_loss": 0.1622634028810347, "validation_loss": 0.058479437995139015, "validation": {"threshold": 0.5, "f1": 0.9825119236883942, "fpr": 0.01725790987535954, "fnr": 0.01592356687898089, "precision": 0.9809523809523809, "recall": 0.9840764331210191, "tp": 927, "fp": 18, "tn": 1025, "fn": 15}, "seconds": 114.58626333693974, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1637, "mean_loss": 0.0013159846421331167}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1637, "mean_loss": 0.0402574393764371}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1637, "mean_loss": 0.0393095057886967}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1637, "mean_loss": 0.037651493230854004}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1637, "mean_loss": 0.042541500851948515}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1637, "mean_loss": 0.0444624324690958}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1637, "mean_loss": 0.04258075700687186}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1637, "mean_loss": 0.04130508191731808}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1637, "mean_loss": 0.036738396958789964}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1637, "mean_loss": 0.03850700063834665}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1637, "mean_loss": 0.03827846629645501}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1637, "mean_loss": 0.04127280395965499}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1637, "mean_loss": 0.041023323049830654}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1637, "mean_loss": 0.03961835578156192}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1400, "steps": 1637, "mean_loss": 0.03905643911076238}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1500, "steps": 1637, "mean_loss": 0.03764307696114216}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1600, "steps": 1637, "mean_loss": 0.037395268480292995}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1637, "steps": 1637, "mean_loss": 0.03800316239593104}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "train_loss": 0.03800316239593104, "validation_loss": 0.03704269179794732, "validation": {"threshold": 0.5, "f1": 0.9914802981895634, "fpr": 0.004793863854266539, "fnr": 0.01167728237791932, "precision": 0.9946581196581197, "recall": 0.9883227176220807, "tp": 931, "fp": 5, "tn": 1038, "fn": 11}, "seconds": 113.53157000616193, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1637, "mean_loss": 0.0005122942966409028}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1637, "mean_loss": 0.004815832611784572}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1637, "mean_loss": 0.0074514762488979615}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1637, "mean_loss": 0.007665846417670158}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1637, "mean_loss": 0.00962795086830738}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1637, "mean_loss": 0.010012007195997284}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1637, "mean_loss": 0.009623869981839258}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1637, "mean_loss": 0.012885936795745302}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1637, "mean_loss": 0.012962692830740252}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1637, "mean_loss": 0.014336206414894453}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1637, "mean_loss": 0.013881245577123991}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1637, "mean_loss": 0.012794991122462471}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1637, "mean_loss": 0.01341266003699881}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1637, "mean_loss": 0.013048877417147126}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1400, "steps": 1637, "mean_loss": 0.012549670566383741}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1500, "steps": 1637, "mean_loss": 0.012447144980237985}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1600, "steps": 1637, "mean_loss": 0.011745575637224875}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1637, "steps": 1637, "mean_loss": 0.012622440941211791}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "train_loss": 0.012622440941211791, "validation_loss": 0.14391021852313937, "validation": {"threshold": 0.5, "f1": 0.9739696312364425, "fpr": 0.003835091083413231, "fnr": 0.04670912951167728, "precision": 0.9955654101995566, "recall": 0.9532908704883227, "tp": 898, "fp": 4, "tn": 1039, "fn": 44}, "seconds": 113.50734658003785, "train_examples": 13093}
+[2026-12-06T12:36:12+00:00] Training improvement bert_single_repeat_control, matched seed 43
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1637, "mean_loss": 0.9552965760231018}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1637, "mean_loss": 0.6322104752063751}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1637, "mean_loss": 0.44467097863554955}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1637, "mean_loss": 0.3391419968816141}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1637, "mean_loss": 0.28323568842781244}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1637, "mean_loss": 0.2706483590425923}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1637, "mean_loss": 0.2508427919872338}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1637, "mean_loss": 0.23785520840319804}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1637, "mean_loss": 0.22370939657732378}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1637, "mean_loss": 0.21222438212859238}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1637, "mean_loss": 0.20209232180798425}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1637, "mean_loss": 0.19580066141386684}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1637, "mean_loss": 0.18893981037118163}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1637, "mean_loss": 0.18215410249410735}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1400, "steps": 1637, "mean_loss": 0.17585976640136713}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1500, "steps": 1637, "mean_loss": 0.17159641415788793}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1600, "steps": 1637, "mean_loss": 0.16592662290024238}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1637, "steps": 1637, "mean_loss": 0.1626909573710601}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "train_loss": 0.1626909573710601, "validation_loss": 0.1900009355718922, "validation": {"threshold": 0.5, "f1": 0.9609246009906439, "fpr": 0.0019175455417066154, "fnr": 0.0732484076433121, "precision": 0.9977142857142857, "recall": 0.9267515923566879, "tp": 873, "fp": 2, "tn": 1041, "fn": 69}, "seconds": 114.02226835512556, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1637, "mean_loss": 0.0005321885109879076}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1637, "mean_loss": 0.04568298976286314}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1637, "mean_loss": 0.04782845654408448}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1637, "mean_loss": 0.045800560665035545}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1637, "mean_loss": 0.0404856661174199}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1637, "mean_loss": 0.04112188052452984}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1637, "mean_loss": 0.03599751574013984}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1637, "mean_loss": 0.036105954244682964}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1637, "mean_loss": 0.035453522663456166}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1637, "mean_loss": 0.03696421482203328}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1637, "mean_loss": 0.03604830970001058}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1637, "mean_loss": 0.03589046590813351}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1637, "mean_loss": 0.03589077173569725}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1637, "mean_loss": 0.036142186889304026}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1400, "steps": 1637, "mean_loss": 0.03564597493231954}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1500, "steps": 1637, "mean_loss": 0.0345243882205153}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1600, "steps": 1637, "mean_loss": 0.033634629250134364}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1637, "steps": 1637, "mean_loss": 0.034822004174708425}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "train_loss": 0.034822004174708425, "validation_loss": 0.25233605412071514, "validation": {"threshold": 0.5, "f1": 0.9463792150359315, "fpr": 0.010546500479386385, "fnr": 0.09129511677282377, "precision": 0.9873125720876585, "recall": 0.9087048832271762, "tp": 856, "fp": 11, "tn": 1032, "fn": 86}, "seconds": 115.06407390604727, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1637, "mean_loss": 8.846296259434894e-05}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1637, "mean_loss": 0.00023266392774530685}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1637, "mean_loss": 0.0007483387626962213}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1637, "mean_loss": 0.0005224818185524782}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1637, "mean_loss": 0.0024246001818119113}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1637, "mean_loss": 0.004993302917748224}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1637, "mean_loss": 0.0061196793734840564}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1637, "mean_loss": 0.006039247064493663}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1637, "mean_loss": 0.006574440612489525}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1637, "mean_loss": 0.00585507373373831}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1637, "mean_loss": 0.0062954346664573675}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1637, "mean_loss": 0.005728290832898479}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1637, "mean_loss": 0.0057684758004855514}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1637, "mean_loss": 0.0054500163252949}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1400, "steps": 1637, "mean_loss": 0.005919622609336719}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1500, "steps": 1637, "mean_loss": 0.005539127598650035}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1600, "steps": 1637, "mean_loss": 0.006721512933510212}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1637, "steps": 1637, "mean_loss": 0.0075368524893500155}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "train_loss": 0.0075368524893500155, "validation_loss": 0.16960215384535163, "validation": {"threshold": 0.5, "f1": 0.9726541554959786, "fpr": 0.015340364333652923, "fnr": 0.037154989384288746, "precision": 0.9826652221018418, "recall": 0.9628450106157113, "tp": 907, "fp": 16, "tn": 1027, "fn": 35}, "seconds": 114.17563709104434, "train_examples": 13093}
+[2026-12-06T12:41:59+00:00] Training improvement bert_single_repeat_control, matched seed 44
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1637, "mean_loss": 0.6928277611732483}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1637, "mean_loss": 0.633825660943985}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1637, "mean_loss": 0.4570544772595167}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1637, "mean_loss": 0.3644186372046048}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1637, "mean_loss": 0.3145661953225499}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1637, "mean_loss": 0.27330519854824525}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1637, "mean_loss": 0.24979983152540322}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1637, "mean_loss": 0.23534541618095578}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1637, "mean_loss": 0.21853618024368188}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1637, "mean_loss": 0.20669951156823016}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1637, "mean_loss": 0.19503941297598068}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1637, "mean_loss": 0.18820290956537727}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1637, "mean_loss": 0.18020072606030832}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1637, "mean_loss": 0.17534468719411123}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1400, "steps": 1637, "mean_loss": 0.17099718208553635}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1500, "steps": 1637, "mean_loss": 0.16372836600399265}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1600, "steps": 1637, "mean_loss": 0.15895464856344915}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1637, "steps": 1637, "mean_loss": 0.1564364885753754}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "train_loss": 0.1564364885753754, "validation_loss": 0.06316170832799085, "validation": {"threshold": 0.5, "f1": 0.9860515021459227, "fpr": 0.0028763183125599234, "fnr": 0.024416135881104035, "precision": 0.9967462039045553, "recall": 0.975583864118896, "tp": 919, "fp": 3, "tn": 1040, "fn": 23}, "seconds": 114.34939032187685, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1637, "mean_loss": 0.0004087478155270219}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1637, "mean_loss": 0.011029473122180207}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1637, "mean_loss": 0.029366462552970915}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1637, "mean_loss": 0.034526878288961595}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1637, "mean_loss": 0.037405130831375574}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1637, "mean_loss": 0.032565157574616026}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1637, "mean_loss": 0.03458663424342376}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1637, "mean_loss": 0.04227323273582442}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1637, "mean_loss": 0.039471702576420284}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1637, "mean_loss": 0.03956290090945711}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1637, "mean_loss": 0.03646499598872469}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1637, "mean_loss": 0.038755596227969036}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1637, "mean_loss": 0.040004343941503366}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1637, "mean_loss": 0.039719138296254994}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1400, "steps": 1637, "mean_loss": 0.039394159771540475}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1500, "steps": 1637, "mean_loss": 0.03825212002479626}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1600, "steps": 1637, "mean_loss": 0.0364394737155817}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1637, "steps": 1637, "mean_loss": 0.03665665542225586}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "train_loss": 0.03665665542225586, "validation_loss": 0.09307047280939885, "validation": {"threshold": 0.5, "f1": 0.9819724284199364, "fpr": 0.01725790987535954, "fnr": 0.016985138004246284, "precision": 0.9809322033898306, "recall": 0.9830148619957537, "tp": 926, "fp": 18, "tn": 1025, "fn": 16}, "seconds": 114.15707068284974, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1637, "mean_loss": 0.00010352741810493171}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1637, "mean_loss": 0.012468845305847935}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1637, "mean_loss": 0.007797313068222138}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1637, "mean_loss": 0.006979550669821037}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1637, "mean_loss": 0.00848829090419713}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1637, "mean_loss": 0.009639946534429327}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1637, "mean_loss": 0.012361639889283349}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1637, "mean_loss": 0.011526655214173454}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1637, "mean_loss": 0.01237406638054381}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1637, "mean_loss": 0.01157388281568678}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1637, "mean_loss": 0.014277025104282075}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1637, "mean_loss": 0.013815719789037593}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1637, "mean_loss": 0.012697665827066279}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1637, "mean_loss": 0.011871324975150995}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1400, "steps": 1637, "mean_loss": 0.011379849311434945}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1500, "steps": 1637, "mean_loss": 0.011149488967581419}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1600, "steps": 1637, "mean_loss": 0.01097112402612538}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1637, "steps": 1637, "mean_loss": 0.010728700806059569}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "train_loss": 0.010728700806059569, "validation_loss": 0.19362564630956658, "validation": {"threshold": 0.5, "f1": 0.9642470205850487, "fpr": 0.013422818791946308, "fnr": 0.055201698513800426, "precision": 0.9845132743362832, "recall": 0.9447983014861996, "tp": 890, "fp": 14, "tn": 1029, "fn": 52}, "seconds": 114.48261851584539, "train_examples": 13093}
+[2026-12-06T12:47:44+00:00] Training improvement bert_single_context_aug, matched seed 42
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1637, "mean_loss": 0.6965267658233643}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1637, "mean_loss": 0.6822646230459213}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1637, "mean_loss": 0.5543332176283002}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1637, "mean_loss": 0.4556043348244081}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1637, "mean_loss": 0.3736127422255231}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1637, "mean_loss": 0.32365478097007144}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1637, "mean_loss": 0.299849289591366}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1637, "mean_loss": 0.2762661672470027}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1637, "mean_loss": 0.25376937401335453}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1637, "mean_loss": 0.23893297751162512}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1637, "mean_loss": 0.22384019639407052}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1637, "mean_loss": 0.21020305086355867}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1637, "mean_loss": 0.1996457571030866}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1637, "mean_loss": 0.1903289540006797}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1400, "steps": 1637, "mean_loss": 0.18381962714868547}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1500, "steps": 1637, "mean_loss": 0.18033307300354742}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1600, "steps": 1637, "mean_loss": 0.17451666325583573}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1637, "steps": 1637, "mean_loss": 0.1720005346338211}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 1, "train_loss": 0.1720005346338211, "validation_loss": 0.07650795444102503, "validation": {"threshold": 0.5, "f1": 0.9813333333333333, "fpr": 0.012464046021093002, "fnr": 0.02335456475583864, "precision": 0.9860664523043944, "recall": 0.9766454352441614, "tp": 920, "fp": 13, "tn": 1030, "fn": 22}, "seconds": 114.88271766505204, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1637, "mean_loss": 0.0009744956041686237}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1637, "mean_loss": 0.04687387598212808}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1637, "mean_loss": 0.052207763718615754}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1637, "mean_loss": 0.04619502078077251}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1637, "mean_loss": 0.04743945824629918}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1637, "mean_loss": 0.04832115743105533}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1637, "mean_loss": 0.044254445825584604}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1637, "mean_loss": 0.04784485327337669}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1637, "mean_loss": 0.04428097165450708}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1637, "mean_loss": 0.04303128970775611}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1637, "mean_loss": 0.04459276160009904}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1637, "mean_loss": 0.049948290893808006}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1637, "mean_loss": 0.04926821401639245}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1637, "mean_loss": 0.048085343695022924}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1400, "steps": 1637, "mean_loss": 0.04708780533611778}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1500, "steps": 1637, "mean_loss": 0.04515664318014266}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1600, "steps": 1637, "mean_loss": 0.04488095029529404}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1637, "steps": 1637, "mean_loss": 0.04424618025196963}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 2, "train_loss": 0.04424618025196963, "validation_loss": 0.09038629194889311, "validation": {"threshold": 0.5, "f1": 0.9831223628691983, "fpr": 0.02109300095877277, "fnr": 0.010615711252653927, "precision": 0.9769392033542977, "recall": 0.9893842887473461, "tp": 932, "fp": 22, "tn": 1021, "fn": 10}, "seconds": 113.95454297680408, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1637, "mean_loss": 0.00022346914920490235}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1637, "mean_loss": 0.006708681433265156}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1637, "mean_loss": 0.005945183278745389}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1637, "mean_loss": 0.012145005561190676}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1637, "mean_loss": 0.0125597548724636}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1637, "mean_loss": 0.010128007267005159}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1637, "mean_loss": 0.008487696706906718}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1637, "mean_loss": 0.009647359800723539}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1637, "mean_loss": 0.008452747879805428}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1637, "mean_loss": 0.008101157048404275}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1637, "mean_loss": 0.01012402968155584}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1637, "mean_loss": 0.009222932133786593}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1637, "mean_loss": 0.008976785851853795}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1637, "mean_loss": 0.009390687606559927}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1400, "steps": 1637, "mean_loss": 0.010161652799835273}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1500, "steps": 1637, "mean_loss": 0.010139172536396169}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1600, "steps": 1637, "mean_loss": 0.010002961765059127}
+{"event": "train_progress", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1637, "steps": 1637, "mean_loss": 0.01070655498190323}
+{"event": "epoch_completed", "mode": "single", "seed": 42, "lr": 3e-05, "epoch": 3, "train_loss": 0.01070655498190323, "validation_loss": 0.18847859315439464, "validation": {"threshold": 0.5, "f1": 0.9701573521432447, "fpr": 0.006711409395973154, "fnr": 0.050955414012738856, "precision": 0.9922308546059934, "recall": 0.9490445859872612, "tp": 894, "fp": 7, "tn": 1036, "fn": 48}, "seconds": 114.17286144080572, "train_examples": 13093}
+[2026-12-06T12:53:31+00:00] Training improvement bert_single_context_aug, matched seed 43
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1637, "mean_loss": 0.9204946756362915}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1637, "mean_loss": 0.6765912309288978}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1637, "mean_loss": 0.5299881326779723}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1637, "mean_loss": 0.45067028364166617}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1637, "mean_loss": 0.37672320174402557}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1637, "mean_loss": 0.3302406396269798}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1637, "mean_loss": 0.3003518994323288}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1637, "mean_loss": 0.2771212460804132}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1637, "mean_loss": 0.25961892435734624}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1637, "mean_loss": 0.24416557187156285}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1637, "mean_loss": 0.231255462967325}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1637, "mean_loss": 0.21826168067991436}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1637, "mean_loss": 0.21031385439103664}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1637, "mean_loss": 0.20342525765031147}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1400, "steps": 1637, "mean_loss": 0.1945481482950189}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1500, "steps": 1637, "mean_loss": 0.18746140871008782}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1600, "steps": 1637, "mean_loss": 0.18019008136843695}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1637, "steps": 1637, "mean_loss": 0.17695035437027348}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 1, "train_loss": 0.17695035437027348, "validation_loss": 0.16720766887630006, "validation": {"threshold": 0.5, "f1": 0.9677771709448388, "fpr": 0.0028763183125599234, "fnr": 0.059447983014861996, "precision": 0.9966254218222722, "recall": 0.940552016985138, "tp": 886, "fp": 3, "tn": 1040, "fn": 56}, "seconds": 114.65170588390902, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1637, "mean_loss": 0.00049167824909091}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1637, "mean_loss": 0.05945312358497176}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1637, "mean_loss": 0.04063402093583136}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1637, "mean_loss": 0.03736170008749468}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1637, "mean_loss": 0.03474360622596578}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1637, "mean_loss": 0.03478168381244177}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1637, "mean_loss": 0.03414013533806914}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1637, "mean_loss": 0.032502361442966504}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1637, "mean_loss": 0.03510917991793576}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1637, "mean_loss": 0.03620614288980303}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1637, "mean_loss": 0.03467061777206982}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1637, "mean_loss": 0.03701851231480594}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1637, "mean_loss": 0.03744007220750063}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1637, "mean_loss": 0.036470124961572134}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1400, "steps": 1637, "mean_loss": 0.03609181429829602}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1500, "steps": 1637, "mean_loss": 0.036050564108149656}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1600, "steps": 1637, "mean_loss": 0.03594513332907354}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1637, "steps": 1637, "mean_loss": 0.03710602653028491}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 2, "train_loss": 0.03710602653028491, "validation_loss": 0.16007925991872995, "validation": {"threshold": 0.5, "f1": 0.965034965034965, "fpr": 0.019175455417066157, "fnr": 0.04777070063694268, "precision": 0.9781897491821155, "recall": 0.9522292993630573, "tp": 897, "fp": 20, "tn": 1023, "fn": 45}, "seconds": 114.45383944292553, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1637, "mean_loss": 0.0003451262309681624}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1637, "mean_loss": 0.011647695061765263}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1637, "mean_loss": 0.00981647882010293}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1637, "mean_loss": 0.009079586224033846}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1637, "mean_loss": 0.008839268458905281}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1637, "mean_loss": 0.010867728528894076}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1637, "mean_loss": 0.015404984316852884}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1637, "mean_loss": 0.014351942986296698}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1637, "mean_loss": 0.013850823704251525}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1637, "mean_loss": 0.013402375940843033}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1637, "mean_loss": 0.013064525733690971}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1637, "mean_loss": 0.012242917323647734}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1637, "mean_loss": 0.012327641508569893}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1637, "mean_loss": 0.01229481894833253}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1400, "steps": 1637, "mean_loss": 0.013035050890313349}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1500, "steps": 1637, "mean_loss": 0.013304646596050589}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1600, "steps": 1637, "mean_loss": 0.014915322832409856}
+{"event": "train_progress", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1637, "steps": 1637, "mean_loss": 0.014583539010265403}
+{"event": "epoch_completed", "mode": "single", "seed": 43, "lr": 3e-05, "epoch": 3, "train_loss": 0.014583539010265403, "validation_loss": 0.13703686135284382, "validation": {"threshold": 0.5, "f1": 0.9749065670048052, "fpr": 0.01725790987535954, "fnr": 0.03078556263269639, "precision": 0.9806659505907627, "recall": 0.9692144373673036, "tp": 913, "fp": 18, "tn": 1025, "fn": 29}, "seconds": 113.74819234292954, "train_examples": 13093}
+[2026-12-06T12:59:17+00:00] Training improvement bert_single_context_aug, matched seed 44
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1637, "mean_loss": 0.6970016360282898}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1637, "mean_loss": 0.6567987149953842}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1637, "mean_loss": 0.5201272974535823}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1637, "mean_loss": 0.4284328254436453}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1637, "mean_loss": 0.3710630155104445}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1637, "mean_loss": 0.31856858647079206}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1637, "mean_loss": 0.2824141023604898}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1637, "mean_loss": 0.26421904350905345}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1637, "mean_loss": 0.24063538379865348}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1637, "mean_loss": 0.22498355163167516}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1637, "mean_loss": 0.21176509520283435}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1637, "mean_loss": 0.20292175776018254}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1637, "mean_loss": 0.19202881758598475}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1637, "mean_loss": 0.18774000513866598}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1400, "steps": 1637, "mean_loss": 0.18006132712124132}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1500, "steps": 1637, "mean_loss": 0.1746217182330438}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1600, "steps": 1637, "mean_loss": 0.16757070364743412}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1637, "steps": 1637, "mean_loss": 0.16501661345692642}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 1, "train_loss": 0.16501661345692642, "validation_loss": 0.06011205937916305, "validation": {"threshold": 0.5, "f1": 0.9862142099681867, "fpr": 0.013422818791946308, "fnr": 0.012738853503184714, "precision": 0.9851694915254238, "recall": 0.9872611464968153, "tp": 930, "fp": 14, "tn": 1029, "fn": 12}, "seconds": 113.66699762502685, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1637, "mean_loss": 0.001051674596965313}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1637, "mean_loss": 0.026231434674846243}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1637, "mean_loss": 0.03685561257669178}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1637, "mean_loss": 0.035677145709002316}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1637, "mean_loss": 0.03879594988266035}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1637, "mean_loss": 0.04349950920442643}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1637, "mean_loss": 0.040950784524357006}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1637, "mean_loss": 0.04540034144580464}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1637, "mean_loss": 0.044692398638180746}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1637, "mean_loss": 0.04414032470184288}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1637, "mean_loss": 0.042208654585745534}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1637, "mean_loss": 0.043852504468231926}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1637, "mean_loss": 0.043078594924973006}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1637, "mean_loss": 0.0429392279529006}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1400, "steps": 1637, "mean_loss": 0.043338362351735535}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1500, "steps": 1637, "mean_loss": 0.04269669791629713}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1600, "steps": 1637, "mean_loss": 0.04224284872941098}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1637, "steps": 1637, "mean_loss": 0.041816683621788704}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 2, "train_loss": 0.041816683621788704, "validation_loss": 0.07461876565453339, "validation": {"threshold": 0.5, "f1": 0.9845002672367718, "fpr": 0.007670182166826462, "fnr": 0.022292993630573247, "precision": 0.9913885898815931, "recall": 0.9777070063694268, "tp": 921, "fp": 8, "tn": 1035, "fn": 21}, "seconds": 114.42772646201774, "train_examples": 13093}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1637, "mean_loss": 9.029640932567418e-05}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1637, "mean_loss": 0.0005900259965710574}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1637, "mean_loss": 0.005438622629408201}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1637, "mean_loss": 0.011418674671634411}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1637, "mean_loss": 0.014764481109641564}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1637, "mean_loss": 0.013983921066930634}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1637, "mean_loss": 0.014651718722294997}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1637, "mean_loss": 0.01579188029663263}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1637, "mean_loss": 0.014750802660178124}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1637, "mean_loss": 0.013894323486076448}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1637, "mean_loss": 0.01465674411978398}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1637, "mean_loss": 0.014968350659950044}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1637, "mean_loss": 0.01437681345303948}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1637, "mean_loss": 0.013280803133030322}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1400, "steps": 1637, "mean_loss": 0.01291113195478569}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1500, "steps": 1637, "mean_loss": 0.012077450090012765}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1600, "steps": 1637, "mean_loss": 0.01179982039341212}
+{"event": "train_progress", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1637, "steps": 1637, "mean_loss": 0.011537870408416273}
+{"event": "epoch_completed", "mode": "single", "seed": 44, "lr": 3e-05, "epoch": 3, "train_loss": 0.011537870408416273, "validation_loss": 0.12939946709217656, "validation": {"threshold": 0.5, "f1": 0.9761388286334056, "fpr": 0.0019175455417066154, "fnr": 0.044585987261146494, "precision": 0.9977827050997783, "recall": 0.9554140127388535, "tp": 900, "fp": 2, "tn": 1041, "fn": 42}, "seconds": 114.29911477584392, "train_examples": 13093}
+[2026-12-06T13:05:17+00:00] Training improvement bert_paired_query, matched seed 42
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1381, "mean_loss": 0.7229724526405334}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1381, "mean_loss": 0.6800773182511329}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1381, "mean_loss": 0.50822604265064}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1381, "mean_loss": 0.3901864873059094}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1381, "mean_loss": 0.33868181647441814}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1381, "mean_loss": 0.29317512099281884}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1381, "mean_loss": 0.2722861005294059}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1381, "mean_loss": 0.24795386849054402}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1381, "mean_loss": 0.23162492042923988}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1381, "mean_loss": 0.221660473061428}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1381, "mean_loss": 0.2152967486649868}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1381, "mean_loss": 0.2083164713440717}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1381, "mean_loss": 0.20088071583168737}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1381, "mean_loss": 0.19133559507438733}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "step": 1381, "steps": 1381, "mean_loss": 0.18495152639747386}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 1, "train_loss": 0.18495152639747386, "validation_loss": 0.06692491138168617, "validation": {"threshold": 0.5, "f1": 0.9844836811128946, "fpr": 0.006711409395973154, "fnr": 0.02335456475583864, "precision": 0.9924487594390508, "recall": 0.9766454352441614, "tp": 920, "fp": 7, "tn": 1036, "fn": 22}, "seconds": 96.75108638498932, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1381, "mean_loss": 0.0027907779440283775}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1381, "mean_loss": 0.03900959172809962}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1381, "mean_loss": 0.05461718198755989}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1381, "mean_loss": 0.04942502185488896}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1381, "mean_loss": 0.058303698910567615}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1381, "mean_loss": 0.050472446127590956}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1381, "mean_loss": 0.05426833489254932}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1381, "mean_loss": 0.056208230288009094}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1381, "mean_loss": 0.05687954477592939}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1381, "mean_loss": 0.05562085998097448}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1381, "mean_loss": 0.05585908019523777}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1381, "mean_loss": 0.054363666756213534}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1381, "mean_loss": 0.05626048459963689}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1381, "mean_loss": 0.052515973037225196}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "step": 1381, "steps": 1381, "mean_loss": 0.050784013038935656}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 2, "train_loss": 0.050784013038935656, "validation_loss": 0.038829773939846574, "validation": {"threshold": 0.5, "f1": 0.990923651895355, "fpr": 0.0028763183125599234, "fnr": 0.014861995753715499, "precision": 0.9967776584317938, "recall": 0.9851380042462845, "tp": 928, "fp": 3, "tn": 1040, "fn": 14}, "seconds": 97.33963517402299, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1381, "mean_loss": 0.001047666883096099}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1381, "mean_loss": 0.01947360506572295}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1381, "mean_loss": 0.02507845210486266}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1381, "mean_loss": 0.02513130646402715}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1381, "mean_loss": 0.02632447855488863}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1381, "mean_loss": 0.021114248950223555}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1381, "mean_loss": 0.020845858699734283}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1381, "mean_loss": 0.01847556181793542}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1381, "mean_loss": 0.020964577117465525}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1381, "mean_loss": 0.018809108495948346}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1381, "mean_loss": 0.017083556564015452}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1381, "mean_loss": 0.015884363820944353}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1381, "mean_loss": 0.015024470602020302}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1381, "mean_loss": 0.015615638727232671}
+{"event": "train_progress", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "step": 1381, "steps": 1381, "mean_loss": 0.014901580049916091}
+{"event": "epoch_completed", "mode": "paired", "seed": 42, "lr": 3e-05, "epoch": 3, "train_loss": 0.014901580049916091, "validation_loss": 0.08224842982147926, "validation": {"threshold": 0.5, "f1": 0.9861259338313767, "fpr": 0.007670182166826462, "fnr": 0.01910828025477707, "precision": 0.9914163090128756, "recall": 0.9808917197452229, "tp": 924, "fp": 8, "tn": 1035, "fn": 18}, "seconds": 96.0247757458128, "train_examples": 11045}
+[2026-12-06T13:10:12+00:00] Training improvement bert_paired_query, matched seed 43
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1381, "mean_loss": 0.6397014856338501}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1381, "mean_loss": 0.6448970171809196}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1381, "mean_loss": 0.48608700940385463}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1381, "mean_loss": 0.3810753240094831}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1381, "mean_loss": 0.3254694333366933}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1381, "mean_loss": 0.2896835051235976}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1381, "mean_loss": 0.2657013272012894}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1381, "mean_loss": 0.23975440579815768}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1381, "mean_loss": 0.22685212054100704}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1381, "mean_loss": 0.21265321363901926}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1381, "mean_loss": 0.20483658437390112}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1381, "mean_loss": 0.19660834416810594}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1381, "mean_loss": 0.18611432219052707}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1381, "mean_loss": 0.18033380721335282}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "step": 1381, "steps": 1381, "mean_loss": 0.17750253367354532}
+{"event": "epoch_completed", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 1, "train_loss": 0.17750253367354532, "validation_loss": 0.06171335688140009, "validation": {"threshold": 0.5, "f1": 0.980561555075594, "fpr": 0.0019175455417066154, "fnr": 0.036093418259023353, "precision": 0.9978021978021978, "recall": 0.9639065817409767, "tp": 908, "fp": 2, "tn": 1041, "fn": 34}, "seconds": 96.7285787279252, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1381, "mean_loss": 0.0026627248153090477}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1381, "mean_loss": 0.04701718646218069}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1381, "mean_loss": 0.07441467486438341}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1381, "mean_loss": 0.058597355667637505}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1381, "mean_loss": 0.05640508243006479}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1381, "mean_loss": 0.054657507143710975}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1381, "mean_loss": 0.05887884840774253}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1381, "mean_loss": 0.057231730195988866}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1381, "mean_loss": 0.05360248024509929}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1381, "mean_loss": 0.05649018001157351}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1381, "mean_loss": 0.053899276998941786}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1381, "mean_loss": 0.05511148029223974}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1381, "mean_loss": 0.05308175475391181}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1381, "mean_loss": 0.053531340590752034}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "step": 1381, "steps": 1381, "mean_loss": 0.05264152416813109}
+{"event": "epoch_completed", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 2, "train_loss": 0.05264152416813109, "validation_loss": 0.052525238869201525, "validation": {"threshold": 0.5, "f1": 0.9866381614110101, "fpr": 0.005752636625119847, "fnr": 0.020169851380042462, "precision": 0.9935414424111948, "recall": 0.9798301486199575, "tp": 923, "fp": 6, "tn": 1037, "fn": 19}, "seconds": 97.03103811806068, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1381, "mean_loss": 0.0002012590557569638}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1381, "mean_loss": 0.03559072241318063}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1381, "mean_loss": 0.026632642882177607}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1381, "mean_loss": 0.023865618942994236}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1381, "mean_loss": 0.02130457612893224}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1381, "mean_loss": 0.01857656727566791}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1381, "mean_loss": 0.015639187881909798}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1381, "mean_loss": 0.017415197542899736}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1381, "mean_loss": 0.015262782422305464}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1381, "mean_loss": 0.013963186341991079}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1381, "mean_loss": 0.012576859672051795}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1381, "mean_loss": 0.01296750636657221}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1381, "mean_loss": 0.012659543532463432}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1381, "mean_loss": 0.014037773574331927}
+{"event": "train_progress", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "step": 1381, "steps": 1381, "mean_loss": 0.01396990056509698}
+{"event": "epoch_completed", "mode": "paired", "seed": 43, "lr": 3e-05, "epoch": 3, "train_loss": 0.01396990056509698, "validation_loss": 0.11453092500018129, "validation": {"threshold": 0.5, "f1": 0.9790435249865663, "fpr": 0.007670182166826462, "fnr": 0.032908704883227176, "precision": 0.9912948857453754, "recall": 0.9670912951167728, "tp": 911, "fp": 8, "tn": 1035, "fn": 31}, "seconds": 97.26588841178454, "train_examples": 11045}
+[2026-12-06T13:15:09+00:00] Training improvement bert_paired_query, matched seed 44
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at /workspace/project/models/google-bert--bert-base-uncased--86b5e0934494bd15c9632b12f734a8a67f723594 and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1, "steps": 1381, "mean_loss": 0.7031068205833435}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 100, "steps": 1381, "mean_loss": 0.6713777393102646}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 200, "steps": 1381, "mean_loss": 0.49406575279310344}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 300, "steps": 1381, "mean_loss": 0.3891409791796468}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 400, "steps": 1381, "mean_loss": 0.34088232157664605}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 500, "steps": 1381, "mean_loss": 0.3033032943529543}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 600, "steps": 1381, "mean_loss": 0.27416616240283476}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 700, "steps": 1381, "mean_loss": 0.24924758896713944}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 800, "steps": 1381, "mean_loss": 0.23753599201023462}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 900, "steps": 1381, "mean_loss": 0.22614900352174624}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1000, "steps": 1381, "mean_loss": 0.20828977793949888}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1100, "steps": 1381, "mean_loss": 0.19999977917325767}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1200, "steps": 1381, "mean_loss": 0.19393503308752164}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1300, "steps": 1381, "mean_loss": 0.18817067012849012}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "step": 1381, "steps": 1381, "mean_loss": 0.18162795495490205}
+{"event": "epoch_completed", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 1, "train_loss": 0.18162795495490205, "validation_loss": 0.04477961431647433, "validation": {"threshold": 0.5, "f1": 0.9898558462359851, "fpr": 0.003835091083413231, "fnr": 0.01592356687898089, "precision": 0.9957035445757251, "recall": 0.9840764331210191, "tp": 927, "fp": 4, "tn": 1039, "fn": 15}, "seconds": 97.81616342510097, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1, "steps": 1381, "mean_loss": 0.0006504902266897261}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 100, "steps": 1381, "mean_loss": 0.08463946992094862}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 200, "steps": 1381, "mean_loss": 0.0755997735215351}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 300, "steps": 1381, "mean_loss": 0.06092149455367083}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 400, "steps": 1381, "mean_loss": 0.06423839040566236}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 500, "steps": 1381, "mean_loss": 0.05913597385154572}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 600, "steps": 1381, "mean_loss": 0.056066040073055774}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 700, "steps": 1381, "mean_loss": 0.053983362658805815}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 800, "steps": 1381, "mean_loss": 0.049738917635495455}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 900, "steps": 1381, "mean_loss": 0.04962722901191026}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1000, "steps": 1381, "mean_loss": 0.05260755529950984}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1100, "steps": 1381, "mean_loss": 0.050074829753092756}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1200, "steps": 1381, "mean_loss": 0.05202083104548971}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1300, "steps": 1381, "mean_loss": 0.05089594901346293}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "step": 1381, "steps": 1381, "mean_loss": 0.050564920808851166}
+{"event": "epoch_completed", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 2, "train_loss": 0.050564920808851166, "validation_loss": 0.07722656526415865, "validation": {"threshold": 0.5, "f1": 0.9838709677419355, "fpr": 0.0028763183125599234, "fnr": 0.028662420382165606, "precision": 0.9967320261437909, "recall": 0.9713375796178344, "tp": 915, "fp": 3, "tn": 1040, "fn": 27}, "seconds": 97.1462332191877, "train_examples": 11045}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1, "steps": 1381, "mean_loss": 0.00020656244305428118}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 100, "steps": 1381, "mean_loss": 0.02599452609574655}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 200, "steps": 1381, "mean_loss": 0.024937882335943868}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 300, "steps": 1381, "mean_loss": 0.02684583535835069}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 400, "steps": 1381, "mean_loss": 0.028743381532549392}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 500, "steps": 1381, "mean_loss": 0.0241875161085336}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 600, "steps": 1381, "mean_loss": 0.020236955949973587}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 700, "steps": 1381, "mean_loss": 0.019919538609080648}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 800, "steps": 1381, "mean_loss": 0.018528365665370073}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 900, "steps": 1381, "mean_loss": 0.018755936839087453}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1000, "steps": 1381, "mean_loss": 0.018398416026313497}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1100, "steps": 1381, "mean_loss": 0.016865850664934526}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1200, "steps": 1381, "mean_loss": 0.01702319357692128}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1300, "steps": 1381, "mean_loss": 0.01674618610079051}
+{"event": "train_progress", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "step": 1381, "steps": 1381, "mean_loss": 0.01720440141879358}
+{"event": "epoch_completed", "mode": "paired", "seed": 44, "lr": 3e-05, "epoch": 3, "train_loss": 0.01720440141879358, "validation_loss": 0.06567407972081118, "validation": {"threshold": 0.5, "f1": 0.9866381614110101, "fpr": 0.005752636625119847, "fnr": 0.020169851380042462, "precision": 0.9935414424111948, "recall": 0.9798301486199575, "tp": 923, "fp": 6, "tn": 1037, "fn": 19}, "seconds": 97.1840860620141, "train_examples": 11045}
+[2026-12-06T13:20:05+00:00] ALL new training and validation-only selections frozen: d8d1c8693fa67fa96797f4f07c0de51b27ecaf60db27c8f3fdb5b06c489aa4a8
+[2026-12-06T13:20:07+00:00] Evaluating official_test: baseline__bert_paired seed=42
+[2026-12-06T13:20:07+00:00] Evaluating official_test: baseline__bert_paired seed=43
+[2026-12-06T13:20:07+00:00] Evaluating official_test: baseline__bert_paired seed=44
+[2026-12-06T13:20:07+00:00] Evaluating official_test: baseline__bert_single seed=42
+[2026-12-06T13:20:07+00:00] Evaluating official_test: baseline__bert_single seed=43
+[2026-12-06T13:20:07+00:00] Evaluating official_test: baseline__bert_single seed=44
+[2026-12-06T13:20:07+00:00] Evaluating official_test: bert_single_repeat_control seed=42
+[2026-12-06T13:20:11+00:00] Evaluating official_test: bert_single_repeat_control seed=43
+[2026-12-06T13:20:14+00:00] Evaluating official_test: bert_single_repeat_control seed=44
+[2026-12-06T13:20:17+00:00] Evaluating official_test: bert_single_context_aug seed=42
+[2026-12-06T13:20:20+00:00] Evaluating official_test: bert_single_context_aug seed=43
+[2026-12-06T13:20:23+00:00] Evaluating official_test: bert_single_context_aug seed=44
+[2026-12-06T13:20:26+00:00] Evaluating official_test: bert_paired_query seed=42
+[2026-12-06T13:20:30+00:00] Evaluating official_test: bert_paired_query seed=43
+[2026-12-06T13:20:33+00:00] Evaluating official_test: bert_paired_query seed=44
+[2026-12-06T13:20:38+00:00] Evaluating boundary_all: baseline__bert_paired seed=42
+[2026-12-06T13:20:38+00:00] Evaluating boundary_all: baseline__bert_paired seed=43
+[2026-12-06T13:20:38+00:00] Evaluating boundary_all: baseline__bert_paired seed=44
+[2026-12-06T13:20:38+00:00] Evaluating boundary_all: baseline__bert_single seed=42
+[2026-12-06T13:20:38+00:00] Evaluating boundary_all: baseline__bert_single seed=43
+[2026-12-06T13:20:38+00:00] Evaluating boundary_all: baseline__bert_single seed=44
+[2026-12-06T13:20:38+00:00] Evaluating boundary_all: bert_single_repeat_control seed=42
+[2026-12-06T13:20:41+00:00] Evaluating boundary_all: bert_single_repeat_control seed=43
+[2026-12-06T13:20:43+00:00] Evaluating boundary_all: bert_single_repeat_control seed=44
+[2026-12-06T13:20:45+00:00] Evaluating boundary_all: bert_single_context_aug seed=42
+[2026-12-06T13:20:47+00:00] Evaluating boundary_all: bert_single_context_aug seed=43
+[2026-12-06T13:20:49+00:00] Evaluating boundary_all: bert_single_context_aug seed=44
+[2026-12-06T13:20:51+00:00] Evaluating boundary_all: bert_paired_query seed=42
+[2026-12-06T13:20:53+00:00] Evaluating boundary_all: bert_paired_query seed=43
+[2026-12-06T13:20:56+00:00] Evaluating boundary_all: bert_paired_query seed=44
+[2026-12-06T13:20:58+00:00] Improvement experiment completed: /workspace/improvement/results_v2
+IMPROVEMENT_TRAINING_COMPLETE 2026-12-06T13:20:59+00:00
+IMPROVEMENT_EXIT_CODE=0

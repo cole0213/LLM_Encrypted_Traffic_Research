@@ -1,0 +1,261 @@
+===== anthropic_haiku250 / high,xhigh =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1250/1250행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 472  조건 2종 high,xhigh  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    472    54.0%     1.08x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+            high   xhigh
+    high     135     101
+   xhigh     116     120
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  pkt_gap_ms           0.142
+  down_iat_mean_ms     0.118
+  down_iat_p90_ms      0.104
+  down_iat_first_ms    0.103
+  down_iat_p99_ms      0.100
+  down_iat_max_ms      0.099
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== sonnet250 / high,xhigh =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1250/1250행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 421  조건 2종 high,xhigh  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    421    54.2%     1.08x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+            high   xhigh
+    high     115      95
+   xhigh      98     113
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  pkt_gap_ms           0.147
+  down_iat_mean_ms     0.127
+  down_iat_max_ms      0.098
+  down_iat_p90_ms      0.097
+  stall_total_ms       0.096
+  down_iat_first_ms    0.096
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== anthropic_opus250 / high,xhigh =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1047/1047행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 332  조건 2종 high,xhigh  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    332    54.5%     1.09x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+            high   xhigh
+    high      87      76
+   xhigh      75      94
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  pkt_gap_ms           0.143
+  down_iat_mean_ms     0.128
+  down_iat_first_ms    0.113
+  stall_total_ms       0.112
+  down_iat_p99_ms      0.104
+  down_iat_p90_ms      0.103
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== anthropic_haiku250 / xhigh,max =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1250/1250행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 442  조건 2종 xhigh,max  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    442    71.0%     1.42x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+           xhigh     max
+   xhigh     173      63
+     max      65     141
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  down_bytes           0.155
+  down_iat_p99_ms      0.116
+  down_iat_max_ms      0.109
+  down_iat_mean_ms     0.103
+  down_iat_p90_ms      0.097
+  stall_total_ms       0.097
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== sonnet250 / xhigh,max =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1250/1250행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 408  조건 2종 xhigh,max  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    408    71.8%     1.44x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+           xhigh     max
+   xhigh     160      51
+     max      64     133
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  down_iat_mean_ms     0.130
+  down_iat_p99_ms      0.116
+  down_iat_max_ms      0.106
+  stall_total_ms       0.106
+  pkt_gap_ms           0.101
+  down_bytes           0.096
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== anthropic_opus250 / xhigh,max =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1047/1047행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 340  조건 2종 xhigh,max  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    340    65.9%     1.32x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+           xhigh     max
+   xhigh     114      55
+     max      61     110
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  down_iat_p99_ms      0.126
+  down_iat_max_ms      0.121
+  down_bytes           0.116
+  down_iat_mean_ms     0.112
+  stall_total_ms       0.105
+  down_iat_p90_ms      0.101
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== anthropic_haiku250 / medium,high =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1250/1250행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 476  조건 2종 medium,high  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    476    58.0%     1.16x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+          medium    high
+  medium     125     115
+    high      85     151
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  pkt_gap_ms           0.137
+  down_iat_mean_ms     0.127
+  down_iat_p99_ms      0.110
+  down_iat_max_ms      0.108
+  stall_total_ms       0.105
+  down_iat_p90_ms      0.098
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== sonnet250 / medium,high =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1250/1250행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 353  조건 2종 medium,high  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    353    75.4%     1.51x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+          medium    high
+  medium      91      52
+    high      35     175
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  down_bytes           0.138
+  down_iat_p90_ms      0.124
+  down_iat_p99_ms      0.124
+  down_iat_max_ms      0.114
+  down_iat_mean_ms     0.103
+  pkt_gap_ms           0.097
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.
+===== anthropic_opus250 / medium,high =====
+[wide CSV] cutoff_ms 열이 없어 전체 창(cutoff 0) 으로만 평가한다.
+
+[선별] out/qfile_anth250.json -> 1047/1047행
+
+[양자화] down_bytes, up_bytes, down_pkt_mean, down_pkt_max 를 100바이트 버킷으로 반올림했다 — 설정 문자열 에코(글자당 2B) 제거용
+
+행 325  조건 2종 medium,high  우연 50.0%
+분할: family 단위 GroupKFold(5)  분류기: RandomForest(300)
+
+  cutoff      n      정확도      우연대비     응답시작%     이미완료%
+------------------------------------------------------
+      전체    325    47.4%     0.95x    100.0%    100.0%
+
+=== 전체 창 혼동행렬 (행=실제, 열=예측) ===
+          medium    high
+  medium      70      92
+    high      79      84
+
+=== 피처 중요도 상위 6 (전체 적합, 참고치) ===
+  pkt_gap_ms           0.144
+  down_iat_mean_ms     0.127
+  down_iat_first_ms    0.111
+  stall_total_ms       0.106
+  down_iat_p90_ms      0.105
+  down_iat_p99_ms      0.101
+
+→ 작은 cutoff 의 정확도가 전체에 가까우면 조기 탐지가 성립한다.
+→ '이미완료%'가 높은 cutoff 는 조기 관측이 아니라 사실상 전체 관측이다. 같이 읽어라.

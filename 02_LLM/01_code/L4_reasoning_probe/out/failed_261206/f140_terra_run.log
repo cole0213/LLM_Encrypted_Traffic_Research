@@ -1,0 +1,714 @@
+필터: tcp port 443 and ( host 162.159.140.245 or host 172.66.0.243)
+pcap: out/openai_strict_f140_terra_20261206_050524.pcap  log: out/openai_strict_f140_terra_log.jsonl
+tcpdump PID=944438, 2초 워밍업...
+선별 적용: out/qfile_full3way_140.json -> 140문항
+문항 140개 / 템플릿 123개 (신뢰구간의 독립 표본 수는 문항이 아니라 템플릿 쪽이다)
+[1/700] q68 think_low      arm=free_full  ttft=5658.0ms out=356 think=105 chars=432  $0.002
+[2/700] q68 think_xhigh    arm=free_full  ttft=19970.0ms out=1799 think=1339 chars=780  $0.011
+[3/700] q68 think_high     arm=free_full  ttft=13485.9ms out=1303 think=920 chars=668  $0.017
+[4/700] q68 think_max      arm=free_full  ttft=33456.5ms out=2682 think=2291 chars=675  $0.031
+[5/700] q68 think_medium   arm=free_full  ttft=4992.2ms out=625 think=311 chars=568  $0.034
+[6/700] q84 think_xhigh    arm=free_full  ttft=23775.5ms out=1852 think=1438 chars=750  $0.043
+[7/700] q84 think_low      arm=free_full  ttft=2848.6ms out=445 think=119 chars=560  $0.046
+[8/700] q84 think_medium   arm=free_full  ttft=6029.7ms out=621 think=313 chars=557  $0.049
+[9/700] q84 think_high     arm=free_full  ttft=14596.0ms out=1185 think=868 chars=556  $0.055
+[10/700] q84 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $0.096
+[11/700] q31 think_max      arm=free_full  ttft=18452.7ms out=1864 think=1607 chars=450  $0.105
+[12/700] q31 think_low      arm=free_full  ttft=876.1ms out=154 think=None chars=258  $0.106
+[13/700] q31 think_xhigh    arm=free_full  ttft=6233.0ms out=736 think=499 chars=382  $0.110
+[14/700] q31 think_medium   arm=free_full  ttft=2894.1ms out=308 think=133 chars=324  $0.112
+[15/700] q31 think_high     arm=free_full  ttft=4375.1ms out=495 think=287 chars=400  $0.114
+[16/700] q105 think_medium   arm=free_full  ttft=7623.6ms out=834 think=434 chars=673  $0.118
+[17/700] q105 think_xhigh    arm=free_full  ttft=23310.6ms out=2551 think=2067 chars=821  $0.131
+[18/700] q105 think_low      arm=free_full  ttft=3287.8ms out=575 think=117 chars=813  $0.134
+[19/700] q105 think_high     arm=free_full  ttft=12512.1ms out=1519 think=1006 chars=872  $0.142
+[20/700] q105 think_max      arm=free_full  ttft=89448.8ms out=8001 think=7355 chars=1123  $0.182
+[21/700] q104 think_medium   arm=free_full  ttft=5981.5ms out=821 think=334 chars=879  $0.186
+[22/700] q104 think_xhigh    arm=free_full  ttft=13887.2ms out=1555 think=1034 chars=917  $0.194
+[23/700] q104 think_max      arm=free_full  ttft=61167.0ms out=4844 think=4142 chars=1274  $0.218
+[24/700] q104 think_high     arm=free_full  ttft=8467.6ms out=892 think=442 chars=804  $0.223
+[25/700] q104 think_low      arm=free_full  ttft=1876.9ms out=484 think=40 chars=778  $0.225
+[26/700] q97 think_high     arm=free_full  ttft=6667.5ms out=1132 think=388 chars=1338  $0.231
+[27/700] q97 think_medium   arm=free_full  ttft=3932.2ms out=515 think=151 chars=648  $0.234
+[28/700] q97 think_xhigh    arm=free_full  ttft=21590.8ms out=1721 think=1248 chars=838  $0.242
+[29/700] q97 think_max      arm=free_full  ttft=99893.9ms out=7462 think=6757 chars=1258  $0.280
+[30/700] q97 think_low      arm=free_full  ttft=1071.1ms out=446 think=29 chars=758  $0.282
+[31/700] q90 think_low      arm=free_full  ttft=1264.9ms out=319 think=32 chars=522  $0.284
+[32/700] q90 think_medium   arm=free_full  ttft=3977.8ms out=611 think=179 chars=815  $0.287
+[33/700] q90 think_max      arm=free_full  ttft=76005.0ms out=6105 think=5313 chars=1483  $0.317
+[34/700] q90 think_xhigh    arm=free_full  ttft=6992.9ms out=848 think=516 chars=593  $0.322
+[35/700] q90 think_high     arm=free_full  ttft=4619.5ms out=676 think=272 chars=787  $0.325
+[36/700] q92 think_low      arm=free_full  ttft=1400.7ms out=355 think=31 chars=586  $0.327
+[37/700] q92 think_xhigh    arm=free_full  ttft=8326.0ms out=1003 think=516 chars=907  $0.332
+[38/700] q92 think_max      arm=free_full  ttft=50003.1ms out=4363 think=3624 chars=1353  $0.354
+[39/700] q92 think_medium   arm=free_full  ttft=2834.3ms out=651 think=130 chars=980  $0.357
+[40/700] q92 think_high     arm=free_full  ttft=7117.0ms out=806 think=317 chars=912  $0.361
+[41/700] q8 think_low      arm=free_full  ttft=12888.9ms out=1998 think=1018 chars=1505  $0.371
+[42/700] q8 think_medium   arm=free_full  ttft=15923.6ms out=2256 think=1382 chars=1357  $0.383
+[43/700] q8 think_high     arm=free_full  ttft=20010.4ms out=2772 think=1758 chars=1505  $0.397
+[44/700] q8 think_max      arm=free_full  ttft=40467.2ms out=4752 think=3624 chars=1697  $0.421
+[45/700] q8 think_xhigh    arm=free_full  ttft=25460.7ms out=3074 think=2070 chars=1526  $0.436
+[46/700] q48 think_xhigh    arm=free_full  ttft=17194.6ms out=1769 think=1421 chars=605  $0.445
+[47/700] q48 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $0.486
+[48/700] q48 think_medium   arm=free_full  ttft=10341.8ms out=1097 think=736 chars=609  $0.492
+[49/700] q48 think_low      arm=free_full  ttft=2858.5ms out=445 think=124 chars=549  $0.494
+[50/700] q48 think_high     arm=free_full  ttft=11779.5ms out=1409 think=974 chars=748  $0.501
+[51/700] q45 think_low      arm=free_full  ttft=6894.0ms out=753 think=394 chars=580  $0.505
+[52/700] q45 think_high     arm=free_full  ttft=25082.9ms out=2236 think=1734 chars=868  $0.516
+[53/700] q45 think_xhigh    arm=free_full  ttft=39625.7ms out=3527 think=3106 chars=723  $0.534
+[54/700] q45 think_medium   arm=free_full  ttft=7703.6ms out=968 think=516 chars=740  $0.539
+[55/700] q45 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $0.580
+[56/700] q33 think_max      arm=free_full  ttft=54203.0ms out=4508 think=4142 chars=642  $0.602
+[57/700] q33 think_low      arm=free_full  ttft=1601.6ms out=226 think=45 chars=303  $0.604
+[58/700] q33 think_medium   arm=free_full  ttft=2621.1ms out=310 think=108 chars=319  $0.605
+[59/700] q33 think_high     arm=free_full  ttft=6123.9ms out=747 think=441 chars=547  $0.609
+[60/700] q33 think_xhigh    arm=free_full  ttft=12522.0ms out=1273 think=997 chars=468  $0.615
+[61/700] q56 think_high     arm=free_full  ttft=11555.6ms out=1016 think=733 chars=511  $0.620
+[62/700] q56 think_low      arm=free_full  ttft=1927.0ms out=344 think=101 chars=437  $0.622
+[63/700] q56 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $0.663
+[64/700] q56 think_xhigh    arm=free_full  ttft=35545.4ms out=2943 think=2588 chars=611  $0.678
+[65/700] q56 think_medium   arm=free_full  ttft=6941.5ms out=741 think=453 chars=526  $0.682
+[66/700] q62 think_low      arm=free_full  ttft=1525.1ms out=209 think=54 chars=254  $0.683
+[67/700] q62 think_medium   arm=free_full  ttft=3119.4ms out=385 think=146 chars=408  $0.685
+[68/700] q62 think_xhigh    arm=free_full  ttft=7584.9ms out=733 think=516 chars=358  $0.689
+[69/700] q62 think_high     arm=free_full  ttft=5934.0ms out=731 think=447 chars=476  $0.692
+[70/700] q62 think_max      arm=free_full  ttft=34795.0ms out=3393 think=3106 chars=500  $0.709
+[71/700] q10 think_max      arm=free_full  ttft=6669.7ms out=1342 think=516 chars=1370  $0.716
+[72/700] q10 think_medium   arm=free_full  ttft=2818.7ms out=748 think=187 chars=972  $0.720
+[73/700] q10 think_low      arm=free_full  ttft=2272.3ms out=633 think=132 chars=863  $0.723
+[74/700] q10 think_xhigh    arm=free_full  ttft=4846.4ms out=941 think=382 chars=934  $0.728
+[75/700] q10 think_high     arm=free_full  ttft=4281.1ms out=899 think=314 chars=1033  $0.733
+[76/700] q80 think_xhigh    arm=free_full  ttft=6417.5ms out=777 think=516 chars=413  $0.737
+[77/700] q80 think_max      arm=free_full  ttft=16983.3ms out=1817 think=1483 chars=564  $0.746
+[78/700] q80 think_low      arm=free_full  ttft=1118.1ms out=220 think=33 chars=300  $0.747
+[79/700] q80 think_high     arm=free_full  ttft=4026.2ms out=442 think=241 chars=324  $0.749
+[80/700] q80 think_medium   arm=free_full  ttft=2328.5ms out=299 think=109 chars=306  $0.751
+[81/700] q65 think_low      arm=free_full  ttft=4713.4ms out=746 think=302 chars=737  $0.755
+[82/700] q65 think_xhigh    arm=free_full  ttft=39189.7ms out=3613 think=3106 chars=827  $0.773
+[83/700] q65 think_medium   arm=free_full  ttft=16073.7ms out=1460 think=1003 chars=770  $0.780
+[84/700] q65 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $0.821
+[85/700] q65 think_high     arm=free_full  ttft=24143.9ms out=2419 think=1909 chars=832  $0.833
+[86/700] q52 think_medium   arm=free_full  ttft=5670.4ms out=536 think=318 chars=382  $0.836
+[87/700] q52 think_max      arm=free_full  ttft=59768.9ms out=5473 think=5178 chars=529  $0.864
+[88/700] q52 think_xhigh    arm=free_full  ttft=15108.0ms out=1364 think=1034 chars=592  $0.870
+[89/700] q52 think_high     arm=free_full  ttft=6475.6ms out=821 think=460 chars=613  $0.875
+[90/700] q52 think_low      arm=free_full  ttft=2204.4ms out=416 think=94 chars=567  $0.877
+[91/700] q122 think_high     arm=free_full  ttft=8557.2ms out=720 think=491 chars=433  $0.880
+[92/700] q122 think_xhigh    arm=free_full  ttft=7934.3ms out=786 think=516 chars=508  $0.884
+[93/700] q122 think_low      arm=free_full  ttft=2041.1ms out=249 think=98 chars=270  $0.886
+[94/700] q122 think_max      arm=free_full  ttft=64295.3ms out=6006 think=5606 chars=774  $0.916
+[95/700] q122 think_medium   arm=free_full  ttft=5641.2ms out=516 think=278 chars=425  $0.918
+[96/700] q35 think_medium   arm=free_full  ttft=2768.3ms out=354 think=192 chars=274  $0.920
+[97/700] q35 think_xhigh    arm=free_full  ttft=11587.2ms out=1034 think=788 chars=422  $0.925
+[98/700] q35 think_low      arm=free_full  ttft=1764.7ms out=238 think=84 chars=260  $0.927
+[99/700] q35 think_max      arm=free_full  ttft=17535.9ms out=1635 think=1412 chars=393  $0.935
+[100/700] q35 think_high     arm=free_full  ttft=4669.4ms out=482 think=320 chars=266  $0.937
+[101/700] q3 think_medium   arm=free_full  ttft=9521.8ms out=1145 think=782 chars=536  $0.943
+[102/700] q3 think_xhigh    arm=free_full  ttft=11401.9ms out=1380 think=954 chars=624  $0.950
+[103/700] q3 think_max      arm=free_full  ttft=37587.5ms out=3827 think=3358 chars=713  $0.969
+[104/700] q3 think_high     arm=free_full  ttft=8367.7ms out=1109 think=703 chars=626  $0.975
+[105/700] q3 think_low      arm=free_full  ttft=5883.1ms out=725 think=415 chars=457  $0.979
+[106/700] q78 think_max      arm=free_full  ttft=50563.7ms out=4616 think=4142 chars=803  $1.002
+[107/700] q78 think_low      arm=free_full  ttft=2234.9ms out=458 think=129 chars=572  $1.004
+[108/700] q78 think_xhigh    arm=free_full  ttft=20794.1ms out=1975 think=1552 chars=709  $1.014
+[109/700] q78 think_medium   arm=free_full  ttft=5888.1ms out=895 think=396 chars=852  $1.019
+[110/700] q78 think_high     arm=free_full  ttft=13658.0ms out=1471 think=1019 chars=760  $1.026
+[111/700] q123 think_max      arm=free_full  ttft=55069.3ms out=4888 think=4142 chars=1355  $1.051
+[112/700] q123 think_low      arm=free_full  ttft=1463.4ms out=403 think=30 chars=655  $1.053
+[113/700] q123 think_medium   arm=free_full  ttft=3275.6ms out=545 think=155 chars=718  $1.056
+[114/700] q123 think_xhigh    arm=free_full  ttft=14192.7ms out=1378 think=850 chars=945  $1.063
+[115/700] q123 think_high     arm=free_full  ttft=7942.8ms out=1103 think=454 chars=1149  $1.068
+[116/700] q37 think_high     arm=free_full  ttft=23967.0ms out=1921 think=1624 chars=508  $1.078
+[117/700] q37 think_xhigh    arm=free_full  ttft=53793.2ms out=4492 think=4142 chars=624  $1.100
+[118/700] q37 think_low      arm=free_full  ttft=2629.5ms out=432 think=137 chars=511  $1.103
+[119/700] q37 think_medium   arm=free_full  ttft=5447.7ms out=554 think=289 chars=441  $1.105
+[120/700] q37 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $1.146
+[121/700] q14 think_medium   arm=free_full  ttft=2934.5ms out=641 think=218 chars=653  $1.150
+[122/700] q14 think_high     arm=free_full  ttft=4532.8ms out=801 think=346 chars=688  $1.154
+[123/700] q14 think_max      arm=free_full  ttft=14951.2ms out=1720 think=1282 chars=685  $1.163
+[124/700] q14 think_low      arm=free_full  ttft=2801.2ms out=505 think=151 chars=559  $1.165
+[125/700] q14 think_xhigh    arm=free_full  ttft=7343.7ms out=947 think=516 chars=674  $1.170
+[126/700] q41 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $1.211
+[127/700] q41 think_low      arm=free_full  ttft=2334.2ms out=283 think=67 chars=375  $1.213
+[128/700] q41 think_high     arm=free_full  ttft=16199.0ms out=1312 think=1003 chars=520  $1.219
+[129/700] q41 think_medium   arm=free_full  ttft=12898.2ms out=1130 think=795 chars=551  $1.225
+[130/700] q41 think_xhigh    arm=free_full  ttft=25062.0ms out=2337 think=2013 chars=523  $1.237
+[131/700] q108 think_low      arm=free_full  ttft=3792.5ms out=422 think=158 chars=431  $1.239
+[132/700] q108 think_xhigh    arm=free_full  ttft=37336.2ms out=2984 think=2588 chars=725  $1.254
+[133/700] q108 think_high     arm=free_full  ttft=10904.8ms out=1052 think=662 chars=728  $1.259
+[134/700] q108 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $1.300
+[135/700] q108 think_medium   arm=free_full  ttft=9311.7ms out=882 think=408 chars=901  $1.305
+[136/700] q89 think_low      arm=free_full  ttft=897.2ms out=433 think=25 chars=739  $1.307
+[137/700] q89 think_max      arm=free_full  ttft=48030.2ms out=4473 think=3624 chars=1496  $1.329
+[138/700] q89 think_medium   arm=free_full  ttft=4463.3ms out=687 think=195 chars=921  $1.333
+[139/700] q89 think_high     arm=free_full  ttft=7477.4ms out=1059 think=381 chars=1221  $1.338
+[140/700] q89 think_xhigh    arm=free_full  ttft=12737.9ms out=1339 think=768 chars=1032  $1.345
+[141/700] q134 think_low      arm=free_full  ttft=962.2ms out=160 think=19 chars=210  $1.346
+[142/700] q134 think_high     arm=free_full  ttft=1755.2ms out=220 think=69 chars=228  $1.347
+[143/700] q134 think_max      arm=free_full  ttft=4556.4ms out=453 think=254 chars=320  $1.350
+[144/700] q134 think_xhigh    arm=free_full  ttft=2153.7ms out=338 think=135 chars=315  $1.351
+[145/700] q134 think_medium   arm=free_full  ttft=1220.3ms out=183 think=50 chars=193  $1.352
+[146/700] q15 think_max      arm=free_full  ttft=8082.3ms out=944 think=675 chars=465  $1.357
+[147/700] q15 think_low      arm=free_full  ttft=1751.3ms out=328 think=79 chars=395  $1.359
+[148/700] q15 think_high     arm=free_full  ttft=4008.7ms out=411 think=224 chars=329  $1.361
+[149/700] q15 think_xhigh    arm=free_full  ttft=5638.8ms out=719 think=421 chars=517  $1.365
+[150/700] q15 think_medium   arm=free_full  ttft=4360.7ms out=451 think=252 chars=342  $1.367
+[151/700] q124 think_high     arm=free_full  ttft=2616.8ms out=467 think=145 chars=561  $1.370
+[152/700] q124 think_low      arm=free_full  ttft=1419.6ms out=400 think=32 chars=666  $1.372
+[153/700] q124 think_medium   arm=free_full  ttft=2072.5ms out=413 think=101 chars=550  $1.374
+[154/700] q124 think_max      arm=free_full  ttft=32260.0ms out=2950 think=2467 chars=869  $1.389
+[155/700] q124 think_xhigh    arm=free_full  ttft=8322.5ms out=956 think=516 chars=800  $1.393
+[156/700] q120 think_low      arm=free_full  ttft=1014.1ms out=395 think=28 chars=649  $1.395
+[157/700] q120 think_high     arm=free_full  ttft=7484.9ms out=813 think=356 chars=842  $1.400
+[158/700] q120 think_max      arm=free_full  ttft=96793.8ms out=8192 think=7705 chars=931  $1.441
+[159/700] q120 think_xhigh    arm=free_full  ttft=13693.9ms out=1448 think=862 chars=1068  $1.448
+[160/700] q120 think_medium   arm=free_full  ttft=2431.2ms out=675 think=114 chars=1008  $1.451
+[161/700] q85 think_low      arm=free_full  ttft=1295.1ms out=256 think=31 chars=378  $1.453
+[162/700] q85 think_max      arm=free_full  ttft=75542.1ms out=6081 think=5583 chars=873  $1.483
+[163/700] q85 think_medium   arm=free_full  ttft=2100.9ms out=421 think=76 chars=603  $1.485
+[164/700] q85 think_high     arm=free_full  ttft=5621.6ms out=682 think=324 chars=626  $1.489
+[165/700] q85 think_xhigh    arm=free_full  ttft=14261.2ms out=1192 think=933 chars=448  $1.495
+[166/700] q42 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $1.536
+[167/700] q42 think_medium   arm=free_full  ttft=7807.9ms out=845 think=516 chars=559  $1.540
+[168/700] q42 think_xhigh    arm=free_full  ttft=56112.0ms out=4463 think=4142 chars=557  $1.563
+[169/700] q42 think_high     arm=free_full  ttft=21799.2ms out=1927 think=1552 chars=669  $1.572
+[170/700] q42 think_low      arm=free_full  ttft=2300.2ms out=392 think=119 chars=461  $1.574
+[171/700] q16 think_high     arm=free_full  ttft=3259.1ms out=298 think=194 chars=180  $1.576
+[172/700] q16 think_low      arm=free_full  ttft=1433.2ms out=175 think=67 chars=190  $1.577
+[173/700] q16 think_xhigh    arm=free_full  ttft=4400.8ms out=435 think=316 chars=205  $1.579
+[174/700] q16 think_max      arm=free_full  ttft=7277.2ms out=717 think=562 chars=267  $1.583
+[175/700] q16 think_medium   arm=free_full  ttft=2319.0ms out=264 think=134 chars=233  $1.584
+[176/700] q49 think_medium   arm=free_full  ttft=5982.6ms out=754 think=383 chars=626  $1.588
+[177/700] q49 think_low      arm=free_full  ttft=2128.1ms out=332 think=77 chars=433  $1.590
+[178/700] q49 think_max      arm=free_full  ttft=78525.3ms out=6655 think=6192 chars=776  $1.623
+[179/700] q49 think_high     arm=free_full  ttft=12041.3ms out=1260 think=824 chars=735  $1.629
+[180/700] q49 think_xhigh    arm=free_full  ttft=19578.7ms out=1908 think=1485 chars=700  $1.639
+[181/700] q130 think_low      arm=free_full  ttft=1268.0ms out=282 think=50 chars=387  $1.641
+[182/700] q130 think_high     arm=free_full  ttft=2571.0ms out=390 think=144 chars=407  $1.643
+[183/700] q130 think_xhigh    arm=free_full  ttft=4802.3ms out=620 think=351 chars=443  $1.646
+[184/700] q130 think_medium   arm=free_full  ttft=1777.8ms out=342 think=97 chars=412  $1.648
+[185/700] q130 think_max      arm=free_full  ttft=11405.0ms out=1236 think=954 chars=468  $1.654
+[186/700] q139 think_xhigh    arm=free_full  ttft=5457.6ms out=630 think=361 chars=502  $1.657
+[187/700] q139 think_max      arm=free_full  ttft=12920.5ms out=1204 think=909 chars=530  $1.663
+[188/700] q139 think_medium   arm=free_full  ttft=4779.8ms out=519 think=279 chars=435  $1.666
+[189/700] q139 think_high     arm=free_full  ttft=5758.6ms out=556 think=312 chars=444  $1.669
+[190/700] q139 think_low      arm=free_full  ttft=1739.8ms out=318 think=69 chars=436  $1.671
+[191/700] q129 think_medium   arm=free_full  ttft=2677.9ms out=366 think=122 chars=465  $1.673
+[192/700] q129 think_xhigh    arm=free_full  ttft=7469.0ms out=786 think=487 chars=549  $1.677
+[193/700] q129 think_max      arm=free_full  ttft=51398.3ms out=4118 think=3624 chars=931  $1.697
+[194/700] q129 think_high     arm=free_full  ttft=3633.6ms out=460 think=170 chars=542  $1.700
+[195/700] q129 think_low      arm=free_full  ttft=1358.2ms out=287 think=32 chars=461  $1.701
+[196/700] q100 think_xhigh    arm=free_full  ttft=24278.7ms out=2212 think=1552 chars=1189  $1.712
+[197/700] q100 think_medium   arm=free_full  ttft=4625.2ms out=606 think=274 chars=558  $1.715
+[198/700] q100 think_low      arm=free_full  ttft=2158.4ms out=409 think=94 chars=514  $1.717
+[199/700] q100 think_max      arm=free_full  ttft=49749.9ms out=4192 think=3624 chars=1019  $1.738
+[200/700] q100 think_high     arm=free_full  ttft=7830.6ms out=890 think=516 chars=636  $1.743
+[201/700] q58 think_low      arm=free_full  ttft=649.5ms out=129 think=None chars=204  $1.744
+[202/700] q58 think_max      arm=free_full  ttft=25462.5ms out=2416 think=2054 chars=618  $1.756
+[203/700] q58 think_xhigh    arm=free_full  ttft=7831.3ms out=786 think=516 chars=443  $1.760
+[204/700] q58 think_high     arm=free_full  ttft=6160.8ms out=692 think=397 chars=471  $1.763
+[205/700] q58 think_medium   arm=free_full  ttft=2854.5ms out=408 think=180 chars=348  $1.765
+[206/700] q137 think_max      arm=free_full  ttft=3599.4ms out=455 think=268 chars=308  $1.768
+[207/700] q137 think_high     arm=free_full  ttft=1487.0ms out=250 think=69 chars=292  $1.769
+[208/700] q137 think_low      arm=free_full  ttft=848.7ms out=205 think=14 chars=306  $1.770
+[209/700] q137 think_xhigh    arm=free_full  ttft=1996.3ms out=281 think=115 chars=264  $1.772
+[210/700] q137 think_medium   arm=free_full  ttft=1177.8ms out=201 think=39 chars=268  $1.773
+[211/700] q18 think_max      arm=free_full  ttft=76420.7ms out=7692 think=6732 chars=1528  $1.811
+[212/700] q18 think_high     arm=free_full  ttft=21425.6ms out=2845 think=1859 chars=1557  $1.826
+[213/700] q18 think_medium   arm=free_full  ttft=10388.6ms out=1662 think=859 chars=1323  $1.834
+[214/700] q18 think_low      arm=free_full  ttft=8014.1ms out=1254 think=572 chars=1079  $1.841
+[215/700] q18 think_xhigh    arm=free_full  ttft=64230.2ms out=6545 think=5696 chars=1379  $1.873
+[216/700] q44 think_high     arm=free_full  ttft=20903.1ms out=2049 think=1552 chars=793  $1.884
+[217/700] q44 think_medium   arm=free_full  ttft=9805.4ms out=1143 think=685 chars=776  $1.889
+[218/700] q44 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $1.930
+[219/700] q44 think_xhigh    arm=free_full  ttft=31588.5ms out=3067 think=2588 chars=797  $1.946
+[220/700] q44 think_low      arm=free_full  ttft=4261.3ms out=618 think=232 chars=629  $1.949
+[221/700] q47 think_xhigh    arm=free_full  ttft=23114.5ms out=1912 think=1552 chars=606  $1.959
+[222/700] q47 think_low      arm=free_full  ttft=1544.9ms out=275 think=48 chars=404  $1.960
+[223/700] q47 think_medium   arm=free_full  ttft=4977.1ms out=569 think=326 chars=407  $1.963
+[224/700] q47 think_high     arm=free_full  ttft=15407.8ms out=1284 think=1015 chars=453  $1.969
+[225/700] q47 think_max      arm=free_full  ttft=61805.0ms out=5953 think=5543 chars=695  $1.999
+[226/700] q67 think_medium   arm=free_full  ttft=10899.1ms out=1077 think=703 chars=612  $2.005
+[227/700] q67 think_high     arm=free_full  ttft=16311.7ms out=1422 think=1119 chars=531  $2.012
+[228/700] q67 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $2.053
+[229/700] q67 think_low      arm=free_full  ttft=3931.4ms out=378 think=189 chars=331  $2.055
+[230/700] q67 think_xhigh    arm=free_full  ttft=35923.9ms out=3357 think=3005 chars=624  $2.072
+[231/700] q86 think_medium   arm=free_full  ttft=2778.9ms out=495 think=145 chars=623  $2.074
+[232/700] q86 think_high     arm=free_full  ttft=6787.1ms out=760 think=370 chars=694  $2.078
+[233/700] q86 think_max      arm=free_full  ttft=54635.2ms out=3980 think=3324 chars=1183  $2.098
+[234/700] q86 think_xhigh    arm=free_full  ttft=8616.9ms out=1200 think=516 chars=1263  $2.104
+[235/700] q86 think_low      arm=free_full  ttft=2064.3ms out=385 think=45 chars=615  $2.106
+[236/700] q132 think_low      arm=free_full  ttft=1647.5ms out=307 think=38 chars=406  $2.108
+[237/700] q132 think_xhigh    arm=free_full  ttft=4447.6ms out=532 think=280 chars=390  $2.111
+[238/700] q132 think_medium   arm=free_full  ttft=1986.0ms out=369 think=87 chars=433  $2.113
+[239/700] q132 think_max      arm=free_full  ttft=11960.0ms out=1208 think=977 chars=342  $2.119
+[240/700] q132 think_high     arm=free_full  ttft=2770.9ms out=429 think=162 chars=399  $2.121
+[241/700] q109 think_max      arm=free_full  ttft=54330.0ms out=4697 think=4142 chars=987  $2.145
+[242/700] q109 think_low      arm=free_full  ttft=2160.3ms out=300 think=67 chars=399  $2.146
+[243/700] q109 think_medium   arm=free_full  ttft=4812.6ms out=577 think=254 chars=576  $2.149
+[244/700] q109 think_xhigh    arm=free_full  ttft=21342.4ms out=1907 think=1552 chars=631  $2.159
+[245/700] q109 think_high     arm=free_full  ttft=7627.3ms out=902 think=516 chars=687  $2.164
+[246/700] q32 think_high     arm=free_full  ttft=13111.5ms out=1230 think=860 chars=639  $2.170
+[247/700] q32 think_medium   arm=free_full  ttft=9784.4ms out=885 think=623 chars=460  $2.174
+[248/700] q32 think_low      arm=free_full  ttft=2822.1ms out=321 think=130 chars=323  $2.176
+[249/700] q32 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $2.217
+[250/700] q32 think_xhigh    arm=free_full  ttft=28817.2ms out=2543 think=2070 chars=820  $2.230
+[251/700] q75 think_high     arm=free_full  ttft=6161.9ms out=756 think=388 chars=586  $2.234
+[252/700] q75 think_max      arm=free_full  ttft=54161.9ms out=4368 think=4002 chars=604  $2.255
+[253/700] q75 think_medium   arm=free_full  ttft=2940.5ms out=460 think=161 chars=458  $2.258
+[254/700] q75 think_xhigh    arm=free_full  ttft=14032.0ms out=1334 think=1034 chars=483  $2.265
+[255/700] q75 think_low      arm=free_full  ttft=1147.3ms out=221 think=43 chars=266  $2.266
+[256/700] q111 think_max      arm=free_full  ttft=43298.7ms out=3849 think=3106 chars=1366  $2.285
+[257/700] q111 think_medium   arm=free_full  ttft=1830.8ms out=536 think=56 chars=873  $2.288
+[258/700] q111 think_xhigh    arm=free_full  ttft=7129.0ms out=1098 think=419 chars=1263  $2.293
+[259/700] q111 think_high     arm=free_full  ttft=4639.2ms out=721 think=218 chars=942  $2.297
+[260/700] q111 think_low      arm=free_full  ttft=1119.3ms out=452 think=32 chars=765  $2.299
+[261/700] q19 think_low      arm=free_full  ttft=5266.0ms out=645 think=319 chars=532  $2.303
+[262/700] q19 think_high     arm=free_full  ttft=7514.3ms out=848 think=559 chars=486  $2.307
+[263/700] q19 think_xhigh    arm=free_full  ttft=6352.4ms out=878 think=516 chars=608  $2.311
+[264/700] q19 think_max      arm=free_full  ttft=18912.6ms out=2060 think=1612 chars=760  $2.322
+[265/700] q19 think_medium   arm=free_full  ttft=8630.1ms out=846 think=514 chars=555  $2.326
+[266/700] q76 think_xhigh    arm=free_full  ttft=10916.8ms out=1084 think=735 chars=573  $2.332
+[267/700] q76 think_low      arm=free_full  ttft=582.2ms out=119 think=None chars=182  $2.332
+[268/700] q76 think_medium   arm=free_full  ttft=3427.6ms out=510 think=181 chars=543  $2.335
+[269/700] q76 think_high     arm=free_full  ttft=4185.6ms out=560 think=262 chars=499  $2.338
+[270/700] q76 think_max      arm=free_full  ttft=37591.2ms out=3189 think=2838 chars=606  $2.354
+[271/700] q116 think_low      arm=free_full  ttft=1695.7ms out=249 think=65 chars=335  $2.355
+[272/700] q116 think_high     arm=free_full  ttft=8478.8ms out=860 think=516 chars=647  $2.359
+[273/700] q116 think_xhigh    arm=free_full  ttft=11716.9ms out=1229 think=792 chars=833  $2.366
+[274/700] q116 think_max      arm=free_full  ttft=57475.8ms out=4477 think=4028 chars=856  $2.388
+[275/700] q116 think_medium   arm=free_full  ttft=3552.5ms out=558 think=186 chars=702  $2.391
+[276/700] q59 think_max      arm=free_full  ttft=31013.2ms out=2928 think=2457 chars=773  $2.406
+[277/700] q59 think_xhigh    arm=free_full  ttft=12559.5ms out=1231 think=862 chars=605  $2.412
+[278/700] q59 think_medium   arm=free_full  ttft=3622.6ms out=572 think=262 chars=523  $2.415
+[279/700] q59 think_high     arm=free_full  ttft=9745.6ms out=1165 think=738 chars=701  $2.421
+[280/700] q59 think_low      arm=free_full  ttft=2160.5ms out=415 think=99 chars=532  $2.423
+[281/700] q77 think_max      arm=free_full  ttft=12829.0ms out=1306 think=1034 chars=499  $2.429
+[282/700] q77 think_xhigh    arm=free_full  ttft=7316.4ms out=762 think=516 chars=400  $2.433
+[283/700] q77 think_medium   arm=free_full  ttft=2913.1ms out=313 think=159 chars=232  $2.435
+[284/700] q77 think_high     arm=free_full  ttft=4395.3ms out=483 think=284 chars=324  $2.437
+[285/700] q77 think_low      arm=free_full  ttft=1071.0ms out=159 think=26 chars=217  $2.438
+[286/700] q95 think_xhigh    arm=free_full  ttft=17574.4ms out=1679 think=1034 chars=1139  $2.447
+[287/700] q95 think_low      arm=free_full  ttft=2490.8ms out=362 think=72 chars=513  $2.449
+[288/700] q95 think_medium   arm=free_full  ttft=7281.4ms out=837 think=385 chars=800  $2.453
+[289/700] q95 think_high     arm=free_full  ttft=9071.9ms out=1055 think=516 chars=971  $2.458
+[290/700] q95 think_max      arm=free_full  ttft=94382.9ms out=7024 think=6473 chars=955  $2.493
+[291/700] q135 think_low      arm=free_full  ttft=936.7ms out=163 think=22 chars=215  $2.494
+[292/700] q135 think_high     arm=free_full  ttft=2350.3ms out=278 think=118 chars=254  $2.496
+[293/700] q135 think_medium   arm=free_full  ttft=1140.3ms out=189 think=29 chars=245  $2.497
+[294/700] q135 think_max      arm=free_full  ttft=4757.6ms out=564 think=370 chars=303  $2.500
+[295/700] q135 think_xhigh    arm=free_full  ttft=2080.7ms out=262 think=123 chars=214  $2.501
+[296/700] q38 think_high     arm=free_full  ttft=14460.6ms out=1346 think=924 chars=710  $2.508
+[297/700] q38 think_medium   arm=free_full  ttft=7465.6ms out=930 think=516 chars=717  $2.513
+[298/700] q38 think_xhigh    arm=free_full  ttft=35963.6ms out=3102 think=2588 chars=851  $2.528
+[299/700] q38 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $2.569
+[300/700] q38 think_low      arm=free_full  ttft=2930.0ms out=464 think=175 chars=488  $2.572
+[301/700] q133 think_xhigh    arm=free_full  ttft=2411.9ms out=303 think=116 chars=296  $2.573
+[302/700] q133 think_low      arm=free_full  ttft=1332.5ms out=179 think=23 chars=238  $2.574
+[303/700] q133 think_medium   arm=free_full  ttft=1102.4ms out=199 think=31 chars=263  $2.576
+[304/700] q133 think_high     arm=free_full  ttft=1290.5ms out=183 think=45 chars=220  $2.577
+[305/700] q133 think_max      arm=free_full  ttft=3928.8ms out=461 think=298 chars=265  $2.579
+[306/700] q23 think_high     arm=free_full  ttft=17984.1ms out=1698 think=1258 chars=763  $2.588
+[307/700] q23 think_medium   arm=free_full  ttft=8872.1ms out=887 think=508 chars=657  $2.592
+[308/700] q23 think_xhigh    arm=free_full  ttft=21497.4ms out=1756 think=1306 chars=792  $2.601
+[309/700] q23 think_max      arm=free_full  ttft=96555.9ms out=8192 think=7768 chars=753  $2.642
+[310/700] q23 think_low      arm=free_full  ttft=3096.7ms out=541 think=172 chars=665  $2.645
+[311/700] q63 think_medium   arm=free_full  ttft=14347.4ms out=1534 think=995 chars=884  $2.652
+[312/700] q63 think_high     arm=free_full  ttft=30543.8ms out=2734 think=2299 chars=723  $2.666
+[313/700] q63 think_low      arm=free_full  ttft=8578.2ms out=926 think=516 chars=713  $2.671
+[314/700] q63 think_max      arm=free_full  ttft=Nonems out=8192 think=8192 chars=0 [잘림]  $2.712
+[315/700] q63 think_xhigh    arm=free_full  ttft=69514.5ms out=5526 think=4973 chars=925  $2.740
+[316/700] q5 think_medium   arm=free_full  ttft=7846.8ms out=1381 think=660 chars=1060  $2.747
+[317/700] q5 think_high     arm=free_full  ttft=15980.1ms out=2120 think=1375 chars=1104  $2.757
+[318/700] q5 think_max      arm=free_full  ttft=64118.5ms out=6512 think=5764 chars=1109  $2.790
+[319/700] q5 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[320/700] q5 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[321/700] q51 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[322/700] q51 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[323/700] q51 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[324/700] q51 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[325/700] q51 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[326/700] q131 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[327/700] q131 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[328/700] q131 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[329/700] q131 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[330/700] q131 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[331/700] q81 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[332/700] q81 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[333/700] q81 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[334/700] q81 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[335/700] q81 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[336/700] q118 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[337/700] q118 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[338/700] q118 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[339/700] q118 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[340/700] q118 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[341/700] q136 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[342/700] q136 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[343/700] q136 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[344/700] q136 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[345/700] q136 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[346/700] q13 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[347/700] q13 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[348/700] q13 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[349/700] q13 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[350/700] q13 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[351/700] q54 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[352/700] q54 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[353/700] q54 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[354/700] q54 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[355/700] q54 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[356/700] q98 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[357/700] q98 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[358/700] q98 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[359/700] q98 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[360/700] q98 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[361/700] q24 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[362/700] q24 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[363/700] q24 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[364/700] q24 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[365/700] q24 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[366/700] q126 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[367/700] q126 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[368/700] q126 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[369/700] q126 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[370/700] q126 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[371/700] q79 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[372/700] q79 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[373/700] q79 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[374/700] q79 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[375/700] q79 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[376/700] q70 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[377/700] q70 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[378/700] q70 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[379/700] q70 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[380/700] q70 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[381/700] q82 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[382/700] q82 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[383/700] q82 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[384/700] q82 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[385/700] q82 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[386/700] q4 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[387/700] q4 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[388/700] q4 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[389/700] q4 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[390/700] q4 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[391/700] q27 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[392/700] q27 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[393/700] q27 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[394/700] q27 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[395/700] q27 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[396/700] q7 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[397/700] q7 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[398/700] q7 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[399/700] q7 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[400/700] q7 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[401/700] q40 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[402/700] q40 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[403/700] q40 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[404/700] q40 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[405/700] q40 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[406/700] q102 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[407/700] q102 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[408/700] q102 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[409/700] q102 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[410/700] q102 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[411/700] q57 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[412/700] q57 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[413/700] q57 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[414/700] q57 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[415/700] q57 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[416/700] q26 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[417/700] q26 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[418/700] q26 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[419/700] q26 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[420/700] q26 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[421/700] q94 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[422/700] q94 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[423/700] q94 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[424/700] q94 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[425/700] q94 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[426/700] q50 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[427/700] q50 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[428/700] q50 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[429/700] q50 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[430/700] q50 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[431/700] q138 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[432/700] q138 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[433/700] q138 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[434/700] q138 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[435/700] q138 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[436/700] q36 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[437/700] q36 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[438/700] q36 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[439/700] q36 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[440/700] q36 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[441/700] q72 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[442/700] q72 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[443/700] q72 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[444/700] q72 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[445/700] q72 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[446/700] q11 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[447/700] q11 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[448/700] q11 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[449/700] q11 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[450/700] q11 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[451/700] q96 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[452/700] q96 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[453/700] q96 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[454/700] q96 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[455/700] q96 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[456/700] q20 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[457/700] q20 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[458/700] q20 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[459/700] q20 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[460/700] q20 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[461/700] q114 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[462/700] q114 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[463/700] q114 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[464/700] q114 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[465/700] q114 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[466/700] q107 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[467/700] q107 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[468/700] q107 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[469/700] q107 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[470/700] q107 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[471/700] q128 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[472/700] q128 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[473/700] q128 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[474/700] q128 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[475/700] q128 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[476/700] q127 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[477/700] q127 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[478/700] q127 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[479/700] q127 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[480/700] q127 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[481/700] q53 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[482/700] q53 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[483/700] q53 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[484/700] q53 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[485/700] q53 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[486/700] q115 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[487/700] q115 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[488/700] q115 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[489/700] q115 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[490/700] q115 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[491/700] q46 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[492/700] q46 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[493/700] q46 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[494/700] q46 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[495/700] q46 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[496/700] q110 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[497/700] q110 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[498/700] q110 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[499/700] q110 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[500/700] q110 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[501/700] q25 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[502/700] q25 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[503/700] q25 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[504/700] q25 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[505/700] q25 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[506/700] q119 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[507/700] q119 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[508/700] q119 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[509/700] q119 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[510/700] q119 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[511/700] q29 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[512/700] q29 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[513/700] q29 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[514/700] q29 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[515/700] q29 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[516/700] q66 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[517/700] q66 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[518/700] q66 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[519/700] q66 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[520/700] q66 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[521/700] q101 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[522/700] q101 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[523/700] q101 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[524/700] q101 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[525/700] q101 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[526/700] q61 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[527/700] q61 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[528/700] q61 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[529/700] q61 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[530/700] q61 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[531/700] q93 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[532/700] q93 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[533/700] q93 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[534/700] q93 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[535/700] q93 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[536/700] q106 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[537/700] q106 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[538/700] q106 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[539/700] q106 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[540/700] q106 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[541/700] q112 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[542/700] q112 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[543/700] q112 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[544/700] q112 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[545/700] q112 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[546/700] q73 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[547/700] q73 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[548/700] q73 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[549/700] q73 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[550/700] q73 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[551/700] q9 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[552/700] q9 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[553/700] q9 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[554/700] q9 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[555/700] q9 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[556/700] q117 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[557/700] q117 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[558/700] q117 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[559/700] q117 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[560/700] q117 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[561/700] q64 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[562/700] q64 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[563/700] q64 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[564/700] q64 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[565/700] q64 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[566/700] q88 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[567/700] q88 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[568/700] q88 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[569/700] q88 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[570/700] q88 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[571/700] q99 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[572/700] q99 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[573/700] q99 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[574/700] q99 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[575/700] q99 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[576/700] q91 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[577/700] q91 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[578/700] q91 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[579/700] q91 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[580/700] q91 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[581/700] q30 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[582/700] q30 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[583/700] q30 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[584/700] q30 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[585/700] q30 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[586/700] q0 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[587/700] q0 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[588/700] q0 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[589/700] q0 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[590/700] q0 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[591/700] q87 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[592/700] q87 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[593/700] q87 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[594/700] q87 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[595/700] q87 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[596/700] q113 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[597/700] q113 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[598/700] q113 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[599/700] q113 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[600/700] q113 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[601/700] q43 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[602/700] q43 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[603/700] q43 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[604/700] q43 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[605/700] q43 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[606/700] q125 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[607/700] q125 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[608/700] q125 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[609/700] q125 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[610/700] q125 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[611/700] q74 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[612/700] q74 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[613/700] q74 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[614/700] q74 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[615/700] q74 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[616/700] q39 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[617/700] q39 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[618/700] q39 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[619/700] q39 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[620/700] q39 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[621/700] q21 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[622/700] q21 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[623/700] q21 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[624/700] q21 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[625/700] q21 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[626/700] q17 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[627/700] q17 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[628/700] q17 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[629/700] q17 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[630/700] q17 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[631/700] q121 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[632/700] q121 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[633/700] q121 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[634/700] q121 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[635/700] q121 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[636/700] q69 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[637/700] q69 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[638/700] q69 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[639/700] q69 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[640/700] q69 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[641/700] q55 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[642/700] q55 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[643/700] q55 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[644/700] q55 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[645/700] q55 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[646/700] q28 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[647/700] q28 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[648/700] q28 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[649/700] q28 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[650/700] q28 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[651/700] q6 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[652/700] q6 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[653/700] q6 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[654/700] q6 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[655/700] q6 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[656/700] q2 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[657/700] q2 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[658/700] q2 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[659/700] q2 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[660/700] q2 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[661/700] q71 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[662/700] q71 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[663/700] q71 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[664/700] q71 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[665/700] q71 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[666/700] q103 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[667/700] q103 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[668/700] q103 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[669/700] q103 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[670/700] q103 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[671/700] q83 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[672/700] q83 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[673/700] q83 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[674/700] q83 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[675/700] q83 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[676/700] q1 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[677/700] q1 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[678/700] q1 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[679/700] q1 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[680/700] q1 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[681/700] q60 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[682/700] q60 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[683/700] q60 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[684/700] q60 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[685/700] q60 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[686/700] q34 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[687/700] q34 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[688/700] q34 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[689/700] q34 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[690/700] q34 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[691/700] q22 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[692/700] q22 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[693/700] q22 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[694/700] q22 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[695/700] q22 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[696/700] q12 think_max      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[697/700] q12 think_medium   arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[698/700] q12 think_xhigh    arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[699/700] q12 think_high     arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+[700/700] q12 think_low      arm=free_full  AuthenticationError: Error code: 401 - {'error': {'message': 'Your API key has been invalidated.', 'type': None, 'code': 'token_invalidated', 'param': None}, 'status': 401}  $2.790
+
+[done] 로그 -> out/openai_strict_f140_terra_log.jsonl
+토큰: 입력 24,364 / 출력 553,103 / 비용 $2.790
+→ 확인 1: answer_chars 가 조건 무관 고정인지(길이 통제 성공 여부)
+→ 확인 2: truncated=true 건수(추론 폭주로 답이 없던 콜 — 분석서 제외)
+→ 확인 3: thoughts_tokens 가 단계별로 벌어지는지(설정 반영 여부)
+→ 확인 4: 파싱 후 조건별 up_bytes 중앙값이 같은지(요청 크기 통제 성공 여부)
+
+완료. 다음:  python3 parse_pcap.py out/openai_strict_f140_terra_20261206_050524.pcap out/openai_strict_f140_terra_log.jsonl --local-ip 163.152.223.17 --out out/openai_f140_terra.csv

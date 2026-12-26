@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "completed_utc": "2026-12-06T13:22:07.745064+00:00",
+  "exit_code": 0,
+  "compactanalysis_sha256": "03fd4eb367c68192f47e77f1cd81a6a2c2cfa073accfc2c42f1730cdac168598",
+  "checks_sha256": "cc76d261a88232c2dac551b5e3149e13fbc416e5313050b50740f321832cae98",
+  "saved_score_only": true,
+  "input_files_unchanged": true
+}

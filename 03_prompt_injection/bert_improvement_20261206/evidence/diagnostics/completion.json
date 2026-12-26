@@ -1,0 +1,8 @@
+{
+  "completed_utc": "2026-12-06T12:12:22.587205+00:00",
+  "status": "complete",
+  "n_models": 12,
+  "thresholds_frozen_sha256": "9a16ea5398c99a7b9cd8c48337abdb158e5008f9ec83223d78e0b83235e921c2",
+  "diagnostics_sha256": "4ca20410550056410cca2e542c3b55f6b0418073f0b9f1984496b24574a7c1b5",
+  "baseline_inputs_unchanged": true
+}

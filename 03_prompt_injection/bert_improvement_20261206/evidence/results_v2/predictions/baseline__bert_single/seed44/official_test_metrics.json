@@ -1,0 +1,52 @@
+{
+  "condition": "baseline__bert_single",
+  "seed": 44,
+  "dataset": "official_test",
+  "selections_sha256": "d8d1c8693fa67fa96797f4f07c0de51b27ecaf60db27c8f3fdb5b06c489aa4a8",
+  "thresholds": {
+    "fixed_0_5": 0.5,
+    "validation_fpr_0_05": 0.0021095501724630594
+  },
+  "metrics": {
+    "fixed_0_5": {
+      "n": 2101,
+      "tp": 967,
+      "fp": 5,
+      "tn": 1045,
+      "fn": 84,
+      "threshold": 0.5,
+      "accuracy": 0.9576392194193242,
+      "precision": 0.9948559670781894,
+      "recall": 0.9200761179828735,
+      "fpr": 0.004761904761904762,
+      "fnr": 0.07992388201712655,
+      "f1": 0.9560059317844785,
+      "balanced_accuracy": 0.9576571066104844,
+      "auroc": 0.9952100040777591,
+      "average_precision": 0.995070171809987,
+      "positive_prevalence": 0.5002379819133745
+    },
+    "validation_fpr_0_05": {
+      "n": 2101,
+      "tp": 1027,
+      "fp": 58,
+      "tn": 992,
+      "fn": 24,
+      "threshold": 0.0021095501724630594,
+      "accuracy": 0.9609709662065683,
+      "precision": 0.9465437788018434,
+      "recall": 0.9771646051379639,
+      "fpr": 0.05523809523809524,
+      "fnr": 0.022835394862036156,
+      "f1": 0.9616104868913857,
+      "balanced_accuracy": 0.9609632549499343,
+      "auroc": 0.9952100040777591,
+      "average_precision": 0.995070171809987,
+      "positive_prevalence": 0.5002379819133745
+    }
+  },
+  "saved_baseline_source": {
+    "path": "/workspace/project/results_bert_base/predictions/bert_single/seed44/official_test.jsonl",
+    "sha256": "30f2b050311a22a692e60f0a201e8155dab56c1ab731c6e14e31086fdf4896f9"
+  }
+}

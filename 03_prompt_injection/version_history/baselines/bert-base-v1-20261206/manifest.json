@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "bert-base-v1-20261206",
+  "path_base": "baselines/bert-base-v1-20261206/",
+  "path_convention": "Each files[].path is relative to path_base in the repository.",
+  "scope": "First completed BERT Base comparison and contemporaneous presentation/report content, frozen before follow-up improvements. The public report copy has only inherited orphan-comment and person metadata removed.",
+  "source_commit": "767cccb53081d7928e3b3b1f8b1aaad22047f24e",
+  "source_branch": "experiment/bert-base-comparison",
+  "source_archive_sha256": "7c7f959edbba58926946f8cfd122eb2e90fa1ea653c3277a2927eb74b389c0f9",
+  "baseline_completed_utc": "2026-12-06T09:17:23.150278+00:00",
+  "protocol_sha256": "f6fe8028821c2f720d6deb9480de53850918b0ed7f0eef12ab9e13251f226d0c",
+  "selections_sha256": "00d682d6d2b48527420df4725626ab37bea75b9f5db9390cbf9520bcc8998afc",
+  "model": {
+    "repo_id": "google-bert/bert-base-uncased",
+    "revision": "86b5e0934494bd15c9632b12f734a8a67f723594"
+  },
+  "n_evaluated_models": 12,
+  "conditions": [
+    "bert_single",
+    "bert_general",
+    "bert_individual",
+    "bert_paired"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "snapshot_file_count": 14,
+  "byte_preservation": "The presentation and all 12 result files retain exact original snapshot bytes. The public DOCX copy differs only by removal of five inherited person/orphan-comment parts and their relationships/content-type entries; all other 30 ZIP-part contents retain exact original bytes. Its source and public hashes are recorded separately.",
+  "team_metadata_status": "Not supplied: the presentation retains missing-information text and the report retains editable placeholders.",
+  "hash_notes": "files[].sha256 hashes exact published file bytes. The report original_source_sha256 hashes the separately preserved, unmodified source DOCX. protocol_sha256 and selections_sha256 are canonical experiment-payload hashes recorded in completion.json.",
+  "files": [
+    {
+      "path": "artifacts/bert-base-v1-presentation.pptx",
+      "bytes": 54014,
+      "sha256": "9f5379b2daa297eea85d5af2896204ea7fd7119998d399936de6549a308832d4"
+    },
+    {
+      "path": "artifacts/bert-base-v1-report.docx",
+      "bytes": 129600,
+      "sha256": "1145b13da0b9c3554876de6e9fa509bfde04444142dad3f5f5781e86d883142b",
+      "original_source_bytes": 136090,
+      "original_source_sha256": "ad981403ec212a1c6d4b83a8008f30d9ca653d6730e16f632a1b93595dc0880f",
+      "publication_transform": "Remove inherited person metadata and seven unanchored template comments; report content and layout parts are unchanged."
+    },
+    {
+      "path": "results/all_metrics.json",
+      "bytes": 15942,
+      "sha256": "7594b7457b3e1ec1812aedd62038c4c591a19044369ff8a9a727ab0d9718dc55"
+    },
+    {
+      "path": "results/completion.json",
+      "bytes": 503,
+      "sha256": "71db865870a38e3f66c90011787f1829e71dadec56307fb25a5e2c658b1e43b9"
+    },
+    {
+      "path": "results/data_manifest.json",
+      "bytes": 3743,
+      "sha256": "bb70003d1442f81e3318d0bda9bd07e520ee53da3e8902a8a9dddb0e2cd14a93"
+    },
+    {
+      "path": "results/model_manifest.json",
+      "bytes": 393,
+      "sha256": "850179acf337634f05b0e1406b282557c47c974a13cccc3555cb3a8a5b508060"
+    },
+    {
+      "path": "results/paired_vs_individual_bootstrap.json",
+      "bytes": 636,
+      "sha256": "a1c1f1771db537e43b35eeab21d2637f0e469dfeb06e35266f2364a12fe7ea33"
+    },
+    {
+      "path": "results/prediction_changes.json",
+      "bytes": 96356,
+      "sha256": "e0a7630c5a353815697be6baf1d8e0727d98ba074fda9326254a2c7a733e7a65"
+    },
+    {
+      "path": "results/protocol.json",
+      "bytes": 6402,
+      "sha256": "86fc3e27b88f13ce4732a805a7a66cea5f18ee8cb5fb0f9e15171c8ed73bb557"
+    },
+    {
+      "path": "results/runtime.json",
+      "bytes": 134,
+      "sha256": "f67d8cd68667f13c3e4330e278e40deaa8b7e8425ad92ebc2641b6bac20e1b6f"
+    },
+    {
+      "path": "results/selections.json",
+      "bytes": 14311,
+      "sha256": "409deaad243e609c644d9e32cdfd7a989845e8b88c34982c5046d6baa934c374"
+    },
+    {
+      "path": "results/source_provenance.json",
+      "bytes": 194,
+      "sha256": "4b4c18b8b7f24e68344832fb5694739d060979c0a84cddb264741ae0f39de2f6"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 9903,
+      "sha256": "82285c27bb3c0a62e58ca9921b41ed9338bdf0b0fa1336d699213d3ba797edae"
+    },
+    {
+      "path": "results/validation.xml",
+      "bytes": 3187,
+      "sha256": "7f878479fefe65605fa3885092a34f5bff485d5433c30db5449e6b8d6143147e"
+    }
+  ],
+  "privacy_sanitization": {
+    "artifact": "artifacts/bert-base-v1-report.docx",
+    "original_source_preserved_locally": true,
+    "inherited_orphan_comment_count": 7,
+    "removed_zip_parts": [
+      "word/comments.xml",
+      "word/commentsExtended.xml",
+      "word/commentsExtensible.xml",
+      "word/commentsIds.xml",
+      "word/people.xml"
+    ],
+    "modified_zip_parts": [
+      "word/_rels/document.xml.rels",
+      "[Content_Types].xml"
+    ],
+    "unchanged_zip_part_count": 30,
+    "unchanged_zip_part_content_bytes": true,
+    "remaining_email_occurrences": 0,
+    "remaining_comment_anchor_count": 0,
+    "remaining_person_or_comment_relationships_and_content_type_overrides": 0,
+    "scope": "Metadata-only public copy sanitation; no changes to document, footnotes, endnotes, images, styles, or other retained part contents."
+  }
+}
