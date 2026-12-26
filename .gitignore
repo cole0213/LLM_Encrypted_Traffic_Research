@@ -65,3 +65,6 @@ vendor/
 *.bak_err
 # 연장 전 백업본. 원본만 추적한다.
 *.bak_until1224
+
+# 발표자료는 OneDrive 02_PPT 가 정본이다. 생성 스크립트(make_deck.py)만 추적한다.
+02_LLM/01_code/L4_reasoning_probe/out/*.pptx
