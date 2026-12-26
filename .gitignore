@@ -63,3 +63,5 @@ vendor/
 *.bak_pi3
 *.bak_lock
 *.bak_err
+# 연장 전 백업본. 원본만 추적한다.
+*.bak_until1224

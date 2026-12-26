@@ -24,6 +24,9 @@
 set -u
 cd /root/02_SGS/02_LLM/01_code/L4_reasoning_probe
 
+# 수집 마지막 날(UTC). 이 날짜까지 찍고 멈춘다. 2026-12-21 에 7일 고정에서 바꿨다.
+END_DATE=20261224
+
 TAG="rq3o_$(date -u +%Y%m%d)"
 LOGF=out/rq3_openai_daily.log
 DONE=out/rq3_openai_7days.done
@@ -69,7 +72,7 @@ fi
 
 DAYS=$(ls out/openai_strict_rq3o_*_log.jsonl 2>/dev/null | wc -l)
 say "  누적 ${DAYS}일치"
-if [ "$DAYS" -ge 7 ]; then
+if [ "$(date -u +%Y%m%d)" -ge "$END_DATE" ]; then
   touch "$DONE"
-  say "  7일치 완료 — 이후 실행은 건너뛴다. 분석을 돌릴 것"
+  say "  $END_DATE 도달 — 수집 종료(${DAYS}일치). 이후 실행은 건너뛴다. 분석을 돌릴 것"
 fi

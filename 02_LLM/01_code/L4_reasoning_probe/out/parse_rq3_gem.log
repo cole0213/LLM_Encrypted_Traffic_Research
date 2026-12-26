@@ -1,0 +1,199 @@
+[시작] 20261214  pcap=gem_strict_rq3_20261214_20261214_055432.pcap  로그=gem_strict_rq3_20261214_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 420개
+pcap 읽는 중...
+패킷 29964개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   140      411.8       415.1       15085.0      713.0
+think_high  140     5288.4      5481.3       26435.0        720
+think_medium 140     4296.1      4316.9       21477.5        615
+
+[out] out/gem_rq3_20261214.csv  (420행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261214 rc=0  421줄 -> out/gem_rq3_20261214.csv
+[시작] 20261215  pcap=gem_strict_rq3_20261215_20261215_090001.pcap  로그=gem_strict_rq3_20261215_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 332개
+pcap 읽는 중...
+패킷 32851개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   113      773.0       898.7         16098        653
+think_high  112     5645.4      6128.7       27266.0      687.0
+think_medium 107     4458.8      4900.7         22601        605
+
+[out] out/gem_rq3_20261215.csv  (332행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261215 rc=0  333줄 -> out/gem_rq3_20261215.csv
+[시작] 20261216  pcap=gem_strict_rq3_20261216_20261216_102932.pcap  로그=gem_strict_rq3_20261216_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 291개
+pcap 읽는 중...
+패킷 32745개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   102     1949.2      2560.8       14794.5      646.0
+think_high   97     7628.5      8188.8         27574        698
+think_medium  92     6403.1      7291.0       21591.0      591.0
+
+[out] out/gem_rq3_20261216.csv  (291행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261216 rc=0  292줄 -> out/gem_rq3_20261216.csv
+[시작] 20261217  pcap=gem_strict_rq3_20261217_20261217_090001.pcap  로그=gem_strict_rq3_20261217_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 338개
+pcap 읽는 중...
+패킷 32603개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   116      718.5       943.0       16118.5      674.5
+think_high  108     6168.2      7170.5       27658.5        671
+think_medium 114     4739.9      5769.8       22911.0      589.0
+
+[out] out/gem_rq3_20261217.csv  (338행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261217 rc=0  339줄 -> out/gem_rq3_20261217.csv
+[시작] 20261218  pcap=gem_strict_rq3_20261218_20261218_090001.pcap  로그=gem_strict_rq3_20261218_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 332개
+pcap 읽는 중...
+패킷 33432개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   112      707.1       940.5       15316.0      673.0
+think_high  109     6271.7      7325.9         26846        663
+think_medium 111     5315.2      6383.2         21929        594
+
+[out] out/gem_rq3_20261218.csv  (332행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261218 rc=0  333줄 -> out/gem_rq3_20261218.csv
+[시작] 20261219  pcap=gem_strict_rq3_20261219_20261219_090001.pcap  로그=gem_strict_rq3_20261219_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 303개
+pcap 읽는 중...
+패킷 34798개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   104      626.5       692.2       14907.5      677.0
+think_high   98     3955.1      5983.8       27955.0        667
+think_medium 101     3099.9      4471.1         23394        603
+
+[out] out/gem_rq3_20261219.csv  (303행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261219 rc=0  304줄 -> out/gem_rq3_20261219.csv
+[시작] 20261220  pcap=gem_strict_rq3_20261220_20261220_090001.pcap  로그=gem_strict_rq3_20261220_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 418개
+pcap 읽는 중...
+패킷 31056개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   139      770.8       819.4         15030        687
+think_high  139     5871.2      6209.5         26201        698
+think_medium 140     4473.0      4887.9       21360.0      598.5
+
+[out] out/gem_rq3_20261220.csv  (418행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261220 rc=0  419줄 -> out/gem_rq3_20261220.csv
+[시작] 20261221  pcap=gem_strict_rq3_20261221_20261221_090001.pcap  로그=gem_strict_rq3_20261221_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 340개
+pcap 읽는 중...
+패킷 33022개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   117      724.6       822.6         16263        694
+think_high  109     4773.9      7442.4         27543        652
+think_medium 114     4381.6      5929.0       22425.5      590.5
+
+[out] out/gem_rq3_20261221.csv  (340행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261221 rc=0  341줄 -> out/gem_rq3_20261221.csv
+[시작] 20261222  pcap=gem_strict_rq3_20261222_20261222_090001.pcap  로그=gem_strict_rq3_20261222_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 277개
+pcap 읽는 중...
+패킷 34943개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   101      643.4       791.5         16244        719
+think_high   85     4093.6      7458.9         27812        690
+think_medium  91     3769.6      6077.7         22847        578
+
+[out] out/gem_rq3_20261222.csv  (277행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261222 rc=0  278줄 -> out/gem_rq3_20261222.csv
+[시작] 20261223  pcap=gem_strict_rq3_20261223_20261223_090001.pcap  로그=gem_strict_rq3_20261223_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 305개
+pcap 읽는 중...
+패킷 34114개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   104      637.4       789.8       16488.0      667.0
+think_high  101     4165.2      7040.8         28095      705.5
+think_medium 100     3582.3      5401.8       23609.0        576
+
+[out] out/gem_rq3_20261223.csv  (305행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261223 rc=0  306줄 -> out/gem_rq3_20261223.csv
+[시작] 20261224  pcap=gem_strict_rq3_20261224_20261224_090001.pcap  로그=gem_strict_rq3_20261224_log.jsonl
+/usr/local/lib/python3.10/dist-packages/scapy/layers/tls/crypto/groups.py:25: CryptographyDeprecationWarning: Diffie-Hellman over finite fields (FFDH) is deprecated and support will be removed in a future release. Use a more modern key exchange algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dh import DHParameterNumbers
+local IP = 163.152.223.17  (override)
+요청 333개
+pcap 읽는 중...
+패킷 33770개
+
+=== 조건별 패킷 간격(pkt_gap_ms) vs 앱(ttft) ===
+condition     n  pkt_gap중앙  app_ttft중앙  down_bytes중앙 answer_tok
+think_low   114      708.6       879.5       16237.0      690.0
+think_high  106     5328.3      7164.8       27222.0      711.5
+think_medium 113     4858.7      5731.0         22589        592
+
+[out] out/gem_rq3_20261224.csv  (333행)
+→ think_high의 pkt_gap이  얕은 조건보다 크면 = 패킷 레벨서도 추론 신호 확인!
+→ answer_tok 이 조건 간 동일하면 = 출력 길이 통제가 토큰 수준에서 성립.
+[종료] 20261224 rc=0  334줄 -> out/gem_rq3_20261224.csv
+[전체완료] 2026-12-26 05:57:50 UTC

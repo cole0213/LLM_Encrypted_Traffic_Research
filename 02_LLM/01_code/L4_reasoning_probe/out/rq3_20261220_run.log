@@ -1,0 +1,490 @@
+필터: tcp port 443 and ( host 172.217.112.4 or host 172.217.113.4 or host 172.217.114.4 or host 172.217.115.4 or host 172.217.116.4 or host 172.217.117.4 or host 172.217.118.4 or host 172.217.119.4)
+pcap: out/gem_strict_rq3_20261220_20261220_090001.pcap  log: out/gem_strict_rq3_20261220_log.jsonl
+tcpdump PID=151569, 2초 워밍업...
+선별 적용: out/qfile_full3way_140.json -> 140문항
+문항 140개 / 템플릿 123개 (신뢰구간의 독립 표본 수는 문항이 아니라 템플릿 쪽이다)
+조건: think_low, think_medium, think_high  패딩(공백수): {'think_low': 3, 'think_medium': 0, 'think_high': 2}
+Direct use of automatic function calling (AFC) in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream. Similarly, direct use of AFC in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message.
+[1/420] q38 think_low  arm=free_full  ttft=1033.4ms out_tok=833 think=None chars=1421
+[2/420] q38 think_medium arm=free_full  ttft=5337.4ms out_tok=791 think=1764 chars=1261
+[3/420] q38 think_high arm=free_full  ttft=10173.4ms out_tok=1071 think=3327 chars=1721
+[4/420] q22 think_medium arm=free_full  ttft=3733.9ms out_tok=643 think=1244 chars=1096
+[5/420] q22 think_high arm=free_full  ttft=8548.3ms out_tok=631 think=2607 chars=1118
+[6/420] q22 think_low  arm=free_full  ttft=708.7ms out_tok=549 think=None chars=878
+[7/420] q35 think_low  arm=free_full  ttft=1005.4ms out_tok=562 think=None chars=883
+[8/420] q35 think_high arm=free_full  ttft=4188.9ms out_tok=602 think=1178 chars=1023
+[9/420] q35 think_medium arm=free_full  ttft=2933.2ms out_tok=585 think=924 chars=936
+[10/420] q135 think_high arm=free_full  ttft=4570.6ms out_tok=437 think=1501 chars=730
+[11/420] q135 think_medium arm=free_full  ttft=4173.6ms out_tok=495 think=1376 chars=893
+[12/420] q135 think_low  arm=free_full  ttft=1131.6ms out_tok=1025 think=None chars=1700
+[13/420] q98 think_low  arm=free_full  ttft=649.2ms out_tok=779 think=None chars=1375
+[14/420] q98 think_high arm=free_full  ttft=5892.2ms out_tok=756 think=1433 chars=1302
+[15/420] q98 think_medium arm=free_full  ttft=3790.3ms out_tok=794 think=929 chars=1343
+[16/420] q7 think_high arm=free_full  ttft=20124.9ms out_tok=368 think=8844 chars=558
+[17/420] q7 think_low  arm=free_full  ttft=1010.5ms out_tok=1193 think=None chars=2032
+[18/420] q7 think_medium arm=free_full  ttft=10044.5ms out_tok=347 think=3791 chars=582
+[19/420] q39 think_low  arm=free_full  ttft=1194.4ms out_tok=537 think=None chars=894
+[20/420] q39 think_high arm=free_full  ttft=5148.0ms out_tok=619 think=1455 chars=1050
+[21/420] q39 think_medium arm=free_full  ttft=5478.2ms out_tok=624 think=1303 chars=1055
+[22/420] q114 think_high arm=free_full  ttft=8615.9ms out_tok=1175 think=1946 chars=2109
+[23/420] q114 think_medium arm=free_full  ttft=5604.3ms out_tok=949 think=1438 chars=1637
+[24/420] q114 think_low  arm=free_full  ttft=5057.2ms out_tok=863 think=1259 chars=1563
+[25/420] q133 think_low  arm=free_full  ttft=757.1ms out_tok=476 think=None chars=783
+[26/420] q133 think_medium arm=free_full  ttft=2896.9ms out_tok=491 think=999 chars=835
+[27/420] q133 think_high arm=free_full  ttft=3094.3ms out_tok=446 think=980 chars=738
+[28/420] q120 think_low  arm=free_full  ttft=908.1ms out_tok=1090 think=None chars=1922
+[29/420] q120 think_medium arm=free_full  ttft=5076.7ms out_tok=843 think=995 chars=1490
+[30/420] q120 think_high arm=free_full  ttft=6322.3ms out_tok=1018 think=1682 chars=1758
+[31/420] q70 think_low  arm=free_full  ttft=1125.7ms out_tok=914 think=None chars=1505
+[32/420] q70 think_high arm=free_full  ttft=6206.4ms out_tok=706 think=1564 chars=1145
+[33/420] q70 think_medium arm=free_full  ttft=3349.0ms out_tok=508 think=847 chars=842
+[34/420] q126 think_high arm=free_full  ttft=5699.6ms out_tok=719 think=1412 chars=1286
+[35/420] q126 think_low  arm=free_full  ttft=512.4ms out_tok=483 think=None chars=878
+[36/420] q126 think_medium arm=free_full  ttft=3687.0ms out_tok=610 think=902 chars=1083
+[37/420] q64 think_medium arm=free_full  ttft=4124.4ms out_tok=408 think=1148 chars=688
+[38/420] q64 think_high arm=free_full  ttft=4070.4ms out_tok=458 think=1281 chars=761
+[39/420] q64 think_low  arm=free_full  ttft=1195.1ms out_tok=364 think=None chars=611
+[40/420] q42 think_low  arm=free_full  ttft=1171.0ms out_tok=379 think=None chars=644
+[41/420] q42 think_high arm=free_full  ttft=4242.9ms out_tok=459 think=1199 chars=773
+[42/420] q42 think_medium arm=free_full  ttft=2869.7ms out_tok=365 think=642 chars=621
+[43/420] q17 think_medium arm=free_full  ttft=16891.1ms out_tok=651 think=7233 chars=1120
+[44/420] q17 think_low  arm=free_full  ttft=1028.9ms out_tok=1213 think=None chars=1968
+[45/420] q17 think_high arm=free_full  ttft=22754.3ms out_tok=126 think=9092 chars=373
+[46/420] q113 think_low  arm=free_full  ttft=1138.0ms out_tok=1057 think=None chars=1908
+[47/420] q113 think_high arm=free_full  ttft=5341.0ms out_tok=950 think=1330 chars=1648
+[48/420] q113 think_medium arm=free_full  ttft=4356.9ms out_tok=910 think=1093 chars=1598
+[49/420] q125 think_low  arm=free_full  ttft=646.3ms out_tok=625 think=None chars=1152
+[50/420] q125 think_medium arm=free_full  ttft=3680.8ms out_tok=660 think=781 chars=1243
+[51/420] q125 think_high arm=free_full  ttft=4810.0ms out_tok=732 think=1244 chars=1406
+[52/420] q19 think_low  arm=free_full  ttft=1450.0ms out_tok=688 think=None chars=1062
+[53/420] q19 think_high arm=free_full  ttft=6276.3ms out_tok=435 think=2735 chars=706
+[54/420] q19 think_medium arm=free_full  ttft=4885.0ms out_tok=482 think=1910 chars=781
+[55/420] q123 think_medium arm=free_full  ttft=3851.7ms out_tok=811 think=969 chars=1415
+[56/420] q123 think_low  arm=free_full  ttft=3580.0ms out_tok=661 think=777 chars=1174
+[57/420] q123 think_high arm=free_full  ttft=4981.6ms out_tok=856 think=1306 chars=1496
+[58/420] q100 think_high arm=free_full  ttft=5339.3ms out_tok=676 think=1424 chars=1198
+      재시도 1/3 (ServerError) — 8초 대기
+[59/420] q100 think_low  arm=free_full  ttft=3016.1ms out_tok=580 think=626 chars=1032
+[60/420] q100 think_medium arm=free_full  ttft=4750.9ms out_tok=762 think=1387 chars=1376
+[61/420] q0 think_high arm=free_full  ttft=9059.6ms out_tok=691 think=4024 chars=1158
+[62/420] q0 think_low  arm=free_full  ttft=446.7ms out_tok=348 think=None chars=596
+[63/420] q0 think_medium arm=free_full  ttft=5888.6ms out_tok=413 think=2203 chars=724
+[64/420] q21 think_low  arm=free_full  ttft=427.8ms out_tok=1684 think=None chars=2588
+[65/420] q21 think_medium arm=free_full  ttft=9076.4ms out_tok=708 think=3634 chars=1279
+[66/420] q21 think_high arm=free_full  ttft=22050.1ms out_tok=362 think=8850 chars=635
+[67/420] q72 think_low  arm=free_full  ttft=907.7ms out_tok=525 think=None chars=898
+[68/420] q72 think_high arm=free_full  ttft=6523.2ms out_tok=786 think=1994 chars=1311
+[69/420] q72 think_medium arm=free_full  ttft=6565.6ms out_tok=634 think=1705 chars=1075
+[70/420] q55 think_high arm=free_full  ttft=4039.4ms out_tok=483 think=1120 chars=773
+[71/420] q55 think_low  arm=free_full  ttft=756.5ms out_tok=417 think=None chars=630
+[72/420] q55 think_medium arm=free_full  ttft=3784.0ms out_tok=543 think=993 chars=898
+[73/420] q46 think_low  arm=free_full  ttft=621.9ms out_tok=474 think=None chars=801
+[74/420] q46 think_medium arm=free_full  ttft=4893.4ms out_tok=468 think=1557 chars=805
+[75/420] q46 think_high arm=free_full  ttft=4450.7ms out_tok=523 think=1516 chars=870
+[76/420] q124 think_medium arm=free_full  ttft=3404.4ms out_tok=615 think=1057 chars=1145
+[77/420] q124 think_low  arm=free_full  ttft=679.4ms out_tok=736 think=None chars=1344
+[78/420] q124 think_high arm=free_full  ttft=3762.7ms out_tok=763 think=1150 chars=1368
+[79/420] q136 think_high arm=free_full  ttft=2998.9ms out_tok=670 think=1264 chars=1071
+[80/420] q136 think_low  arm=free_full  ttft=676.4ms out_tok=698 think=None chars=1095
+[81/420] q136 think_medium arm=free_full  ttft=3750.7ms out_tok=631 think=1283 chars=1018
+[82/420] q130 think_medium arm=free_full  ttft=5863.6ms out_tok=709 think=1753 chars=1201
+[83/420] q130 think_high arm=free_full  ttft=7221.1ms out_tok=815 think=2476 chars=1471
+[84/420] q130 think_low  arm=free_full  ttft=1082.1ms out_tok=921 think=None chars=1662
+[85/420] q13 think_high arm=free_full  ttft=15655.3ms out_tok=423 think=5909 chars=749
+[86/420] q13 think_low  arm=free_full  ttft=2400.4ms out_tok=602 think=None chars=1028
+[87/420] q13 think_medium arm=free_full  ttft=7848.3ms out_tok=470 think=2428 chars=764
+[88/420] q129 think_high arm=free_full  ttft=6780.1ms out_tok=812 think=1091 chars=1454
+[89/420] q129 think_medium arm=free_full  ttft=6598.1ms out_tok=679 think=1093 chars=1256
+[90/420] q129 think_low  arm=free_full  ttft=1996.3ms out_tok=581 think=None chars=1079
+[91/420] q12 think_low  arm=free_full  ttft=2257.0ms out_tok=546 think=None chars=979
+[92/420] q12 think_high arm=free_full  ttft=5561.5ms out_tok=639 think=1391 chars=1090
+[93/420] q12 think_medium arm=free_full  ttft=2044.9ms out_tok=425 think=524 chars=770
+[94/420] q110 think_medium arm=free_full  ttft=4471.0ms out_tok=955 think=1031 chars=1727
+[95/420] q110 think_low  arm=free_full  ttft=4973.1ms out_tok=985 think=939 chars=1814
+[96/420] q110 think_high arm=free_full  ttft=6617.3ms out_tok=957 think=1332 chars=1748
+[97/420] q99 think_low  arm=free_full  ttft=693.1ms out_tok=937 think=None chars=1684
+[98/420] q99 think_medium arm=free_full  ttft=4890.7ms out_tok=860 think=1295 chars=1514
+[99/420] q99 think_high arm=free_full  ttft=5582.1ms out_tok=1048 think=1358 chars=1844
+[100/420] q86 think_low  arm=free_full  ttft=770.5ms out_tok=865 think=None chars=1575
+[101/420] q86 think_medium arm=free_full  ttft=4479.7ms out_tok=900 think=1158 chars=1557
+[102/420] q86 think_high arm=free_full  ttft=6916.5ms out_tok=936 think=1785 chars=1641
+[103/420] q11 think_low  arm=free_full  ttft=700.4ms out_tok=564 think=None chars=916
+[104/420] q11 think_high arm=free_full  ttft=9876.5ms out_tok=526 think=4979 chars=904
+[105/420] q11 think_medium arm=free_full  ttft=4893.7ms out_tok=548 think=2320 chars=882
+[106/420] q121 think_low  arm=free_full  ttft=692.7ms out_tok=1007 think=None chars=1824
+[107/420] q121 think_high arm=free_full  ttft=4610.3ms out_tok=886 think=1263 chars=1548
+[108/420] q121 think_medium arm=free_full  ttft=3351.4ms out_tok=802 think=858 chars=1404
+[109/420] q28 think_medium arm=free_full  ttft=2769.8ms out_tok=479 think=919 chars=800
+[110/420] q28 think_low  arm=free_full  ttft=625.7ms out_tok=388 think=None chars=663
+[111/420] q28 think_high arm=free_full  ttft=4012.1ms out_tok=480 think=1395 chars=832
+[112/420] q137 think_low  arm=free_full  ttft=745.5ms out_tok=484 think=None chars=803
+[113/420] q137 think_high arm=free_full  ttft=3023.5ms out_tok=531 think=1112 chars=836
+[114/420] q137 think_medium arm=free_full  ttft=2234.2ms out_tok=476 think=834 chars=762
+[115/420] q67 think_low  arm=free_full  ttft=725.8ms out_tok=629 think=None chars=1018
+[116/420] q67 think_high arm=free_full  ttft=5425.5ms out_tok=790 think=1579 chars=1223
+[117/420] q67 think_medium arm=free_full  ttft=5308.6ms out_tok=506 think=1357 chars=820
+[118/420] q80 think_low  arm=free_full  ttft=1339.5ms out_tok=545 think=None chars=852
+[119/420] q80 think_medium arm=free_full  ttft=4167.8ms out_tok=552 think=912 chars=845
+[120/420] q80 think_high arm=free_full  ttft=4279.7ms out_tok=553 think=1053 chars=890
+[121/420] q85 think_high arm=free_full  ttft=8462.9ms out_tok=864 think=1702 chars=1492
+[122/420] q85 think_medium arm=free_full  ttft=6572.8ms out_tok=790 think=1529 chars=1366
+[123/420] q85 think_low  arm=free_full  ttft=1770.8ms out_tok=687 think=None chars=1163
+[124/420] q56 think_high arm=free_full  ttft=5873.3ms out_tok=624 think=1479 chars=1093
+[125/420] q56 think_medium arm=free_full  ttft=4784.3ms out_tok=530 think=1286 chars=928
+[126/420] q56 think_low  arm=free_full  ttft=918.7ms out_tok=604 think=None chars=1056
+[127/420] q20 think_low  arm=free_full  ttft=834.9ms out_tok=1983 think=None chars=3155
+[128/420] q20 think_medium arm=free_full  ttft=16858.8ms out_tok=958 think=6702 chars=1598
+[129/420] q20 think_high arm=free_full  ttft=14543.6ms out_tok=1090 think=5579 chars=1713
+[130/420] q107 think_low  arm=free_full  ttft=692.7ms out_tok=987 think=None chars=1747
+[131/420] q107 think_high arm=free_full  ttft=5853.9ms out_tok=723 think=1257 chars=1279
+[132/420] q107 think_medium arm=free_full  ttft=3352.9ms out_tok=597 think=834 chars=1086
+[133/420] q74 think_low  arm=free_full  ttft=622.7ms out_tok=554 think=None chars=957
+[134/420] q74 think_medium arm=free_full  ttft=4892.9ms out_tok=507 think=1541 chars=901
+[135/420] q74 think_high arm=free_full  ttft=5190.0ms out_tok=613 think=1704 chars=1104
+[136/420] q108 think_low  arm=free_full  ttft=635.1ms out_tok=855 think=None chars=1500
+[137/420] q108 think_high arm=free_full  ttft=4056.3ms out_tok=676 think=1189 chars=1168
+[138/420] q108 think_medium arm=free_full  ttft=3092.7ms out_tok=747 think=886 chars=1322
+[139/420] q31 think_high arm=free_full  ttft=2819.0ms out_tok=557 think=945 chars=938
+[140/420] q31 think_low  arm=free_full  ttft=650.5ms out_tok=303 think=None chars=555
+[141/420] q31 think_medium arm=free_full  ttft=2934.5ms out_tok=417 think=919 chars=722
+[142/420] q47 think_medium arm=free_full  ttft=4305.8ms out_tok=496 think=1063 chars=844
+[143/420] q47 think_low  arm=free_full  ttft=640.1ms out_tok=433 think=None chars=727
+[144/420] q47 think_high arm=free_full  ttft=3468.7ms out_tok=457 think=1085 chars=768
+[145/420] q59 think_medium arm=free_full  ttft=3242.5ms out_tok=594 think=1126 chars=955
+[146/420] q59 think_low  arm=free_full  ttft=621.9ms out_tok=720 think=None chars=1247
+[147/420] q59 think_high arm=free_full  ttft=4642.6ms out_tok=668 think=1949 chars=1125
+[148/420] q119 think_low  arm=free_full  ttft=1576.8ms out_tok=669 think=None chars=1181
+[149/420] q119 think_high arm=free_full  ttft=5136.4ms out_tok=790 think=1114 chars=1366
+[150/420] q119 think_medium arm=free_full  ttft=4455.6ms out_tok=647 think=732 chars=1184
+[151/420] q53 think_high arm=free_full  ttft=4988.8ms out_tok=716 think=1785 chars=1166
+[152/420] q53 think_medium arm=free_full  ttft=3983.9ms out_tok=766 think=1167 chars=1267
+[153/420] q53 think_low  arm=free_full  ttft=1602.0ms out_tok=1011 think=None chars=1635
+[154/420] q15 think_high arm=free_full  ttft=6050.7ms out_tok=773 think=1963 chars=1240
+[155/420] q15 think_medium arm=free_full  ttft=5204.2ms out_tok=584 think=1634 chars=963
+[156/420] q15 think_low  arm=free_full  ttft=1628.5ms out_tok=2153 think=None chars=3533
+[157/420] q102 think_medium arm=free_full  ttft=5736.9ms out_tok=983 think=1322 chars=1747
+[158/420] q102 think_low  arm=free_full  ttft=1416.2ms out_tok=888 think=None chars=1585
+[159/420] q102 think_high arm=free_full  ttft=7840.0ms out_tok=951 think=1671 chars=1649
+[160/420] q128 think_low  arm=free_full  ttft=2023.0ms out_tok=731 think=None chars=1233
+[161/420] q128 think_high arm=free_full  ttft=6163.1ms out_tok=921 think=1635 chars=1546
+[162/420] q128 think_medium arm=free_full  ttft=3387.1ms out_tok=596 think=823 chars=1021
+[163/420] q45 think_high arm=free_full  ttft=6868.1ms out_tok=520 think=2170 chars=923
+[164/420] q45 think_low  arm=free_full  ttft=782.5ms out_tok=432 think=None chars=706
+[165/420] q45 think_medium arm=free_full  ttft=5115.7ms out_tok=490 think=1476 chars=845
+[166/420] q71 think_medium arm=free_full  ttft=7976.0ms out_tok=968 think=3466 chars=1759
+[167/420] q71 think_high arm=free_full  ttft=7773.4ms out_tok=1136 think=3385 chars=2021
+[168/420] q71 think_low  arm=free_full  ttft=692.0ms out_tok=998 think=None chars=1712
+[169/420] q77 think_low  arm=free_full  ttft=643.0ms out_tok=307 think=None chars=540
+[170/420] q77 think_medium arm=free_full  ttft=2684.4ms out_tok=396 think=850 chars=669
+[171/420] q77 think_high arm=free_full  ttft=3569.1ms out_tok=416 think=1141 chars=711
+[172/420] q117 think_high arm=free_full  ttft=4731.9ms out_tok=766 think=1267 chars=1363
+[173/420] q117 think_low  arm=free_full  ttft=771.3ms out_tok=794 think=None chars=1445
+[174/420] q117 think_medium arm=free_full  ttft=3479.7ms out_tok=707 think=992 chars=1221
+[175/420] q95 think_low  arm=free_full  ttft=5677.9ms out_tok=668 think=1486 chars=1141
+[176/420] q95 think_high arm=free_full  ttft=8083.7ms out_tok=701 think=2358 chars=1179
+[177/420] q95 think_medium arm=free_full  ttft=6566.6ms out_tok=788 think=1913 chars=1337
+[178/420] q78 think_low  arm=free_full  ttft=762.3ms out_tok=805 think=None chars=1328
+[179/420] q78 think_high arm=free_full  ttft=7792.7ms out_tok=698 think=2606 chars=1192
+[180/420] q78 think_medium arm=free_full  ttft=4034.5ms out_tok=674 think=1398 chars=1213
+[181/420] q76 think_high arm=free_full  ttft=3843.2ms out_tok=467 think=1162 chars=775
+[182/420] q76 think_medium arm=free_full  ttft=3550.1ms out_tok=502 think=957 chars=824
+[183/420] q76 think_low  arm=free_full  ttft=674.2ms out_tok=364 think=None chars=599
+[184/420] q40 think_high arm=free_full  ttft=7560.2ms out_tok=734 think=2530 chars=1260
+[185/420] q40 think_medium arm=free_full  ttft=5058.4ms out_tok=552 think=1685 chars=945
+[186/420] q40 think_low  arm=free_full  ttft=699.5ms out_tok=488 think=None chars=838
+[187/420] q63 think_high arm=free_full  ttft=9192.6ms out_tok=783 think=2768 chars=1336
+[188/420] q63 think_low  arm=free_full  ttft=1233.4ms out_tok=619 think=None chars=1053
+[189/420] q63 think_medium arm=free_full  ttft=9110.0ms out_tok=684 think=2084 chars=1170
+[190/420] q8 think_low  arm=free_full  ttft=3640.7ms out_tok=1373 think=None chars=2138
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[191/420] q8 think_high arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[192/420] q8 think_medium arm=free_full  ttft=15257.3ms out_tok=529 think=5559 chars=864
+[193/420] q84 think_high arm=free_full  ttft=25598.7ms out_tok=853 think=1652 chars=1546
+[194/420] q84 think_low  arm=free_full  ttft=8009.4ms out_tok=853 think=None chars=1494
+      재시도 1/3 (ServerError) — 8초 대기
+[195/420] q84 think_medium arm=free_full  ttft=4878.1ms out_tok=613 think=944 chars=1091
+[196/420] q101 think_medium arm=free_full  ttft=6241.4ms out_tok=654 think=846 chars=1084
+[197/420] q101 think_high arm=free_full  ttft=4341.2ms out_tok=656 think=1095 chars=1112
+[198/420] q101 think_low  arm=free_full  ttft=2921.3ms out_tok=766 think=None chars=1269
+[199/420] q91 think_high arm=free_full  ttft=4778.9ms out_tok=665 think=1141 chars=1224
+[200/420] q91 think_low  arm=free_full  ttft=6837.3ms out_tok=905 think=None chars=1656
+[201/420] q91 think_medium arm=free_full  ttft=3943.0ms out_tok=555 think=1043 chars=1034
+[202/420] q57 think_low  arm=free_full  ttft=17458.5ms out_tok=759 think=None chars=1273
+[203/420] q57 think_medium arm=free_full  ttft=14931.0ms out_tok=632 think=1461 chars=1067
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[204/420] q57 think_high arm=free_full  ttft=16250.7ms out_tok=814 think=2190 chars=1417
+[205/420] q52 think_medium arm=free_full  ttft=4636.5ms out_tok=482 think=1305 chars=840
+      재시도 1/3 (ServerError) — 8초 대기
+[206/420] q52 think_high arm=free_full  ttft=6533.4ms out_tok=574 think=1717 chars=953
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[207/420] q52 think_low  arm=free_full  ttft=28963.4ms out_tok=531 think=None chars=907
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[208/420] q37 think_high arm=free_full  ttft=7019.9ms out_tok=645 think=1740 chars=1166
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[209/420] q37 think_medium arm=free_full  ttft=11476.0ms out_tok=509 think=2061 chars=888
+      재시도 1/3 (ServerError) — 8초 대기
+[210/420] q37 think_low  arm=free_full  ttft=819.4ms out_tok=582 think=None chars=1045
+[211/420] q112 think_high arm=free_full  ttft=7136.9ms out_tok=1143 think=1369 chars=2035
+      재시도 1/3 (ServerError) — 8초 대기
+[212/420] q112 think_medium arm=free_full  ttft=5668.5ms out_tok=1143 think=1301 chars=1947
+[213/420] q112 think_low  arm=free_full  ttft=4133.4ms out_tok=1177 think=None chars=2029
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[214/420] q34 think_high arm=free_full  ttft=6999.3ms out_tok=650 think=1380 chars=1039
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[215/420] q34 think_medium arm=free_full  ttft=7774.7ms out_tok=589 think=1370 chars=922
+[216/420] q34 think_low  arm=free_full  ttft=884.0ms out_tok=813 think=None chars=1313
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[217/420] q96 think_low  arm=free_full  ttft=4948.8ms out_tok=939 think=970 chars=1617
+      재시도 1/3 (ServerError) — 8초 대기
+[218/420] q96 think_high arm=free_full  ttft=12271.2ms out_tok=1161 think=1629 chars=2027
+      재시도 1/3 (ServerError) — 8초 대기
+[219/420] q96 think_medium arm=free_full  ttft=6021.2ms out_tok=1326 think=1314 chars=2315
+[220/420] q4 think_low  arm=free_full  ttft=618.7ms out_tok=796 think=None chars=1198
+[221/420] q4 think_high arm=free_full  ttft=6020.3ms out_tok=767 think=2233 chars=1098
+[222/420] q4 think_medium arm=free_full  ttft=7622.1ms out_tok=718 think=2032 chars=987
+[223/420] q25 think_low  arm=free_full  ttft=626.8ms out_tok=506 think=None chars=898
+      재시도 1/3 (ServerError) — 8초 대기
+[224/420] q25 think_medium arm=free_full  ttft=3818.9ms out_tok=540 think=773 chars=1016
+[225/420] q25 think_high arm=free_full  ttft=4013.3ms out_tok=469 think=1210 chars=870
+[226/420] q131 think_medium arm=free_full  ttft=3656.9ms out_tok=556 think=1206 chars=928
+      재시도 1/3 (ServerError) — 8초 대기
+[227/420] q131 think_high arm=free_full  ttft=5711.6ms out_tok=599 think=2118 chars=917
+[228/420] q131 think_low  arm=free_full  ttft=1858.5ms out_tok=795 think=None chars=1232
+[229/420] q73 think_low  arm=free_full  ttft=810.2ms out_tok=843 think=None chars=1526
+[230/420] q73 think_high arm=free_full  ttft=13397.1ms out_tok=749 think=3982 chars=1356
+[231/420] q73 think_medium arm=free_full  ttft=5373.3ms out_tok=642 think=1796 chars=1158
+[232/420] q83 think_high arm=free_full  ttft=7220.7ms out_tok=591 think=2395 chars=1011
+[233/420] q83 think_low  arm=free_full  ttft=2007.1ms out_tok=555 think=None chars=813
+[234/420] q83 think_medium arm=free_full  ttft=4214.9ms out_tok=597 think=1369 chars=956
+[235/420] q5 think_high arm=free_full  ttft=8343.9ms out_tok=722 think=2835 chars=1013
+[236/420] q5 think_low  arm=free_full  ttft=708.0ms out_tok=1707 think=None chars=2480
+[237/420] q5 think_medium arm=free_full  ttft=4070.6ms out_tok=645 think=1572 chars=923
+[238/420] q51 think_high arm=free_full  ttft=6850.0ms out_tok=660 think=2293 chars=1080
+[239/420] q51 think_low  arm=free_full  ttft=664.7ms out_tok=438 think=None chars=734
+[240/420] q51 think_medium arm=free_full  ttft=4424.2ms out_tok=536 think=1376 chars=902
+[241/420] q104 think_medium arm=free_full  ttft=6737.4ms out_tok=848 think=1415 chars=1413
+[242/420] q104 think_high arm=free_full  ttft=5629.0ms out_tok=866 think=1248 chars=1508
+[243/420] q104 think_low  arm=free_full  ttft=816.5ms out_tok=945 think=None chars=1591
+[244/420] q32 think_low  arm=free_full  ttft=4023.7ms out_tok=412 think=None chars=637
+[245/420] q32 think_medium arm=free_full  ttft=3816.7ms out_tok=367 think=925 chars=607
+[246/420] q32 think_high arm=free_full  ttft=3757.3ms out_tok=552 think=1066 chars=929
+[247/420] q1 think_low  arm=free_full  ttft=3414.6ms out_tok=537 think=None chars=991
+[248/420] q1 think_high arm=free_full  ttft=10246.9ms out_tok=385 think=3368 chars=609
+[249/420] q1 think_medium arm=free_full  ttft=4119.8ms out_tok=406 think=1154 chars=681
+[250/420] q44 think_high arm=free_full  ttft=6514.8ms out_tok=738 think=1798 chars=1246
+[251/420] q44 think_medium arm=free_full  ttft=6850.8ms out_tok=632 think=1522 chars=1045
+[252/420] q44 think_low  arm=free_full  ttft=6016.0ms out_tok=575 think=None chars=906
+[253/420] q60 think_low  arm=free_full  ttft=1194.9ms out_tok=588 think=None chars=983
+[254/420] q60 think_medium arm=free_full  ttft=10725.0ms out_tok=700 think=1381 chars=1200
+[255/420] q60 think_high arm=free_full  ttft=8478.4ms out_tok=578 think=1905 chars=987
+[256/420] q29 think_high arm=free_full  ttft=7913.6ms out_tok=483 think=1785 chars=768
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+      재시도 3/3 (ServerError) — 32초 대기
+[257/420] q29 think_low  arm=free_full  ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+[258/420] q29 think_medium arm=free_full  ttft=4979.3ms out_tok=341 think=1313 chars=528
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[259/420] q105 think_high arm=free_full  ttft=4202.6ms out_tok=797 think=1034 chars=1351
+[260/420] q105 think_medium arm=free_full  ttft=3872.8ms out_tok=1004 think=1031 chars=1697
+[261/420] q105 think_low  arm=free_full  ttft=710.7ms out_tok=946 think=None chars=1598
+      재시도 1/3 (ServerError) — 8초 대기
+[262/420] q106 think_high arm=free_full  ttft=13449.9ms out_tok=730 think=4109 chars=1281
+[263/420] q106 think_low  arm=free_full  ttft=877.6ms out_tok=584 think=None chars=986
+[264/420] q106 think_medium arm=free_full  ttft=10690.5ms out_tok=465 think=2797 chars=790
+[265/420] q24 think_low  arm=free_full  ttft=706.7ms out_tok=467 think=None chars=757
+      재시도 1/3 (ServerError) — 8초 대기
+[266/420] q24 think_medium arm=free_full  ttft=2718.9ms out_tok=582 think=795 chars=1015
+[267/420] q24 think_high arm=free_full  ttft=5670.1ms out_tok=598 think=1578 chars=969
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[268/420] q87 think_low  arm=free_full  ttft=673.6ms out_tok=895 think=None chars=1599
+[269/420] q87 think_high arm=free_full  ttft=11361.6ms out_tok=743 think=1892 chars=1347
+[270/420] q87 think_medium arm=free_full  ttft=7558.0ms out_tok=720 think=1410 chars=1370
+[271/420] q49 think_high arm=free_full  ttft=4206.8ms out_tok=495 think=1170 chars=794
+[272/420] q49 think_medium arm=free_full  ttft=5192.3ms out_tok=448 think=1071 chars=744
+[273/420] q49 think_low  arm=free_full  ttft=2407.2ms out_tok=479 think=None chars=791
+[274/420] q134 think_low  arm=free_full  ttft=706.6ms out_tok=762 think=None chars=1219
+[275/420] q134 think_medium arm=free_full  ttft=2743.9ms out_tok=585 think=874 chars=932
+      재시도 1/3 (ServerError) — 8초 대기
+[276/420] q134 think_high arm=free_full  ttft=5118.9ms out_tok=514 think=1230 chars=829
+[277/420] q93 think_medium arm=free_full  ttft=6376.5ms out_tok=886 think=1505 chars=1500
+[278/420] q93 think_low  arm=free_full  ttft=691.2ms out_tok=775 think=None chars=1355
+[279/420] q93 think_high arm=free_full  ttft=6098.8ms out_tok=1058 think=1264 chars=1838
+[280/420] q50 think_medium arm=free_full  ttft=3925.6ms out_tok=691 think=1262 chars=1157
+[281/420] q50 think_low  arm=free_full  ttft=670.4ms out_tok=704 think=None chars=1169
+[282/420] q50 think_high arm=free_full  ttft=6386.5ms out_tok=575 think=1784 chars=973
+[283/420] q88 think_high arm=free_full  ttft=7349.0ms out_tok=881 think=1984 chars=1520
+[284/420] q88 think_medium arm=free_full  ttft=5262.3ms out_tok=791 think=1202 chars=1426
+[285/420] q88 think_low  arm=free_full  ttft=555.4ms out_tok=991 think=None chars=1741
+[286/420] q62 think_low  arm=free_full  ttft=610.4ms out_tok=379 think=None chars=687
+[287/420] q62 think_medium arm=free_full  ttft=2621.6ms out_tok=443 think=721 chars=811
+      재시도 1/3 (ServerError) — 8초 대기
+[288/420] q62 think_high arm=free_full  ttft=4004.7ms out_tok=486 think=995 chars=824
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[289/420] q30 think_medium arm=free_full  ttft=9248.9ms out_tok=417 think=3740 chars=716
+[290/420] q30 think_low  arm=free_full  ttft=716.0ms out_tok=1418 think=None chars=2458
+[291/420] q30 think_high arm=free_full  ttft=8175.9ms out_tok=859 think=3109 chars=1511
+[292/420] q75 think_medium arm=free_full  ttft=3271.7ms out_tok=544 think=703 chars=904
+[293/420] q75 think_low  arm=free_full  ttft=759.4ms out_tok=399 think=None chars=640
+[294/420] q75 think_high arm=free_full  ttft=7189.3ms out_tok=553 think=1661 chars=891
+[295/420] q61 think_high arm=free_full  ttft=16241.6ms out_tok=784 think=5318 chars=1295
+[296/420] q61 think_low  arm=free_full  ttft=332.6ms out_tok=837 think=None chars=1329
+[297/420] q61 think_medium arm=free_full  ttft=9618.0ms out_tok=688 think=2997 chars=1135
+[298/420] q139 think_high arm=free_full  ttft=5676.9ms out_tok=845 think=1938 chars=1431
+      재시도 1/3 (ServerError) — 8초 대기
+[299/420] q139 think_low  arm=free_full  ttft=568.9ms out_tok=1297 think=None chars=2239
+[300/420] q139 think_medium arm=free_full  ttft=4690.2ms out_tok=543 think=1389 chars=943
+[301/420] q33 think_high arm=free_full  ttft=9281.7ms out_tok=498 think=1092 chars=878
+[302/420] q33 think_medium arm=free_full  ttft=2657.3ms out_tok=464 think=662 chars=769
+[303/420] q33 think_low  arm=free_full  ttft=743.1ms out_tok=358 think=None chars=600
+[304/420] q54 think_high arm=free_full  ttft=8928.2ms out_tok=566 think=2352 chars=972
+[305/420] q54 think_medium arm=free_full  ttft=12660.9ms out_tok=375 think=3855 chars=638
+[306/420] q54 think_low  arm=free_full  ttft=1779.7ms out_tok=496 think=None chars=872
+      재시도 1/3 (ServerError) — 8초 대기
+[307/420] q58 think_medium arm=free_full  ttft=3937.6ms out_tok=512 think=1007 chars=854
+[308/420] q58 think_high arm=free_full  ttft=3986.6ms out_tok=410 think=1153 chars=717
+[309/420] q58 think_low  arm=free_full  ttft=802.3ms out_tok=387 think=None chars=671
+[310/420] q79 think_high arm=free_full  ttft=5368.2ms out_tok=700 think=1193 chars=1178
+[311/420] q79 think_low  arm=free_full  ttft=730.7ms out_tok=789 think=None chars=1275
+[312/420] q79 think_medium arm=free_full  ttft=4310.5ms out_tok=634 think=1213 chars=1063
+[313/420] q18 think_low  arm=free_full  ttft=590.1ms out_tok=932 think=None chars=1497
+[314/420] q18 think_high arm=free_full  ttft=19356.7ms out_tok=369 think=8843 chars=947
+[315/420] q18 think_medium arm=free_full  ttft=17647.1ms out_tok=727 think=7192 chars=1192
+[316/420] q111 think_low  arm=free_full  ttft=495.9ms out_tok=987 think=None chars=1793
+[317/420] q111 think_medium arm=free_full  ttft=4897.6ms out_tok=882 think=1278 chars=1515
+      재시도 1/3 (ServerError) — 8초 대기
+      재시도 2/3 (ServerError) — 16초 대기
+[318/420] q111 think_high arm=free_full  ttft=6109.3ms out_tok=950 think=1487 chars=1657
+[319/420] q6 think_high arm=free_full  ttft=11887.9ms out_tok=940 think=4685 chars=1496
+[320/420] q6 think_low  arm=free_full  ttft=676.0ms out_tok=1206 think=None chars=1878
+[321/420] q6 think_medium arm=free_full  ttft=16345.1ms out_tok=936 think=6079 chars=1474
+[322/420] q89 think_high arm=free_full  ttft=6650.4ms out_tok=860 think=1661 chars=1502
+[323/420] q89 think_low  arm=free_full  ttft=529.1ms out_tok=776 think=None chars=1318
+[324/420] q89 think_medium arm=free_full  ttft=4233.0ms out_tok=725 think=1124 chars=1259
+[325/420] q9 think_low  arm=free_full  ttft=787.8ms out_tok=1704 think=None chars=2872
+[326/420] q9 think_medium arm=free_full  ttft=4702.2ms out_tok=543 think=1248 chars=921
+[327/420] q9 think_high arm=free_full  ttft=5284.2ms out_tok=564 think=2030 chars=946
+      재시도 1/3 (ServerError) — 8초 대기
+[328/420] q43 think_medium arm=free_full  ttft=4310.0ms out_tok=551 think=1358 chars=883
+[329/420] q43 think_low  arm=free_full  ttft=617.6ms out_tok=654 think=None chars=1019
+[330/420] q43 think_high arm=free_full  ttft=4601.4ms out_tok=736 think=1823 chars=1192
+[331/420] q16 think_low  arm=free_full  ttft=880.4ms out_tok=282 think=None chars=503
+[332/420] q16 think_high arm=free_full  ttft=3274.4ms out_tok=598 think=1028 chars=1002
+[333/420] q16 think_medium arm=free_full  ttft=3713.4ms out_tok=262 think=843 chars=460
+[334/420] q116 think_low  arm=free_full  ttft=761.2ms out_tok=872 think=None chars=1585
+[335/420] q116 think_high arm=free_full  ttft=7820.4ms out_tok=694 think=1785 chars=1288
+[336/420] q116 think_medium arm=free_full  ttft=7900.6ms out_tok=801 think=1865 chars=1477
+[337/420] q109 think_medium arm=free_full  ttft=4234.9ms out_tok=807 think=836 chars=1423
+[338/420] q109 think_low  arm=free_full  ttft=3375.8ms out_tok=668 think=641 chars=1178
+[339/420] q109 think_high arm=free_full  ttft=6436.9ms out_tok=837 think=1568 chars=1478
+[340/420] q118 think_medium arm=free_full  ttft=4434.6ms out_tok=828 think=933 chars=1419
+[341/420] q118 think_high arm=free_full  ttft=8982.1ms out_tok=891 think=1794 chars=1508
+[342/420] q118 think_low  arm=free_full  ttft=8461.4ms out_tok=693 think=None chars=1216
+[343/420] q82 think_medium arm=free_full  ttft=3528.5ms out_tok=447 think=719 chars=750
+[344/420] q82 think_high arm=free_full  ttft=4006.5ms out_tok=523 think=1070 chars=934
+      재시도 1/3 (ServerError) — 8초 대기
+[345/420] q82 think_low  arm=free_full  ttft=1695.8ms out_tok=411 think=None chars=704
+[346/420] q27 think_high arm=free_full  ttft=5455.4ms out_tok=680 think=1684 chars=1132
+[347/420] q27 think_low  arm=free_full  ttft=1327.6ms out_tok=507 think=None chars=844
+[348/420] q27 think_medium arm=free_full  ttft=5422.0ms out_tok=559 think=1612 chars=895
+      재시도 1/3 (ServerError) — 8초 대기
+[349/420] q97 think_high arm=free_full  ttft=6248.4ms out_tok=1028 think=1482 chars=1851
+[350/420] q97 think_low  arm=free_full  ttft=774.5ms out_tok=921 think=None chars=1625
+[351/420] q97 think_medium arm=free_full  ttft=3819.6ms out_tok=593 think=764 chars=1087
+[352/420] q2 think_high arm=free_full  ttft=10148.7ms out_tok=621 think=3797 chars=1025
+[353/420] q2 think_low  arm=free_full  ttft=790.0ms out_tok=656 think=None chars=1150
+[354/420] q2 think_medium arm=free_full  ttft=9758.4ms out_tok=238 think=3181 chars=414
+[355/420] q14 think_medium arm=free_full  ttft=5087.5ms out_tok=983 think=1686 chars=1603
+[356/420] q14 think_high arm=free_full  ttft=5291.9ms out_tok=1097 think=2048 chars=1789
+[357/420] q14 think_low  arm=free_full  ttft=691.6ms out_tok=1124 think=None chars=1869
+[358/420] q132 think_medium arm=free_full  ttft=7975.2ms out_tok=524 think=884 chars=832
+[359/420] q132 think_low  arm=free_full  ttft=1102.7ms out_tok=830 think=None chars=1295
+[360/420] q132 think_high arm=free_full  ttft=4784.8ms out_tok=712 think=1624 chars=1105
+[361/420] q65 think_medium arm=free_full  ttft=8701.7ms out_tok=621 think=1500 chars=998
+[362/420] q65 think_low  arm=free_full  ttft=328.1ms out_tok=854 think=None chars=1396
+[363/420] q65 think_high arm=free_full  ttft=8139.6ms out_tok=794 think=2362 chars=1332
+[364/420] q10 think_low  arm=free_full  ttft=3014.5ms out_tok=1309 think=None chars=2221
+[365/420] q10 think_high arm=free_full  ttft=12742.5ms out_tok=1194 think=4666 chars=2045
+[366/420] q10 think_medium arm=free_full  ttft=10346.3ms out_tok=1258 think=3439 chars=2153
+[367/420] q66 think_high arm=free_full  ttft=10935.2ms out_tok=743 think=2687 chars=1209
+[368/420] q66 think_low  arm=free_full  ttft=465.7ms out_tok=616 think=None chars=989
+[369/420] q66 think_medium arm=free_full  ttft=4251.9ms out_tok=600 think=1051 chars=946
+[370/420] q48 think_low  arm=free_full  ttft=675.1ms out_tok=533 think=None chars=837
+[371/420] q48 think_medium arm=free_full  ttft=7145.4ms out_tok=537 think=1661 chars=912
+[372/420] q48 think_high arm=free_full  ttft=6490.6ms out_tok=693 think=1802 chars=1105
+[373/420] q138 think_low  arm=free_full  ttft=1817.8ms out_tok=587 think=None chars=1084
+[374/420] q138 think_medium arm=free_full  ttft=5804.9ms out_tok=475 think=1168 chars=910
+[375/420] q138 think_high arm=free_full  ttft=6209.5ms out_tok=411 think=1491 chars=733
+[376/420] q26 think_high arm=free_full  ttft=5728.6ms out_tok=598 think=1349 chars=964
+[377/420] q26 think_low  arm=free_full  ttft=1037.7ms out_tok=437 think=None chars=692
+[378/420] q26 think_medium arm=free_full  ttft=3274.7ms out_tok=614 think=915 chars=982
+      재시도 1/3 (ServerError) — 8초 대기
+[379/420] q92 think_low  arm=free_full  ttft=2933.0ms out_tok=578 think=None chars=1039
+[380/420] q92 think_medium arm=free_full  ttft=6107.4ms out_tok=803 think=1257 chars=1448
+[381/420] q92 think_high arm=free_full  ttft=5039.6ms out_tok=829 think=1303 chars=1471
+[382/420] q115 think_medium arm=free_full  ttft=6544.0ms out_tok=429 think=1767 chars=749
+[383/420] q115 think_low  arm=free_full  ttft=1268.6ms out_tok=598 think=None chars=1091
+[384/420] q115 think_high arm=free_full  ttft=6382.3ms out_tok=585 think=1532 chars=1022
+[385/420] q3 think_low  arm=free_full  ttft=2989.5ms out_tok=372 think=None chars=572
+[386/420] q3 think_medium arm=free_full  ttft=6983.3ms out_tok=394 think=1435 chars=596
+[387/420] q3 think_high arm=free_full  ttft=4474.0ms out_tok=489 think=1285 chars=743
+[388/420] q68 think_medium arm=free_full  ttft=6435.9ms out_tok=469 think=1608 chars=773
+[389/420] q68 think_low  arm=free_full  ttft=837.0ms out_tok=477 think=None chars=794
+[390/420] q68 think_high arm=free_full  ttft=4950.6ms out_tok=568 think=1338 chars=975
+[391/420] q122 think_high arm=free_full  ttft=6876.9ms out_tok=930 think=1690 chars=1652
+[392/420] q122 think_low  arm=free_full  ttft=760.8ms out_tok=770 think=None chars=1383
+[393/420] q122 think_medium arm=free_full  ttft=6259.1ms out_tok=721 think=1301 chars=1325
+[394/420] q69 think_high arm=free_full  ttft=9414.1ms out_tok=758 think=3140 chars=1290
+[395/420] q69 think_low  arm=free_full  ttft=670.5ms out_tok=824 think=None chars=1429
+[396/420] q69 think_medium arm=free_full  ttft=8584.7ms out_tok=501 think=3154 chars=841
+[397/420] q81 think_high arm=free_full  ttft=5185.0ms out_tok=496 think=1310 chars=865
+[398/420] q81 think_medium arm=free_full  ttft=4160.7ms out_tok=396 think=1206 chars=643
+      재시도 1/3 (ServerError) — 8초 대기
+[399/420] q81 think_low  arm=free_full  ttft=4056.2ms out_tok=447 think=None chars=740
+[400/420] q127 think_low  arm=free_full  ttft=1074.8ms out_tok=549 think=None chars=992
+[401/420] q127 think_medium arm=free_full  ttft=4296.3ms out_tok=651 think=1066 chars=1199
+[402/420] q127 think_high arm=free_full  ttft=5962.8ms out_tok=1011 think=1453 chars=1772
+[403/420] q23 think_low  arm=free_full  ttft=905.9ms out_tok=590 think=None chars=998
+[404/420] q23 think_medium arm=free_full  ttft=4978.8ms out_tok=536 think=1692 chars=908
+[405/420] q23 think_high arm=free_full  ttft=9731.4ms out_tok=800 think=2911 chars=1369
+      재시도 1/3 (ServerError) — 8초 대기
+[406/420] q90 think_high arm=free_full  ttft=8492.6ms out_tok=894 think=2537 chars=1651
+[407/420] q90 think_medium arm=free_full  ttft=6330.4ms out_tok=1045 think=1432 chars=1937
+[408/420] q90 think_low  arm=free_full  ttft=773.1ms out_tok=749 think=None chars=1368
+[409/420] q103 think_low  arm=free_full  ttft=932.1ms out_tok=1050 think=None chars=1747
+[410/420] q103 think_medium arm=free_full  ttft=6058.3ms out_tok=732 think=1461 chars=1253
+[411/420] q103 think_high arm=free_full  ttft=7355.6ms out_tok=922 think=1578 chars=1588
+[412/420] q94 think_medium arm=free_full  ttft=7068.2ms out_tok=1164 think=1551 chars=1950
+[413/420] q94 think_low  arm=free_full  ttft=1311.0ms out_tok=1198 think=None chars=2072
+[414/420] q94 think_high arm=free_full  ttft=6527.5ms out_tok=1122 think=1680 chars=1975
+[415/420] q36 think_medium arm=free_full  ttft=2552.9ms out_tok=317 think=708 chars=551
+[416/420] q36 think_high arm=free_full  ttft=6461.1ms out_tok=568 think=1323 chars=961
+[417/420] q36 think_low  arm=free_full  ttft=757.9ms out_tok=350 think=None chars=610
+[418/420] q41 think_medium arm=free_full  ttft=5933.2ms out_tok=618 think=1255 chars=961
+[419/420] q41 think_low  arm=free_full  ttft=2086.6ms out_tok=488 think=None chars=793
+[420/420] q41 think_high arm=free_full  ttft=5205.1ms out_tok=604 think=1570 chars=971
+
+[done] 로그 -> out/gem_strict_rq3_20261220_log.jsonl
+  [경고] 끝내 실패한 콜 2/420 (0.5%) — 그 (문항, 조건, 반복) 칸은 비어 있다
+         쌍 비교는 같은 문항의 두 조건이 다 있어야 성립한다. 분석 전에 짝 없는 행을 걸러라
+→ 확인 1: answer_chars 가 조건 무관 1로 고정됐는지(길이 통제 성공 여부)
+→ 확인 2: truncated=true 가 몇 건인지(추론 폭주로 답이 없던 콜 — 분석서 제외)
+→ 확인 3: 파싱 후 조건별 up_bytes 중앙값이 같은지(요청 크기 통제 성공 여부)
+
+완료. 다음:  python3 parse_pcap.py out/gem_strict_rq3_20261220_20261220_090001.pcap out/gem_strict_rq3_20261220_log.jsonl --local-ip 163.152.223.17 --out out/gem_strict2.csv
